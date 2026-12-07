@@ -573,7 +573,17 @@
     "metaDesc": "Una pagina per destinazione: voli, dove dormire, cosa fare e tutto l'essenziale per viaggiare, in un unico posto.",
     "kicker": "Pianifica un viaggio",
     "h1": "Scegli una destinazione e pianifica tutto il viaggio",
-    "lead": "Voli, hotel, cose da fare e tutto l'essenziale per viaggiare per ogni città, riuniti in un'unica pagina."
+    "lead": "Voli, hotel, cose da fare e tutto l'essenziale per viaggiare per ogni città, riuniti in un'unica pagina.",
+    "introTitle": "Come usare queste guide alle destinazioni",
+    "introP1": "Scegliere una destinazione da Amsterdam inizia dal tempo di volo. Molte città europee sono a meno di tre ore di aereo, ideali per una breve fuga. I voli più lunghi aprono il Mediterraneo, il Medio Oriente e oltre, una scelta migliore per una settimana o più quando vuoi prenderti tempo. Pensa anche alla stagione. Le città del sud possono essere molto calde in estate, mentre le capitali del nord sono spesso più piacevoli a fine primavera o inizio autunno. Budget e stile di viaggio contano quanto la distanza. Alcuni luoghi sono perfetti per musei, cibo e passeggiate, altri per il mare o un mix di entrambi.",
+    "introP2": "Ogni pagina destinazione su TicketsJet riunisce gli elementi pratici in un unico posto. Puoi controllare le opzioni di volo da Amsterdam, vedere idee per gli hotel e scoprire cosa fare nella stessa pagina. La guida segnala anche trasporti locali, meteo e servizi utili, così puoi organizzare l'intero viaggio senza passare da molti siti. Scegli una città qui sotto per capire come potrebbe essere il viaggio e se si adatta alle tue date e ai tuoi piani.",
+    "faqTitle": "Domande sulle nostre guide alle destinazioni",
+    "faq1q": "Come scelgo una destinazione per un viaggio breve?",
+    "faq1a": "Parti dal tempo di volo e dal tipo di viaggio che vuoi fare. Le città raggiungibili con un volo breve da Amsterdam sono più comode per un weekend o pochi giorni. Se hai più tempo, un volo più lungo può valere la pena per un clima o una cultura diversi.",
+    "faq2q": "Cosa trovo in ogni pagina destinazione?",
+    "faq2a": "Ogni pagina riunisce voli, alloggi, cose da fare e informazioni pratiche per una città. L'obiettivo è aiutarti a pianificare le parti principali del viaggio in un solo posto. Poi puoi seguire i link per confrontare le opzioni e prenotare con il fornitore.",
+    "faq3q": "I consigli di viaggio valgono per ogni stagione?",
+    "faq3a": "No. Meteo, affollamento e ore di luce cambiano molto in base alla stagione, soprattutto tra nord e sud. Controlla i mesi migliori per la città che scegli e abbinali al tipo di viaggio che vuoi fare."
   },
   "dp": {
     "metaTitle": "Pianifica un viaggio a {city} | Voli, hotel e cose da fare",
@@ -616,7 +626,17 @@
     "metaDesc": "Trova tour popolari, biglietti per le attrazioni e attività nelle principali città, con consigli per prenotare in anticipo.",
     "kicker": "Attività",
     "h1": "Cosa fare",
-    "lead": "Scegli una città per vedere tour e biglietti popolari, più consigli per pianificare la visita."
+    "lead": "Scegli una città per vedere tour e biglietti popolari, più consigli per pianificare la visita.",
+    "introTitle": "Come trovare e prenotare attività",
+    "introP1": "TicketsJet raccoglie tour, biglietti e attività nelle città più visitate, così puoi vedere cosa è disponibile prima di arrivare. Troverai tour a piedi, biglietti per musei e attrazioni, esperienze gastronomiche, gite di un giorno e attività locali per ritmi e interessi diversi. Ogni pagina città riunisce le opzioni in un unico posto, rendendo più facile confrontare cosa fare in una breve fuga o in un soggiorno più lungo. In questo modo puoi adattare i piani al tuo tempo, al budget e al tipo di esperienza che cerchi.",
+    "introP2": "Quando scegli un'attività, prenoti direttamente con il fornitore che la organizza. Prima di confermare, controlla alcuni dettagli: se è prevista la cancellazione gratuita, dove si trova il punto di incontro e in quale lingua parla la guida. È utile anche verificare cosa è incluso, quanto dura l'attività e se serve un biglietto digitale o stampato. Prenotare in anticipo aiuta per le attrazioni più richieste, mentre le opzioni flessibili sono migliori se i tuoi piani possono cambiare.",
+    "faqTitle": "Domande sulla prenotazione delle attività",
+    "faq1q": "Prenoto le attività tramite TicketsJet?",
+    "faq1a": "No. TicketsJet ti aiuta a trovare e confrontare le opzioni, ma prenoti direttamente con il fornitore che organizza il tour o l'attività. I dettagli della prenotazione, il pagamento e la conferma sono gestiti da quel fornitore.",
+    "faq2q": "Cosa devo controllare prima di prenotare?",
+    "faq2a": "Controlla le condizioni di cancellazione gratuita, il punto di incontro e la lingua della guida. Guarda anche l'orario di inizio, la durata e cosa è incluso nel prezzo. Questi dettagli aiutano a evitare sorprese il giorno stesso.",
+    "faq3q": "Conviene prenotare in anticipo le attrazioni più famose?",
+    "faq3a": "Per musei, monumenti e gite molto richieste, prenotare in anticipo può far risparmiare tempo e aiutarti a ottenere l'orario che preferisci. Se il tuo programma può cambiare, cerca un'opzione con cancellazione flessibile. Così avrai più margine per adattare i piani."
   },
   "ac": {
     "metaTitle": "Cosa fare a {city} | Tour, biglietti e attività",

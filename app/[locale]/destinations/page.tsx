@@ -6,6 +6,7 @@ import { alternatesFor } from "@/lib/i18nPages";
 import { countryName } from "@/lib/format";
 import { DEST_CC } from "@/lib/richPrice";
 import DestPhoto from "@/components/DestPhoto";
+import Faq from "@/components/Faq";
 import { allPhotos } from "@/lib/destinationPhotos";
 
 export const revalidate = 21600;
@@ -23,8 +24,19 @@ export default async function DestinationsIndex({ params }: { params: Promise<{ 
   const tp = await getTranslations("place");
   const photos = allPhotos();
   const ta = await getTranslations("act");
+  const faq = [
+    { q: t("faq1q"), a: t("faq1a") },
+    { q: t("faq2q"), a: t("faq2a") },
+    { q: t("faq3q"), a: t("faq3a") },
+  ];
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <section className="bg-ink pb-14 pt-14">
         <div className="mx-auto max-w-6xl px-4">
           <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber">{t("kicker")}</p>
@@ -33,6 +45,11 @@ export default async function DestinationsIndex({ params }: { params: Promise<{ 
         </div>
       </section>
       <div className="mx-auto max-w-6xl px-4 py-12">
+        <section className="mb-10 max-w-3xl">
+          <h2 className="font-display text-2xl font-bold tracking-tight text-ink">{t("introTitle")}</h2>
+          <p className="mt-4 leading-relaxed text-slate">{t("introP1")}</p>
+          <p className="mt-4 leading-relaxed text-slate">{t("introP2")}</p>
+        </section>
         <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {ACTIVITY_CITIES.map((c) => (
             <li key={c.slug}>
@@ -55,6 +72,12 @@ export default async function DestinationsIndex({ params }: { params: Promise<{ 
             </li>
           ))}
         </ul>
+        <section className="mt-14 max-w-3xl">
+          <h2 className="font-display text-2xl font-bold tracking-tight text-ink">{t("faqTitle")}</h2>
+          <div className="mt-5">
+            <Faq items={faq} />
+          </div>
+        </section>
       </div>
     </>
   );

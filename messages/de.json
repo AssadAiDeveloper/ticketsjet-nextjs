@@ -573,7 +573,17 @@
     "metaDesc": "Eine Seite pro Reiseziel: Flüge, Unterkunft, Aktivitäten und Reise-Essentials an einem Ort.",
     "kicker": "Reise planen",
     "h1": "Wähle ein Ziel und plane die ganze Reise",
-    "lead": "Flüge, Hotels, Aktivitäten und Reise-Essentials für jede Stadt, auf einer Seite gebündelt."
+    "lead": "Flüge, Hotels, Aktivitäten und Reise-Essentials für jede Stadt, auf einer Seite gebündelt.",
+    "introTitle": "So nutzen Sie diese Reiseziel-Guides",
+    "introP1": "Die Wahl eines Reiseziels ab Amsterdam beginnt mit der Flugzeit. Viele europäische Städte sind in unter drei Stunden erreichbar, was gut für einen kurzen Städtetrip passt. Längere Flüge öffnen den Mittelmeerraum, den Nahen Osten und darüber hinaus, was sich eher für eine Woche oder länger eignet. Denken Sie auch an die Saison. Städte im Süden können im Sommer sehr heiß sein, während Hauptstädte im Norden im späten Frühling oder frühen Herbst oft angenehmer sind. Budget und Reisestil zählen genauso wie die Entfernung. Manche Orte passen zu Museen, Essen und Spaziergängen, andere zu Strand oder einer Mischung aus beidem.",
+    "introP2": "Jede Zielseite auf TicketsJet bündelt die praktischen Informationen an einem Ort. Sie können Flugoptionen ab Amsterdam prüfen, Hotelideen ansehen und Aktivitäten auf derselben Seite entdecken. Der Guide verweist auch auf Nahverkehr, Wetter und nützliche Reisedienste, damit Sie die ganze Reise planen können, ohne zwischen vielen Seiten zu wechseln. Wählen Sie unten eine Stadt aus, um zu sehen, wie eine Reise dorthin aussehen kann und ob sie zu Ihren Terminen und Plänen passt.",
+    "faqTitle": "Fragen zu unseren Reiseziel-Guides",
+    "faq1q": "Wie wähle ich ein Ziel für eine kurze Reise?",
+    "faq1a": "Beginnen Sie mit der Flugzeit und der Art von Reise, die Sie möchten. Städte mit kurzem Flug ab Amsterdam sind für ein Wochenende oder ein paar Tage einfacher. Wenn Sie mehr Zeit haben, kann sich ein längerer Flug für ein anderes Klima oder eine andere Kultur lohnen.",
+    "faq2q": "Was finde ich auf jeder Zielseite?",
+    "faq2a": "Jede Seite bündelt Flüge, Unterkünfte, Aktivitäten und praktische Reiseinfos für eine Stadt. Ziel ist es, die wichtigsten Teile der Reise an einem Ort zu planen. Über die Links können Sie danach Optionen vergleichen und beim Anbieter buchen.",
+    "faq3q": "Gelten Reisetipps für jede Saison gleich?",
+    "faq3a": "Nein. Wetter, Andrang und Tageslicht ändern sich je nach Saison stark, vor allem zwischen nördlichen und südlichen Zielen. Prüfen Sie die besten Monate für die gewählte Stadt und passen Sie sie an die Art Ihrer Reise an."
   },
   "dp": {
     "metaTitle": "Reise nach {city} planen – Flüge, Hotels & Aktivitäten",
@@ -616,7 +626,17 @@
     "metaDesc": "Finde beliebte Touren, Eintrittstickets und Aktivitäten in Top-Reisestädten, mit Tipps zum Vorabbuchen.",
     "kicker": "Aktivitäten",
     "h1": "Aktivitäten",
-    "lead": "Wähle eine Stadt, um beliebte Touren und Tickets samt Tipps zur Planung deines Besuchs zu sehen."
+    "lead": "Wähle eine Stadt, um beliebte Touren und Tickets samt Tipps zur Planung deines Besuchs zu sehen.",
+    "introTitle": "Aktivitäten finden und buchen",
+    "introP1": "TicketsJet sammelt Touren, Tickets und Aktivitäten für beliebte Städte, damit Sie schon vor der Anreise sehen, was möglich ist. Sie finden Stadtführungen, Tickets für Museen und Sehenswürdigkeiten, kulinarische Erlebnisse, Tagesausflüge und lokale Aktivitäten für verschiedene Zeitpläne und Interessen. Jede Stadtseite bündelt Optionen an einem Ort, so lässt sich leichter vergleichen, was zu einem Kurztrip oder einem längeren Aufenthalt passt. So können Sie Ihre Pläne an Zeit, Budget und gewünschtes Erlebnis anpassen.",
+    "introP2": "Wenn Sie eine Aktivität auswählen, buchen Sie direkt beim Anbieter, der sie durchführt. Prüfen Sie vor der Bestätigung ein paar Details: ob kostenlose Stornierung möglich ist, wo der Treffpunkt liegt und welche Sprache der Guide spricht. Sehen Sie auch nach, was enthalten ist, wie lange die Aktivität dauert und ob Sie ein mobiles oder gedrucktes Ticket brauchen. Für gefragte Attraktionen hilft eine frühe Buchung, während flexible Optionen besser sind, wenn sich Pläne ändern können.",
+    "faqTitle": "Fragen zur Buchung von Aktivitäten",
+    "faq1q": "Buche ich Aktivitäten über TicketsJet?",
+    "faq1a": "Nein. TicketsJet hilft Ihnen, Optionen zu finden und zu vergleichen, aber Sie buchen direkt beim Anbieter der Tour oder Aktivität. Buchungsdetails, Zahlung und Bestätigung werden von diesem Anbieter erledigt.",
+    "faq2q": "Was sollte ich vor der Buchung prüfen?",
+    "faq2a": "Prüfen Sie die Bedingungen für kostenlose Stornierung, den Treffpunkt und die Sprache des Guides. Achten Sie auch auf Startzeit, Dauer und darauf, was im Preis enthalten ist. Diese Details helfen, Überraschungen am Tag selbst zu vermeiden.",
+    "faq3q": "Sollte ich beliebte Attraktionen im Voraus buchen?",
+    "faq3a": "Bei stark besuchten Museen, Sehenswürdigkeiten und Tagesausflügen kann eine frühere Buchung Zeit sparen und den gewünschten Termin sichern. Wenn sich Ihr Zeitplan ändern kann, wählen Sie eine Option mit flexibler Stornierung. Das gibt Ihnen mehr Spielraum."
   },
   "ac": {
     "metaTitle": "Aktivitäten in {city} – Touren, Tickets & Erlebnisse",

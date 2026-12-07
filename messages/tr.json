@@ -573,7 +573,17 @@
     "metaDesc": "Her varış noktası için bir sayfa: uçuşlar, konaklama, yapılacaklar ve seyahat gereksinimleri tek yerde.",
     "kicker": "Seyahat planla",
     "h1": "Bir varış noktası seçin, tüm seyahati planlayın",
-    "lead": "Her şehir için uçuşlar, oteller, yapılacaklar ve seyahat gereksinimleri tek sayfada."
+    "lead": "Her şehir için uçuşlar, oteller, yapılacaklar ve seyahat gereksinimleri tek sayfada.",
+    "introTitle": "Bu destinasyon rehberleri nasıl kullanılır",
+    "introP1": "Amsterdam'dan bir destinasyon seçmek uçuş süresiyle başlar. Birçok Avrupa şehri üç saatten kısa uçuş mesafesindedir, bu da kısa bir şehir kaçamağı için uygundur. Daha uzun uçuşlar Akdeniz, Orta Doğu ve daha uzak yerlere açılır; bir hafta veya daha uzun kalmayı planladığınızda daha iyi olur. Mevsimi de düşünün. Güneydeki şehirler yazın çok sıcak olabilir, kuzey başkentleri ise genelde ilkbahar sonu veya sonbahar başında daha rahattır. Bütçe ve seyahat tarzı en az mesafe kadar önemlidir. Bazı yerler müzeler, yemek ve yürüyüş için uygundur, bazıları plaj veya ikisinin karışımı için daha iyidir.",
+    "introP2": "TicketsJet'teki her destinasyon sayfası pratik bilgileri tek yerde toplar. Amsterdam'dan uçuş seçeneklerine bakabilir, konaklama fikirlerini görebilir ve aynı sayfada yapılacak şeyleri inceleyebilirsiniz. Rehber ayrıca yerel ulaşım, hava durumu ve faydalı seyahat hizmetlerini de gösterir; böylece birçok site arasında gezinmeden tüm geziyi planlayabilirsiniz. Aşağıdan bir şehir seçerek oradaki bir gezinin nasıl göründüğüne ve tarihlerinize uyup uymadığına bakın.",
+    "faqTitle": "Destinasyon rehberleri hakkında sorular",
+    "faq1q": "Kısa bir gezi için destinasyonu nasıl seçerim?",
+    "faq1a": "Uçuş süresi ve istediğiniz gezi türüyle başlayın. Amsterdam'dan kısa uçuşla gidilen şehirler bir hafta sonu veya birkaç gün için daha kolaydır. Daha fazla zamanınız varsa, farklı bir iklim veya kültür için daha uzun bir uçuş buna değebilir.",
+    "faq2q": "Her destinasyon sayfasında neler bulurum?",
+    "faq2a": "Her sayfa bir şehir için uçuşları, konaklama seçeneklerini, yapılacak şeyleri ve pratik seyahat bilgilerini bir araya getirir. Amaç, gezinin ana bölümlerini tek yerde planlamanıza yardımcı olmaktır. Ardından bağlantıları kullanarak seçenekleri karşılaştırabilir ve sağlayıcıyla rezervasyon yapabilirsiniz.",
+    "faq3q": "Seyahat ipuçları her mevsim aynı mı?",
+    "faq3a": "Hayır. Hava durumu, kalabalık ve gün ışığı mevsime göre çok değişir, özellikle kuzey ve güney destinasyonları arasında. Seçtiğiniz şehir için en iyi ayları kontrol edin ve istediğiniz gezi türüne göre ayarlayın."
   },
   "dp": {
     "metaTitle": "{city} Seyahati Planla | Uçuşlar, Oteller ve Yapılacaklar",
@@ -616,7 +626,17 @@
     "metaDesc": "En çok gezilen şehirlerde popüler turları, cazibe merkezi biletlerini ve etkinlikleri bulun; önceden rezervasyon ipuçlarıyla.",
     "kicker": "Etkinlikler",
     "h1": "Yapılacaklar",
-    "lead": "Popüler turları ve biletleri görmek için bir şehir seçin; ziyaretinizi planlamak için ipuçları da var."
+    "lead": "Popüler turları ve biletleri görmek için bir şehir seçin; ziyaretinizi planlamak için ipuçları da var.",
+    "introTitle": "Aktiviteleri bulma ve rezervasyon",
+    "introP1": "TicketsJet, popüler şehirlerdeki turları, biletleri ve aktiviteleri bir araya getirir; böylece varmadan önce nelerin mevcut olduğunu görebilirsiniz. Yürüyüş turları, müze ve cazibe merkezi biletleri, yemek deneyimleri, günübirlik geziler ve farklı programlara uygun yerel aktiviteler bulabilirsiniz. Her şehir sayfası seçenekleri tek yerde toplar, bu da kısa bir kaçamakta veya daha uzun bir konaklamada ne yapacağınızı karşılaştırmayı kolaylaştırır. Listeyi zamanınıza, bütçenize ve istediğiniz deneyim türüne göre plan yapmak için kullanabilirsiniz.",
+    "introP2": "Bir aktivite seçtiğinizde, rezervasyonu doğrudan o aktiviteyi düzenleyen sağlayıcı ile yaparsınız. Onaylamadan önce birkaç detayı kontrol edin: ücretsiz iptal var mı, buluşma noktası neresi ve rehber hangi dili konuşuyor. Ayrıca nelerin dahil olduğunu, aktivitenin ne kadar sürdüğünü ve mobil bilet mi yoksa basılı bilet mi gerektiğini kontrol edin. Yoğun yerler için önceden rezervasyon faydalıdır; planlarınız değişebilecekse esnek seçenekler daha iyidir.",
+    "faqTitle": "Aktivite rezervasyonu hakkında sorular",
+    "faq1q": "Aktiviteleri TicketsJet üzerinden mi rezerve ediyorum?",
+    "faq1a": "Hayır. TicketsJet seçenekleri bulmanıza ve karşılaştırmanıza yardımcı olur, ancak rezervasyonu turu veya aktiviteyi düzenleyen sağlayıcı ile doğrudan yaparsınız. Rezervasyon detayları, ödeme ve onay o sağlayıcı tarafından yönetilir.",
+    "faq2q": "Rezervasyon yapmadan önce neyi kontrol etmeliyim?",
+    "faq2a": "Ücretsiz iptal koşullarını, buluşma noktasını ve rehberin dilini kontrol edin. Ayrıca başlangıç saatine, süreye ve fiyata nelerin dahil olduğuna bakın. Bu detaylar gün içinde sürprizleri önlemeye yardımcı olur.",
+    "faq3q": "Popüler yerler için önceden rezervasyon yapmalı mıyım?",
+    "faq3a": "Yoğun müzeler, simge yapılar ve günübirlik geziler için önceden rezervasyon zaman kazandırabilir ve istediğiniz saati bulmanıza yardımcı olabilir. Programınız değişebilecekse esnek iptal seçeneği olan bir seçenek tercih edin. Bu, planlarınızı ayarlamak için daha fazla alan sağlar."
   },
   "ac": {
     "metaTitle": "{city}'de Yapılacaklar | Turlar, Biletler ve Etkinlikler",

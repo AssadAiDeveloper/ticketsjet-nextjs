@@ -573,7 +573,17 @@
     "metaDesc": "Jedna strona na cel: loty, nocleg, atrakcje i podróżne niezbędniki w jednym miejscu.",
     "kicker": "Zaplanuj podróż",
     "h1": "Wybierz cel i zaplanuj całą podróż",
-    "lead": "Loty, hotele, atrakcje i podróżne niezbędniki dla każdego miasta, zebrane na jednej stronie."
+    "lead": "Loty, hotele, atrakcje i podróżne niezbędniki dla każdego miasta, zebrane na jednej stronie.",
+    "introTitle": "Jak korzystać z tych przewodników po kierunkach",
+    "introP1": "Wybór kierunku z Amsterdamu zaczyna się od czasu lotu. Wiele europejskich miast jest w zasięgu mniej niż trzech godzin lotu, co dobrze sprawdza się na krótki city break. Dłuższe loty otwierają kierunki nad Morzem Śródziemnym, na Bliskim Wschodzie i dalej, co lepiej pasuje do tygodnia lub dłuższego wyjazdu. Pomyśl też o sezonie. Miasta na południu mogą być latem bardzo gorące, a stolice na północy są często przyjemniejsze późną wiosną lub wczesną jesienią. Budżet i styl podróży mają znaczenie tak samo jak odległość. Jedne miejsca pasują do muzeów, jedzenia i spacerów, inne do plaży lub mieszanki obu.",
+    "introP2": "Każda strona kierunku na TicketsJet zbiera praktyczne informacje w jednym miejscu. Możesz sprawdzić opcje lotów z Amsterdamu, zobaczyć pomysły na nocleg i przejrzeć atrakcje bez przechodzenia między stronami. Przewodnik wskazuje też transport lokalny, pogodę i przydatne usługi podróżne, dzięki czemu zaplanujesz cały wyjazd bez przeskakiwania między wieloma witrynami. Wybierz miasto poniżej, aby zobaczyć, jak może wyglądać taka podróż i czy pasuje do Twoich terminów i planów.",
+    "faqTitle": "Pytania o przewodniki po kierunkach",
+    "faq1q": "Jak wybrać kierunek na krótki wyjazd?",
+    "faq1a": "Zacznij od czasu lotu i rodzaju wyjazdu, jaki chcesz zorganizować. Miasta z krótkim lotem z Amsterdamu są łatwiejsze na weekend lub kilka dni. Jeśli masz więcej czasu, dłuższy lot może być wart innego klimatu lub kultury.",
+    "faq2q": "Co znajdę na stronie każdego kierunku?",
+    "faq2a": "Każda strona łączy loty, noclegi, atrakcje i praktyczne informacje o jednym mieście. Celem jest pomoc w zaplanowaniu głównych części wyjazdu w jednym miejscu. Potem możesz przejść do linków, porównać opcje i zarezerwować u dostawcy.",
+    "faq3q": "Czy wskazówki podróżne są takie same w każdym sezonie?",
+    "faq3a": "Nie. Pogoda, tłumy i długość dnia zmieniają się mocno w zależności od sezonu, zwłaszcza między północą a południem. Sprawdź najlepsze miesiące dla wybranego miasta i dopasuj je do rodzaju wyjazdu."
   },
   "dp": {
     "metaTitle": "Zaplanuj podróż do {city} | loty, hotele i atrakcje",
@@ -616,7 +626,17 @@
     "metaDesc": "Znajdź popularne wycieczki, bilety do atrakcji i aktywności w czołowych miastach, z wskazówkami dotyczącymi rezerwacji z wyprzedzeniem.",
     "kicker": "Atrakcje",
     "h1": "Co robić",
-    "lead": "Wybierz miasto, aby zobaczyć popularne wycieczki i bilety oraz wskazówki do planowania wizyty."
+    "lead": "Wybierz miasto, aby zobaczyć popularne wycieczki i bilety oraz wskazówki do planowania wizyty.",
+    "introTitle": "Jak znaleźć i zarezerwować atrakcje",
+    "introP1": "TicketsJet zbiera wycieczki, bilety i atrakcje w popularnych miastach, abyś mógł zobaczyć, co jest dostępne jeszcze przed przyjazdem. Znajdziesz spacery z przewodnikiem, bilety do muzeów i atrakcji, doświadczenia kulinarne, wycieczki jednodniowe oraz lokalne aktywności na różne grafiki i zainteresowania. Każda strona miasta gromadzi opcje w jednym miejscu, dzięki czemu łatwiej porównać, co robić podczas krótkiego wyjazdu lub dłuższego pobytu. Dzięki temu dopasujesz plany do czasu, budżetu i rodzaju doświadczenia, którego szukasz.",
+    "introP2": "Gdy wybierzesz atrakcję, rezerwujesz bezpośrednio u dostawcy, który ją organizuje. Przed potwierdzeniem sprawdź kilka rzeczy: czy dostępna jest bezpłatna rezygnacja, gdzie jest punkt spotkania i w jakim języku mówi przewodnik. Warto też sprawdzić, co jest w cenie, jak długo trwa atrakcja i czy potrzebny jest bilet mobilny czy papierowy. Wcześniejsza rezerwacja przydaje się przy popularnych miejscach, a elastyczne opcje są lepsze, gdy plany mogą się zmienić.",
+    "faqTitle": "Pytania o rezerwację atrakcji",
+    "faq1q": "Czy rezerwuję atrakcje przez TicketsJet?",
+    "faq1a": "Nie. TicketsJet pomaga znaleźć i porównać opcje, ale rezerwujesz bezpośrednio u dostawcy, który organizuje wycieczkę lub atrakcję. Szczegóły rezerwacji, płatność i potwierdzenie obsługuje ten dostawca.",
+    "faq2q": "Co sprawdzić przed rezerwacją?",
+    "faq2a": "Sprawdź warunki bezpłatnej rezygnacji, punkt spotkania i język przewodnika. Zobacz też godzinę startu, czas trwania i to, co jest wliczone w cenę. Te szczegóły pomagają uniknąć niespodzianek w dniu atrakcji.",
+    "faq3q": "Czy warto rezerwować popularne atrakcje z wyprzedzeniem?",
+    "faq3a": "W przypadku popularnych muzeów, zabytków i wycieczek jednodniowych wcześniejsza rezerwacja może oszczędzić czas i pomóc zdobyć dogodny termin. Jeśli plan może się zmienić, wybierz opcję z elastyczną rezygnacją. Daje to więcej swobody."
   },
   "ac": {
     "metaTitle": "Co robić w {city} | wycieczki, bilety i atrakcje",

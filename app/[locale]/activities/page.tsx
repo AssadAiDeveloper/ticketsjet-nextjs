@@ -6,6 +6,7 @@ import { alternatesFor } from "@/lib/i18nPages";
 import { countryName } from "@/lib/format";
 import { DEST_CC } from "@/lib/richPrice";
 import DestPhoto from "@/components/DestPhoto";
+import Faq from "@/components/Faq";
 import PhotoCredit from "@/components/PhotoCredit";
 import { allPhotos } from "@/lib/destinationPhotos";
 
@@ -22,13 +23,28 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
   setRequestLocale(locale);
   const t = await getTranslations("aci");
   const tp = await getTranslations("place");
-  const tc = await getTranslations("common");
   const photos = allPhotos();
+  const faq = [
+    { q: t("faq1q"), a: t("faq1a") },
+    { q: t("faq2q"), a: t("faq2a") },
+    { q: t("faq3q"), a: t("faq3a") },
+  ];
+  const faqLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
   return (
     <div className="mx-auto max-w-6xl px-4 py-14">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
       <p className="font-mono text-xs uppercase tracking-[0.3em] text-amber-deep">{t("kicker")}</p>
       <h1 className="font-display mt-2 text-4xl font-extrabold tracking-tight text-ink">{t("h1")}</h1>
       <p className="mt-3 max-w-xl text-slate">{t("lead")}</p>
+      <section className="mt-8 max-w-3xl">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-ink">{t("introTitle")}</h2>
+        <p className="mt-4 leading-relaxed text-slate">{t("introP1")}</p>
+        <p className="mt-4 leading-relaxed text-slate">{t("introP2")}</p>
+      </section>
       <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {ACTIVITY_CITIES.map((c) => (
           <li key={c.slug}>
@@ -43,6 +59,12 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           </li>
         ))}
       </ul>
+      <section className="mt-14 max-w-3xl">
+        <h2 className="font-display text-2xl font-bold tracking-tight text-ink">{t("faqTitle")}</h2>
+        <div className="mt-5">
+          <Faq items={faq} />
+        </div>
+      </section>
     </div>
   );
 }

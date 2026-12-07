@@ -573,7 +573,17 @@
     "metaDesc": "Eén pagina per bestemming: vluchten, een plek om te slapen, activiteiten en reisbenodigdheden op één plek.",
     "kicker": "Plan een reis",
     "h1": "Kies een bestemming en plan de hele reis",
-    "lead": "Vluchten, hotels, activiteiten en reisbenodigdheden per stad, op één pagina."
+    "lead": "Vluchten, hotels, activiteiten en reisbenodigdheden per stad, op één pagina.",
+    "introTitle": "Zo gebruik je deze bestemmingsgidsen",
+    "introP1": "Een bestemming kiezen vanaf Amsterdam begint met de reistijd. Veel Europese steden liggen binnen drie uur vliegen, handig voor een korte citytrip. Met een langere vlucht bereik je het Middellandse Zeegebied, het Midden-Oosten en verder, wat beter past bij een week of meer. Kijk ook naar het seizoen. Zuidelijke steden kunnen in de zomer erg warm zijn, terwijl noordelijke hoofdsteden vaak prettiger zijn in de late lente of vroege herfst. Je budget en reisstijl tellen net zo zwaar als de afstand. Sommige plekken passen bij musea, eten en wandelen, andere bij strand of een mix van beide.",
+    "introP2": "Elke bestemmingspagina op TicketsJet brengt de praktische onderdelen samen. Je kunt vluchten vanaf Amsterdam bekijken, ideeën voor hotels zien en activiteiten op dezelfde plek ontdekken. De gids wijst ook op lokaal vervoer, het weer en handige reisdiensten, zodat je de hele reis kunt plannen zonder tussen veel sites te schakelen. Kies hieronder een stad om te zien hoe een reis er daar uitziet en of die past bij je plannen.",
+    "faqTitle": "Vragen over onze bestemmingsgidsen",
+    "faq1q": "Hoe kies ik een bestemming voor een korte trip?",
+    "faq1a": "Begin met de vliegtijd en het soort reis dat je wilt maken. Steden met een korte vlucht vanaf Amsterdam zijn makkelijker voor een weekend of een paar dagen. Heb je meer tijd, dan kan een langere vlucht de moeite zijn voor een ander klimaat of een andere cultuur.",
+    "faq2q": "Wat vind ik op elke bestemmingspagina?",
+    "faq2a": "Elke pagina brengt vluchten, plekken om te overnachten, dingen om te doen en praktische reisinformatie voor één stad samen. Het idee is dat je de belangrijkste delen van je reis op één plek kunt plannen. Daarna kun je via de links opties vergelijken en boeken bij de aanbieder.",
+    "faq3q": "Zijn reistips voor elk seizoen hetzelfde?",
+    "faq3a": "Nee. Weer, drukte en daglicht verschillen sterk per seizoen, vooral tussen noordelijke en zuidelijke bestemmingen. Bekijk welke maanden bij de stad passen en stem dat af op het soort reis dat je wilt maken."
   },
   "dp": {
     "metaTitle": "Plan een reis naar {city} | vluchten, hotels & activiteiten",
@@ -616,7 +626,17 @@
     "metaDesc": "Vind populaire tours, attractietickets en activiteiten in topreissteden, met tips om vooruit te boeken.",
     "kicker": "Activiteiten",
     "h1": "Doen & zien",
-    "lead": "Kies een stad voor populaire tours en tickets, plus tips om je bezoek te plannen."
+    "lead": "Kies een stad voor populaire tours en tickets, plus tips om je bezoek te plannen.",
+    "introTitle": "Activiteiten vinden en boeken",
+    "introP1": "TicketsJet verzamelt tours, tickets en activiteiten voor populaire steden, zodat je vooraf kunt zien wat er te doen is. Je vindt rondleidingen, tickets voor musea en attracties, food ervaringen, dagtrips en lokale activiteiten voor verschillende schema's en interesses. Elke stadspagina zet opties op één plek, waardoor je makkelijker kunt vergelijken wat bij een korte break of een langere reis past. Zo kun je plannen afstemmen op je tijd, budget en het soort ervaring dat je zoekt.",
+    "introP2": "Wanneer je een activiteit kiest, boek je direct bij de aanbieder die de activiteit uitvoert. Controleer voor je bevestigt een paar dingen: of gratis annuleren mogelijk is, waar het ontmoetingspunt is en in welke taal de gids spreekt. Kijk ook naar wat inbegrepen is, hoe lang de activiteit duurt en of je een mobiel ticket of een geprint ticket nodig hebt. Voor drukke attracties is vooraf boeken handig, terwijl flexibele opties beter zijn als je plannen kunnen veranderen.",
+    "faqTitle": "Vragen over het boeken van activiteiten",
+    "faq1q": "Boek ik activiteiten via TicketsJet?",
+    "faq1a": "Nee. TicketsJet helpt je opties te vinden en te vergelijken, maar je boekt direct bij de aanbieder die de tour of activiteit uitvoert. De boeking, betaling en bevestiging lopen via die aanbieder.",
+    "faq2q": "Waar moet ik op letten voor ik boek?",
+    "faq2a": "Controleer de voorwaarden voor gratis annuleren, het ontmoetingspunt en de taal van de gids. Kijk ook naar de starttijd, de duur en wat er in de prijs is inbegrepen. Zo voorkom je verrassingen op de dag zelf.",
+    "faq3q": "Moet ik populaire attracties vooraf boeken?",
+    "faq3a": "Voor drukke musea, bezienswaardigheden en dagtrips kan vooraf boeken tijd besparen en helpen om de gewenste tijd te krijgen. Als je planning kan veranderen, kies dan een optie met flexibele annulering. Dat geeft meer ruimte om je plannen aan te passen."
   },
   "ac": {
     "metaTitle": "Doen & zien in {city} | tours, tickets en activiteiten",

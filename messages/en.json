@@ -573,7 +573,17 @@
     "metaDesc": "One page per destination: flights, a place to stay, things to do and travel essentials, all in one place.",
     "kicker": "Plan a trip",
     "h1": "Pick a destination, plan the whole trip",
-    "lead": "Flights, hotels, things to do and travel essentials for each city, gathered on one page."
+    "lead": "Flights, hotels, things to do and travel essentials for each city, gathered on one page.",
+    "introTitle": "How to use these destination guides",
+    "introP1": "Choosing a destination from Amsterdam starts with travel time. Many European cities are under three hours by air, which suits a short city break. Longer flights open up the Mediterranean, the Middle East and beyond, which works better for a week or more when you want time to settle in. Think about the season too. Southern cities can be very hot in summer, while northern capitals are often easier in late spring or early autumn. Your budget and travel style matter as much as distance. Some places fit museums, food and walking, while others are better for beaches or a mix of both.",
+    "introP2": "Each destination page on TicketsJet brings the practical pieces together. You can check flight options from Amsterdam, look at hotel ideas and browse things to do in the same place. The guide also points to local transport, weather and useful travel services, so you can plan the full trip without jumping between many sites. Pick a city below to see what a trip there looks like and decide if it fits your dates and plans.",
+    "faqTitle": "Questions about our destination guides",
+    "faq1q": "How do I pick a destination for a short trip?",
+    "faq1a": "Start with flight time and the kind of trip you want. Cities within a short flight from Amsterdam are easier for a weekend or a few days. If you have more time, a longer flight can be worth it for a different climate or culture.",
+    "faq2q": "What can I find on each destination page?",
+    "faq2a": "Each page brings together flights, places to stay, things to do and practical travel information for one city. The goal is to help you plan the main parts of the trip in one place. You can then follow the links to compare options and book with the provider.",
+    "faq3q": "Are the travel tips the same for every season?",
+    "faq3a": "No. Weather, crowds and daylight change a lot by season, especially between northern and southern destinations. Check the best months for the city you choose and match them with the kind of trip you want."
   },
   "dp": {
     "metaTitle": "Plan a Trip to {city} | Flights, Hotels & Things to Do",
@@ -616,7 +626,17 @@
     "metaDesc": "Find popular tours, attraction tickets and activities in top travel cities, with tips for booking ahead.",
     "kicker": "Activities",
     "h1": "Things to do",
-    "lead": "Pick a city to see popular tours and tickets, plus tips for planning your visit."
+    "lead": "Pick a city to see popular tours and tickets, plus tips for planning your visit.",
+    "introTitle": "How to find and book activities",
+    "introP1": "TicketsJet brings together tours, tickets and activities for popular cities, so you can see what is available before you arrive. You will find walking tours, museum and attraction tickets, food experiences, day trips and local activities that fit different schedules and interests. Each city page gathers options in one place, which makes it easier to compare what to do on a short break or a longer stay. You can use the list to match plans to your time, budget and the kind of experience you want.",
+    "introP2": "When you choose an activity, you book directly with the provider that runs it. Before you confirm, check a few details: whether free cancellation is offered, where the meeting point is, and which language the guide uses. It also helps to read what is included, how long the activity lasts and whether you need a mobile ticket or a printed one. Booking ahead can be useful for busy attractions, while flexible options are better when your plans may change.",
+    "faqTitle": "Questions about booking activities",
+    "faq1q": "Do I book activities through TicketsJet?",
+    "faq1a": "No. TicketsJet helps you find and compare options, but you book directly with the provider that runs the tour or activity. The booking details, payment and confirmation are handled by that provider.",
+    "faq2q": "What should I check before booking?",
+    "faq2a": "Check the free cancellation terms, the meeting point and the language of the guide. Also look at the start time, duration and what is included in the price. These details help you avoid surprises on the day.",
+    "faq3q": "Should I book popular attractions in advance?",
+    "faq3a": "For busy museums, landmarks and day trips, booking ahead can save time and help you get the slot you want. If your schedule may change, look for an option with flexible cancellation. That gives you more room to adjust your plans."
   },
   "ac": {
     "metaTitle": "Things to Do in {city} | Tours, Tickets & Activities",
