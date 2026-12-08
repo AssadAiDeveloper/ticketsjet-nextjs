@@ -2,6 +2,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import { allPosts, getPostContent } from "@/lib/blog";
+import { stripMarkdownLinks } from "@/lib/blog/inline";
 import { SITE } from "@/lib/config";
 import { getPhoto } from "@/lib/destinationPhotos";
 import { alternatesFor } from "@/lib/i18nPages";
@@ -64,8 +65,8 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
               <p className="font-mono text-[11px] uppercase tracking-widest text-slate">
                 {fullDate(meta.published, locale)} · {t("minutes", { n: meta.minutes })}
               </p>
-              <h2 className="font-display mt-2 text-lg font-bold leading-snug text-ink group-hover:text-amber-deep">{content.title}</h2>
-              <p className="mt-3 flex-1 text-sm leading-relaxed text-slate">{content.description}</p>
+              <h2 className="font-display mt-2 text-lg font-bold leading-snug text-ink group-hover:text-amber-deep">{stripMarkdownLinks(content.title)}</h2>
+              <p className="mt-3 flex-1 text-sm leading-relaxed text-slate">{stripMarkdownLinks(content.description)}</p>
               <p className="mt-4 text-sm font-semibold text-amber-deep">{t("read")}</p>
             </Link>
           );

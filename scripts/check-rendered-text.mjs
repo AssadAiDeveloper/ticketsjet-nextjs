@@ -34,10 +34,12 @@ function visibleText(html) {
 
 const routeDir = `${path.sep}cheap-flights${path.sep}`;
 const destinationDir = `${path.sep}destinations${path.sep}`;
+const blogDir = `${path.sep}blog${path.sep}`;
 const allHtmlFiles = walk(appDir).filter((file) => file.endsWith(".html"));
 const files = allHtmlFiles.filter(
   (file) => file.includes(routeDir) || file.includes(destinationDir),
 );
+const blogFiles = allHtmlFiles.filter((file) => file.includes(blogDir));
 
 if (!files.length) {
   console.error("check-rendered-text: no prerendered route or destination pages found");
@@ -72,8 +74,17 @@ for (const file of allHtmlFiles) {
   }
 }
 
+for (const file of blogFiles) {
+  const text = visibleText(readFileSync(file, "utf8"));
+  if (text.includes("](/")) {
+    failed = true;
+    console.error(`check-rendered-text: raw markdown link in ${path.relative(process.cwd(), file)}`);
+  }
+}
+
 console.log(`check-rendered-text: ${files.length} route and destination pages checked`);
 console.log(`check-rendered-text: ${allHtmlFiles.length} HTML files checked for data URI icons`);
+console.log(`check-rendered-text: ${blogFiles.length} blog HTML files checked for raw markdown links`);
 if (failed) {
   console.error("check-rendered-text: FAILED");
   process.exit(1);

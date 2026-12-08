@@ -8,6 +8,7 @@ import { SITE, AUTHOR } from "@/lib/config";
 import AdSlot from "@/components/AdSlot";
 import Faq from "@/components/Faq";
 import PostBody from "@/components/PostBody";
+import { renderInline, stripMarkdownLinks } from "@/lib/blog/inline";
 import { alternatesFor } from "@/lib/i18nPages";
 import { fullDate } from "@/lib/format";
 import { isIndexed } from "@/lib/seo";
@@ -27,8 +28,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const meta = getPostMeta(slug);
   if (!meta) return {};
   const { content, locale: actualLocale } = getPostContent(slug, locale);
-  const title = content.title;
-  const description = content.description;
+  const title = stripMarkdownLinks(content.title);
+  const description = stripMarkdownLinks(content.description);
   const isFallback = actualLocale !== locale;
   const prefix = locale === "en" ? "" : `/${locale}`;
   const locs = localesForPost(slug);
@@ -83,7 +84,7 @@ export default async function PostPage({ params }: Props) {
     ? {
         "@context": "https://schema.org",
         "@type": "FAQPage",
-        mainEntity: content.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+        mainEntity: content.faq.map((f) => ({ "@type": "Question", name: stripMarkdownLinks(f.q), acceptedAnswer: { "@type": "Answer", text: stripMarkdownLinks(f.a) } })),
       }
     : null;
 
@@ -151,7 +152,7 @@ export default async function PostPage({ params }: Props) {
         {content.faq && content.faq.length > 0 && (
           <section className="mt-10">
             <h2 className="font-display text-2xl font-bold text-ink">{t("faqTitle")}</h2>
-            <div className="mt-4"><Faq items={content.faq.map((f) => ({ q: f.q, a: f.a }))} /></div>
+            <div className="mt-4"><Faq items={content.faq.map((f) => ({ q: stripMarkdownLinks(f.q), a: renderInline(f.a) }))} /></div>
           </section>
         )}
         <AdSlot slot="6666666666" className="my-10 !px-0" />

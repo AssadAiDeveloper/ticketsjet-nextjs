@@ -1,4 +1,5 @@
-import type { Block } from "@/lib/blog/types";
+﻿import type { Block } from "@/lib/blog/types";
+import { renderInline, stripMarkdownLinks } from "@/lib/blog/inline";
 
 function slugifyText(s: string) {
   return s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
@@ -15,10 +16,11 @@ export default function PostBody({ blocks }: { blocks: Block[] }) {
           <ul className="mt-2 space-y-1 text-sm">
             {h2s.map((b, i) => {
               const bb = b as { t: "h2"; text: string; id?: string };
-              const id = bb.id || slugifyText(bb.text);
+              const plain = stripMarkdownLinks(bb.text);
+              const id = bb.id || slugifyText(plain);
               return (
                 <li key={i}>
-                  <a href={`#${id}`} className="text-slate hover:text-amber-deep">{bb.text}</a>
+                  <a href={`#${id}`} className="text-slate hover:text-amber-deep">{plain}</a>
                 </li>
               );
             })}
@@ -26,18 +28,19 @@ export default function PostBody({ blocks }: { blocks: Block[] }) {
         </nav>
       )}
       {blocks.map((b, i) => {
-        if (b.t === "p") return <p key={i}>{b.text}</p>;
+        if (b.t === "p") return <p key={i}>{renderInline(b.text)}</p>;
         if (b.t === "h2" || b.t === "h3") {
           const bb = b as { t: "h2" | "h3"; text: string; id?: string };
-          const id = bb.id || slugifyText(bb.text);
+          const plain = stripMarkdownLinks(bb.text);
+          const id = bb.id || slugifyText(plain);
           const Tag = bb.t === "h2" ? "h2" : "h3";
-          return <Tag key={i} id={id} className={bb.t === "h2" ? "font-display mt-8 text-2xl font-bold text-ink" : "font-display mt-6 text-xl font-bold text-ink"}>{bb.text}</Tag>;
+          return <Tag key={i} id={id} className={bb.t === "h2" ? "font-display mt-8 text-2xl font-bold text-ink" : "font-display mt-6 text-xl font-bold text-ink"}>{renderInline(bb.text)}</Tag>;
         }
         if (b.t === "ul" || b.t === "ol") {
           const Tag = b.t === "ul" ? "ul" : "ol";
           return (
             <Tag key={i} className="ms-6 list-disc space-y-1">
-              {b.items.map((it, j) => <li key={j}>{it}</li>)}
+              {b.items.map((it, j) => <li key={j}>{renderInline(it)}</li>)}
             </Tag>
           );
         }
@@ -47,13 +50,13 @@ export default function PostBody({ blocks }: { blocks: Block[] }) {
               <table className="min-w-full border-collapse text-sm">
                 <thead>
                   <tr>
-                    {b.head.map((h, j) => <th key={j} className="border border-mist bg-cloud px-3 py-2 text-start font-semibold text-ink">{h}</th>)}
+                    {b.head.map((h, j) => <th key={j} className="border border-mist bg-cloud px-3 py-2 text-start font-semibold text-ink">{renderInline(h)}</th>)}
                   </tr>
                 </thead>
                 <tbody>
                   {b.rows.map((row, r) => (
                     <tr key={r}>
-                      {row.map((cell, c) => <td key={c} className="border border-mist px-3 py-2 text-slate">{cell}</td>)}
+                      {row.map((cell, c) => <td key={c} className="border border-mist px-3 py-2 text-slate">{renderInline(cell)}</td>)}
                     </tr>
                   ))}
                 </tbody>
@@ -64,8 +67,8 @@ export default function PostBody({ blocks }: { blocks: Block[] }) {
         if (b.t === "callout") {
           return (
             <div key={i} className="my-6 rounded-2xl border border-amber/30 bg-amber/10 p-5">
-              {b.title && <p className="font-display text-lg font-bold text-ink">{b.title}</p>}
-              <p className="mt-2 text-sm leading-relaxed text-slate">{b.text}</p>
+              {b.title && <p className="font-display text-lg font-bold text-ink">{renderInline(b.title)}</p>}
+              <p className="mt-2 text-sm leading-relaxed text-slate">{renderInline(b.text)}</p>
             </div>
           );
         }
@@ -73,7 +76,7 @@ export default function PostBody({ blocks }: { blocks: Block[] }) {
           return (
             <figure key={i} className="my-6">
               <img src={b.src} alt={b.alt} loading="lazy" className="w-full rounded-2xl" />
-              {b.caption && <figcaption className="mt-2 text-xs text-slate">{b.caption}</figcaption>}
+              {b.caption && <figcaption className="mt-2 text-xs text-slate">{renderInline(b.caption)}</figcaption>}
             </figure>
           );
         }
