@@ -12,12 +12,13 @@ export default function PageHero({
   children?: React.ReactNode;
 }) {
   const p = (photoKey ? (heroPhotos as any)[photoKey] : null) as (Photo & { author?: string; authorUrl?: string; photoUrl?: string }) | null;
+  const altText = typeof p?.alt === "string" ? p.alt : p?.alt?.en || "";
   return (
     <section className="relative z-20 isolate overflow-x-clip bg-ink">
       {p && (
         <Image
           src={`${p.url}?w=1600&q=80&auto=format&fit=crop&crop=entropy`}
-          alt={p.alt || ""}
+          alt={altText || ""}
           fill
           priority
           fetchPriority="high"

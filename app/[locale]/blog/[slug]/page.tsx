@@ -12,7 +12,7 @@ import { renderInline, stripMarkdownLinks } from "@/lib/blog/inline";
 import { alternatesFor } from "@/lib/i18nPages";
 import { fullDate } from "@/lib/format";
 import { isIndexed } from "@/lib/seo";
-import { getPhoto, unsplashSized } from "@/lib/destinationPhotos";
+import { getPhoto, photoAlt, unsplashSized } from "@/lib/destinationPhotos";
 
 export const revalidate = 86400;
 
@@ -34,6 +34,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const prefix = locale === "en" ? "" : `/${locale}`;
   const locs = localesForPost(slug);
   const photo = meta.heroPhoto ? getPhoto(meta.heroPhoto) : null;
+  const alt = photoAlt(photo, locale) || title;
   const languages = Object.fromEntries(locs.map((l) => [l, l === "en" ? `/blog/${slug}` : `/${l}/blog/${slug}`]));
   languages["x-default"] = `/blog/${slug}`;
   return {
@@ -43,7 +44,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ? { canonical: `/${actualLocale === "en" ? "" : actualLocale + "/"}blog/${slug}`.replace("//", "/"), languages }
       : { canonical: `/${locale === "en" ? "" : locale + "/"}blog/${slug}`.replace("//", "/"), languages },
     robots: isFallback ? { index: false, follow: true } : undefined,
-    openGraph: { type: "article", title, description, publishedTime: meta.published, modifiedTime: meta.updated ?? meta.published, images: photo && photo.url ? [{ url: unsplashSized(photo.url, 1200, 630), width: 1200, height: 630, alt: photo.alt || title }] : (meta.image ? [meta.image.src] : [`${prefix}/opengraph-image`]) },
+    openGraph: { type: "article", title, description, publishedTime: meta.published, modifiedTime: meta.updated ?? meta.published, images: photo && photo.url ? [{ url: unsplashSized(photo.url, 1200, 630), width: 1200, height: 630, alt }] : (meta.image ? [meta.image.src] : [`${prefix}/opengraph-image`]) },
     twitter: { card: "summary_large_image", title, description, images: photo && photo.url ? [unsplashSized(photo.url, 1200, 630)] : undefined },
   };
 }
@@ -121,7 +122,7 @@ export default async function PostPage({ params }: Props) {
           <figure className="my-6">
             <Image
               src={`${photo.url}?w=1600&q=80&auto=format&fit=crop`}
-              alt={photo.alt || title}
+              alt={photoAlt(photo, locale) || title}
               width={photo.width || 1600}
               height={photo.height || 900}
               sizes="(min-width: 768px) 768px, 50vw"
@@ -132,15 +133,6 @@ export default async function PostPage({ params }: Props) {
               className="w-full rounded-2xl"
               style={{ backgroundColor: photo.color || undefined }}
             />
-            {photo.author && (
-              <figcaption className="mt-2 text-xs text-slate">
-                Photo:{" "}
-                <a href={photo.authorUrl} target="_blank" rel="noopener noreferrer" className="underline hover:text-amber-deep">
-                  {photo.author}
-                </a>{" "}
-                on Unsplash
-              </figcaption>
-            )}
           </figure>
         )}
         {isEu261Article && (

@@ -3,7 +3,7 @@ type Photo = {
   url: string;
   blur_hash?: string | null;
   color?: string | null;
-  alt?: string;
+  alt?: string | { en: string; nl: string; ar: string };
   width?: number;
   height?: number;
   author?: string;
@@ -14,6 +14,13 @@ type Photo = {
 function buildSrc(src: string, w: number) {
   const sep = src.includes("?") ? "&" : "?";
   return `${src}${sep}w=${w}&q=70&auto=format&fit=crop&crop=entropy`;
+}
+
+function pickAlt(alt: Photo["alt"], locale?: string): string {
+  if (!alt) return "";
+  if (typeof alt === "string") return alt;
+  const l = locale === "nl" || locale === "ar" ? locale : "en";
+  return alt[l] || alt.en || "";
 }
 
 export default function DestPhoto({
@@ -36,7 +43,7 @@ export default function DestPhoto({
   country?: string;
 }) {
   if (!photo || !photo.url) return null;
-  const altText = alt || photo.alt || code;
+  const altText = alt || pickAlt(photo.alt, locale) || code;
   const widths = [400, 640, 960];
   const srcSet = widths.map((w) => `${buildSrc(photo.url, w)} ${w}w`).join(", ");
   const src = buildSrc(photo.url, 640);

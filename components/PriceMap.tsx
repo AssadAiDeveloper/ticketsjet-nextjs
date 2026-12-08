@@ -11,6 +11,7 @@ import { fullDate } from "@/lib/format";
 import { WIDGETS } from "@/lib/config";
 import DestPhoto from "@/components/DestPhoto";
 import heroPhotos from "../data/destination-photos.json";
+import { photoAlt } from "@/lib/destinationPhotos";
 
 type Point = { code: string; name: string; country?: string; lat: number; lng: number; price: number; stops: number; depart: string | null; back: string | null };
 type Data = { origin: { code: string; name: string; lat: number; lng: number }; points: Point[] };
@@ -514,7 +515,7 @@ export default function PriceMap({ names = {}, initialOrigin }: { names?: Record
                 onMouseEnter={() => setHovered(p.code)} onMouseLeave={() => setHovered(null)}
                 className={`flex items-center gap-3 border-b border-mist p-3 transition hover:bg-cloud ${hovered === p.code ? "bg-cloud" : ""}`}>
                 <div className="h-10 w-14 shrink-0 overflow-hidden rounded-lg bg-cloud">
-                  {photo && photo.url ? <img src={photo.url + "?w=120&q=60"} alt={photo.alt || p.name} className="h-full w-full object-cover" loading="lazy" /> : <div className="h-full w-full bg-gradient-to-br from-[#16324a] to-[#0b1b2b]" />}
+                  {photo && photo.url ? <img src={photo.url + "?w=120&q=60"} alt={photoAlt(photo as any, locale) || p.name} className="h-full w-full object-cover" loading="lazy" /> : <div className="h-full w-full bg-gradient-to-br from-[#16324a] to-[#0b1b2b]" />}
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-center gap-2">

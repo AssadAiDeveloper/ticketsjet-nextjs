@@ -4,6 +4,6 @@ export const meta: PostMeta = {
   slug: "power-banks-batteries-on-planes",
   published: "2026-12-08",
   minutes: 8,
-  heroPhoto: "AMS",
+  heroPhoto: "PWRBNK",
   related: ["cabin-baggage-rules-avoid-fees", "liquids-in-hand-luggage-eu", "schiphol-airport-guide"],
 };

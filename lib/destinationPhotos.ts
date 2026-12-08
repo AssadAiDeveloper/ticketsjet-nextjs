@@ -1,11 +1,13 @@
 import photos from "../data/destination-photos.json";
 
+export type LocalizedAlt = { en: string; nl: string; ar: string };
+
 export type DestinationPhoto = {
   id: string;
   url: string;
   blur_hash?: string | null;
   color?: string | null;
-  alt?: string;
+  alt?: string | LocalizedAlt;
   width?: number;
   height?: number;
   author?: string;
@@ -18,6 +20,13 @@ const data = photos as Record<string, DestinationPhoto>;
 
 export function getPhoto(code: string): DestinationPhoto | null {
   return data[code.toUpperCase()] || null;
+}
+
+export function photoAlt(photo: DestinationPhoto | null | undefined, locale?: string): string {
+  if (!photo?.alt) return "";
+  if (typeof photo.alt === "string") return photo.alt;
+  const l = locale === "nl" || locale === "ar" ? locale : "en";
+  return photo.alt[l] || photo.alt.en || "";
 }
 
 /** Build a sized Unsplash URL (keeps existing query params, sets w/h/fit/q/auto). */
