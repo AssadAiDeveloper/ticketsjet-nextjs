@@ -1,0 +1,9 @@
+﻿import type { PostMeta } from "@/lib/blog/types";
+
+export const meta: PostMeta = {
+  slug: "airport-security-tips-faster",
+  published: "2026-12-08",
+  minutes: 7,
+  heroPhoto: "AMS",
+  related: ["liquids-in-hand-luggage-eu", "power-banks-batteries-on-planes", "schiphol-airport-guide"],
+};

@@ -23,8 +23,12 @@ import { meta as m19 } from "../../content/posts/missed-connection-flight-rights
 import { meta as m20 } from "../../content/posts/power-banks-batteries-on-planes/meta";
 import { meta as m21 } from "../../content/posts/liquids-in-hand-luggage-eu/meta";
 import { meta as m22 } from "../../content/posts/compare-flight-prices-total-cost/meta";
+import { meta as m23 } from "../../content/posts/flight-booking-name-mistake/meta";
+import { meta as m24 } from "../../content/posts/online-check-in-vs-airport-check-in/meta";
+import { meta as m25 } from "../../content/posts/travel-documents-checklist-europe/meta";
+import { meta as m26 } from "../../content/posts/airport-security-tips-faster/meta";
 
-export const POST_SLUGS = ["how-to-find-cheap-flights", "hotel-booking-mistakes", "car-rental-guide", "flight-delay-compensation-eu261", "esim-vs-local-sim-vs-roaming", "schiphol-airport-guide", "baggage-fees-cabin-bag-guide", "train-vs-flight-europe", "multi-city-open-jaw-flights", "first-hour-after-landing", "eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights", "lost-delayed-damaged-luggage-what-to-do", "eindhoven-airport-guide", "rotterdam-the-hague-airport-guide", "brussels-airport-from-the-netherlands", "cabin-baggage-rules-avoid-fees", "missed-connection-flight-rights", "power-banks-batteries-on-planes", "liquids-in-hand-luggage-eu", "compare-flight-prices-total-cost"] as const;
+export const POST_SLUGS = ["how-to-find-cheap-flights", "hotel-booking-mistakes", "car-rental-guide", "flight-delay-compensation-eu261", "esim-vs-local-sim-vs-roaming", "schiphol-airport-guide", "baggage-fees-cabin-bag-guide", "train-vs-flight-europe", "multi-city-open-jaw-flights", "first-hour-after-landing", "eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights", "lost-delayed-damaged-luggage-what-to-do", "eindhoven-airport-guide", "rotterdam-the-hague-airport-guide", "brussels-airport-from-the-netherlands", "cabin-baggage-rules-avoid-fees", "missed-connection-flight-rights", "power-banks-batteries-on-planes", "liquids-in-hand-luggage-eu", "compare-flight-prices-total-cost", "flight-booking-name-mistake", "online-check-in-vs-airport-check-in", "travel-documents-checklist-europe", "airport-security-tips-faster"] as const;
 
 export const HOME_SLUGS = ["how-to-find-cheap-flights", "baggage-fees-cabin-bag-guide", "flight-delay-compensation-eu261"] as const;
 
@@ -51,6 +55,10 @@ const METAS: Record<string, PostMeta> = {
   "power-banks-batteries-on-planes": m20,
   "liquids-in-hand-luggage-eu": m21,
   "compare-flight-prices-total-cost": m22,
+  "flight-booking-name-mistake": m23,
+  "online-check-in-vs-airport-check-in": m24,
+  "travel-documents-checklist-europe": m25,
+  "airport-security-tips-faster": m26,
 };
 
 // Content registry: slug -> locale -> PostContent
@@ -142,6 +150,22 @@ import { content as c22_en } from "../../content/posts/compare-flight-prices-tot
 import { content as c22_ar } from "../../content/posts/compare-flight-prices-total-cost/ar";
 import { content as c22_nl } from "../../content/posts/compare-flight-prices-total-cost/nl";
 
+import { content as c23_en } from "../../content/posts/flight-booking-name-mistake/en";
+import { content as c23_ar } from "../../content/posts/flight-booking-name-mistake/ar";
+import { content as c23_nl } from "../../content/posts/flight-booking-name-mistake/nl";
+
+import { content as c24_en } from "../../content/posts/online-check-in-vs-airport-check-in/en";
+import { content as c24_ar } from "../../content/posts/online-check-in-vs-airport-check-in/ar";
+import { content as c24_nl } from "../../content/posts/online-check-in-vs-airport-check-in/nl";
+
+import { content as c25_en } from "../../content/posts/travel-documents-checklist-europe/en";
+import { content as c25_ar } from "../../content/posts/travel-documents-checklist-europe/ar";
+import { content as c25_nl } from "../../content/posts/travel-documents-checklist-europe/nl";
+
+import { content as c26_en } from "../../content/posts/airport-security-tips-faster/en";
+import { content as c26_ar } from "../../content/posts/airport-security-tips-faster/ar";
+import { content as c26_nl } from "../../content/posts/airport-security-tips-faster/nl";
+
 const CONTENT: Record<string, Record<string, PostContent>> = {
   "how-to-find-cheap-flights": { en: c1_en, ar: c1_ar, nl: c1_nl },
   "hotel-booking-mistakes": { en: c2_en, ar: c2_ar, nl: c2_nl },
@@ -165,6 +189,10 @@ const CONTENT: Record<string, Record<string, PostContent>> = {
   "power-banks-batteries-on-planes": { en: c20_en, ar: c20_ar, nl: c20_nl },
   "liquids-in-hand-luggage-eu": { en: c21_en, ar: c21_ar, nl: c21_nl },
   "compare-flight-prices-total-cost": { en: c22_en, ar: c22_ar, nl: c22_nl },
+  "flight-booking-name-mistake": { en: c23_en, ar: c23_ar, nl: c23_nl },
+  "online-check-in-vs-airport-check-in": { en: c24_en, ar: c24_ar, nl: c24_nl },
+  "travel-documents-checklist-europe": { en: c25_en, ar: c25_ar, nl: c25_nl },
+  "airport-security-tips-faster": { en: c26_en, ar: c26_ar, nl: c26_nl },
 };
 
 export function allPosts() {
