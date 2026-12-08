@@ -19,8 +19,12 @@ import { meta as m15 } from "../../content/posts/eindhoven-airport-guide/meta";
 import { meta as m16 } from "../../content/posts/rotterdam-the-hague-airport-guide/meta";
 import { meta as m17 } from "../../content/posts/brussels-airport-from-the-netherlands/meta";
 import { meta as m18 } from "../../content/posts/cabin-baggage-rules-avoid-fees/meta";
+import { meta as m19 } from "../../content/posts/missed-connection-flight-rights/meta";
+import { meta as m20 } from "../../content/posts/power-banks-batteries-on-planes/meta";
+import { meta as m21 } from "../../content/posts/liquids-in-hand-luggage-eu/meta";
+import { meta as m22 } from "../../content/posts/compare-flight-prices-total-cost/meta";
 
-export const POST_SLUGS = ["how-to-find-cheap-flights", "hotel-booking-mistakes", "car-rental-guide", "flight-delay-compensation-eu261", "esim-vs-local-sim-vs-roaming", "schiphol-airport-guide", "baggage-fees-cabin-bag-guide", "train-vs-flight-europe", "multi-city-open-jaw-flights", "first-hour-after-landing", "eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights", "lost-delayed-damaged-luggage-what-to-do", "eindhoven-airport-guide", "rotterdam-the-hague-airport-guide", "brussels-airport-from-the-netherlands", "cabin-baggage-rules-avoid-fees"] as const;
+export const POST_SLUGS = ["how-to-find-cheap-flights", "hotel-booking-mistakes", "car-rental-guide", "flight-delay-compensation-eu261", "esim-vs-local-sim-vs-roaming", "schiphol-airport-guide", "baggage-fees-cabin-bag-guide", "train-vs-flight-europe", "multi-city-open-jaw-flights", "first-hour-after-landing", "eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights", "lost-delayed-damaged-luggage-what-to-do", "eindhoven-airport-guide", "rotterdam-the-hague-airport-guide", "brussels-airport-from-the-netherlands", "cabin-baggage-rules-avoid-fees", "missed-connection-flight-rights", "power-banks-batteries-on-planes", "liquids-in-hand-luggage-eu", "compare-flight-prices-total-cost"] as const;
 
 export const HOME_SLUGS = ["how-to-find-cheap-flights", "baggage-fees-cabin-bag-guide", "flight-delay-compensation-eu261"] as const;
 
@@ -43,6 +47,10 @@ const METAS: Record<string, PostMeta> = {
   "rotterdam-the-hague-airport-guide": m16,
   "brussels-airport-from-the-netherlands": m17,
   "cabin-baggage-rules-avoid-fees": m18,
+  "missed-connection-flight-rights": m19,
+  "power-banks-batteries-on-planes": m20,
+  "liquids-in-hand-luggage-eu": m21,
+  "compare-flight-prices-total-cost": m22,
 };
 
 // Content registry: slug -> locale -> PostContent
@@ -118,6 +126,22 @@ import { content as c18_en } from "../../content/posts/cabin-baggage-rules-avoid
 import { content as c18_ar } from "../../content/posts/cabin-baggage-rules-avoid-fees/ar";
 import { content as c18_nl } from "../../content/posts/cabin-baggage-rules-avoid-fees/nl";
 
+import { content as c19_en } from "../../content/posts/missed-connection-flight-rights/en";
+import { content as c19_ar } from "../../content/posts/missed-connection-flight-rights/ar";
+import { content as c19_nl } from "../../content/posts/missed-connection-flight-rights/nl";
+
+import { content as c20_en } from "../../content/posts/power-banks-batteries-on-planes/en";
+import { content as c20_ar } from "../../content/posts/power-banks-batteries-on-planes/ar";
+import { content as c20_nl } from "../../content/posts/power-banks-batteries-on-planes/nl";
+
+import { content as c21_en } from "../../content/posts/liquids-in-hand-luggage-eu/en";
+import { content as c21_ar } from "../../content/posts/liquids-in-hand-luggage-eu/ar";
+import { content as c21_nl } from "../../content/posts/liquids-in-hand-luggage-eu/nl";
+
+import { content as c22_en } from "../../content/posts/compare-flight-prices-total-cost/en";
+import { content as c22_ar } from "../../content/posts/compare-flight-prices-total-cost/ar";
+import { content as c22_nl } from "../../content/posts/compare-flight-prices-total-cost/nl";
+
 const CONTENT: Record<string, Record<string, PostContent>> = {
   "how-to-find-cheap-flights": { en: c1_en, ar: c1_ar, nl: c1_nl },
   "hotel-booking-mistakes": { en: c2_en, ar: c2_ar, nl: c2_nl },
@@ -137,6 +161,10 @@ const CONTENT: Record<string, Record<string, PostContent>> = {
   "rotterdam-the-hague-airport-guide": { en: c16_en, ar: c16_ar, nl: c16_nl },
   "brussels-airport-from-the-netherlands": { en: c17_en, ar: c17_ar, nl: c17_nl },
   "cabin-baggage-rules-avoid-fees": { en: c18_en, ar: c18_ar, nl: c18_nl },
+  "missed-connection-flight-rights": { en: c19_en, ar: c19_ar, nl: c19_nl },
+  "power-banks-batteries-on-planes": { en: c20_en, ar: c20_ar, nl: c20_nl },
+  "liquids-in-hand-luggage-eu": { en: c21_en, ar: c21_ar, nl: c21_nl },
+  "compare-flight-prices-total-cost": { en: c22_en, ar: c22_ar, nl: c22_nl },
 };
 
 export function allPosts() {
