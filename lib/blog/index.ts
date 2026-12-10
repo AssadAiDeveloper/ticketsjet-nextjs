@@ -165,6 +165,12 @@ import { content as c25_nl } from "../../content/posts/travel-documents-checklis
 import { content as c26_en } from "../../content/posts/airport-security-tips-faster/en";
 import { content as c26_ar } from "../../content/posts/airport-security-tips-faster/ar";
 import { content as c26_nl } from "../../content/posts/airport-security-tips-faster/nl";
+import { content as c10_he } from "../../content/posts/first-hour-after-landing/he";
+import { content as c1_he } from "../../content/posts/how-to-find-cheap-flights/he";
+import { content as c9_he } from "../../content/posts/multi-city-open-jaw-flights/he";
+import { content as c5_he } from "../../content/posts/esim-vs-local-sim-vs-roaming/he";
+import { content as c8_he } from "../../content/posts/train-vs-flight-europe/he";
+
 import { content as c4_he } from "../../content/posts/flight-delay-compensation-eu261/he";
 import { content as c11_he } from "../../content/posts/eu261-flight-delay-compensation/he";
 import { content as c12_he } from "../../content/posts/cancelled-flight-rights-europe/he";
@@ -189,16 +195,16 @@ import { content as c26_he } from "../../content/posts/airport-security-tips-fas
 
 
 const CONTENT: Record<string, Record<string, PostContent>> = {
-  "how-to-find-cheap-flights": { en: c1_en, ar: c1_ar, nl: c1_nl },
+  "how-to-find-cheap-flights": { en: c1_en, ar: c1_ar, nl: c1_nl, he: c1_he },
   "hotel-booking-mistakes": { en: c2_en, ar: c2_ar, nl: c2_nl },
   "car-rental-guide": { en: c3_en, ar: c3_ar, nl: c3_nl },
   "flight-delay-compensation-eu261": { en: c4_en, ar: c4_ar, nl: c4_nl, he: c4_he },
-  "esim-vs-local-sim-vs-roaming": { en: c5_en, ar: c5_ar, nl: c5_nl },
+  "esim-vs-local-sim-vs-roaming": { en: c5_en, ar: c5_ar, nl: c5_nl, he: c5_he },
   "schiphol-airport-guide": { en: c6_en, ar: c6_ar, nl: c6_nl, he: c6_he },
   "baggage-fees-cabin-bag-guide": { en: c7_en, ar: c7_ar, nl: c7_nl, he: c7_he },
-  "train-vs-flight-europe": { en: c8_en, ar: c8_ar, nl: c8_nl },
-  "multi-city-open-jaw-flights": { en: c9_en, ar: c9_ar, nl: c9_nl },
-  "first-hour-after-landing": { en: c10_en, ar: c10_ar, nl: c10_nl },
+  "train-vs-flight-europe": { en: c8_en, ar: c8_ar, nl: c8_nl, he: c8_he },
+  "multi-city-open-jaw-flights": { en: c9_en, ar: c9_ar, nl: c9_nl, he: c9_he },
+  "first-hour-after-landing": { en: c10_en, ar: c10_ar, nl: c10_nl, he: c10_he },
   "eu261-flight-delay-compensation": { en: c11_en, ar: c11_ar, nl: c11_nl, he: c11_he },
   "cancelled-flight-rights-europe": { en: c12_en, ar: c12_ar, nl: c12_nl, he: c12_he },
   "denied-boarding-overbooking-rights": { en: c13_en, ar: c13_ar, nl: c13_nl, he: c13_he },
