@@ -4,7 +4,7 @@ import { Link } from "@/i18n/navigation";
 import SearchTabs from "@/components/SearchTabs";
 import Faq from "@/components/Faq";
 import { CARS_LINK } from "@/lib/config";
-import { allPosts, getPostContent, HOME_SLUGS, getPostMeta } from "@/lib/blog";
+import { allPosts, getPostContent, HOME_SLUGS, getPostMeta, localesForPost } from "@/lib/blog";
 import { getPhoto, photoAlt } from "@/lib/destinationPhotos";
 import { getFares, searchCode } from "@/lib/fares";
 import { cityName as locCity } from "@/lib/cityName";
@@ -151,13 +151,17 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
 
 
       {/* ============ GUIDES ============ */}
+      {(() => {
+        const guideSlugs = HOME_SLUGS.filter((slug) => localesForPost(slug).includes(locale));
+        if (guideSlugs.length === 0) return null;
+        return (
       <section className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
         <p className="font-mono text-xs uppercase tracking-[0.25em] text-amber-deep">{t("guidesKicker")}</p>
         <h2 className="font-display mt-2 text-xl font-semibold tracking-tight text-ink sm:text-2xl">
           {t("guidesTitle")}
         </h2>
         <div className="mt-10 grid gap-5 md:grid-cols-3">
-          {HOME_SLUGS.map((slug) => {
+          {guideSlugs.map((slug) => {
             const meta = getPostMeta(slug);
             if (!meta) return null;
             const c = getPostContent(slug, locale).content;
@@ -181,6 +185,8 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
           <Link href="/blog" className="text-sm font-semibold text-amber-deep underline">{t("allGuides")}</Link>
         </div>
       </section>
+        );
+      })()}
 
       <section className="mx-auto max-w-5xl px-4 py-10 sm:py-14">
         <div className="rounded-2xl bg-ink p-6 sm:p-8">

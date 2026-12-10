@@ -11,7 +11,7 @@ import { SITE } from "@/lib/config";
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const c = eu261Content(locale);
-  return { title: c.title, description: c.description, alternates: alternatesFor(locale, "/eu261-calculator"), robots: robotsFor(locale) };
+  return { title: c.title, description: c.description, alternates: alternatesFor(locale, "/eu261-calculator"), robots: robotsFor(locale, "/eu261-calculator") };
 }
 
 export default async function Eu261Page({ params }: { params: Promise<{ locale: string }> }) {

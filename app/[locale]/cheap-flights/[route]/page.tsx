@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: tr("metaDesc", { from, to }),
     alternates: alternatesFor(locale, `/cheap-flights/${slug(r.o, r.d)}`),
     // Without real price data the page is thin, so keep it out of the index.
-    robots: fares ? robotsFor(locale) : { index: false, follow: true },
+    robots: fares ? robotsFor(locale, `/cheap-flights/${slug(r.o, r.d)}`) : { index: false, follow: true },
   };
 }
 

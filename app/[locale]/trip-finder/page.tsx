@@ -37,7 +37,7 @@ export async function generateMetadata({ params, searchParams }: { params: Promi
     title: t("metaTitle"),
     description: t("metaDesc"),
     alternates: alternatesFor(locale, "/trip-finder"),
-    robots: searching ? { index: false, follow: true } : robotsFor(locale),
+    robots: searching ? { index: false, follow: true } : robotsFor(locale, "/trip-finder"),
   };
 }
 

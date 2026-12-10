@@ -9,6 +9,7 @@ import { ACTIVITY_CITIES, activityCity } from "@/lib/activities";
 import { ROUTES, slug as routeSlug } from "@/lib/routes";
 import Price from "@/components/Price";
 import { alternatesFor } from "@/lib/i18nPages";
+import { robotsFor } from "@/lib/seo";
 import { countryName } from "@/lib/format";
 import { DEST_CC, fillTokens } from "@/lib/richPrice";
 import { getRouteFares } from "@/lib/routeFares";
@@ -34,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const tp = await getTranslations({ locale, namespace: "place" });
   const k = c.iata.toLowerCase();
   const v = { city: tp(`${k}.name`), country: countryName(DEST_CC[k], locale) };
-  return { title: t("metaTitle", v), description: t("metaDesc", v), alternates: alternatesFor(locale, `/destinations/${c.slug}`) };
+  return { title: t("metaTitle", v), description: t("metaDesc", v), alternates: alternatesFor(locale, `/destinations/${c.slug}`), robots: robotsFor(locale, `/destinations/${c.slug}`) };
 }
 
 const card = "block h-full rounded-2xl border border-mist bg-white p-5 hover:border-amber";

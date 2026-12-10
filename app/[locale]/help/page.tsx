@@ -3,12 +3,13 @@ import type { Metadata } from "next";
 import HelpCenter from "@/components/HelpCenter";
 import { helpContent } from "@/lib/help";
 import { alternatesFor } from "@/lib/i18nPages";
+import { robotsFor } from "@/lib/seo";
 import { Link } from "@/i18n/navigation";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "help" });
-  return { title: t("metaTitle"), description: t("metaDesc"), alternates: alternatesFor(locale, "/help") };
+  return { title: t("metaTitle"), description: t("metaDesc"), alternates: alternatesFor(locale, "/help"), robots: robotsFor(locale, "/help") };
 }
 
 export default async function HelpPage({ params }: { params: Promise<{ locale: string }> }) {

@@ -39,7 +39,7 @@ export async function generateMetadata({ params, searchParams }: { params: Promi
     description: t("metaDesc"),
     alternates: alternatesFor(locale, "/flights"),
     // Individual search result pages aren't useful in Google; only the plain /flights page is indexed.
-    robots: flightSearch ? { index: false, follow: true } : robotsFor(locale),
+    robots: flightSearch ? { index: false, follow: true } : robotsFor(locale, "/flights"),
   };
 }
 

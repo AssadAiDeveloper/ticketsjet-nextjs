@@ -6,6 +6,7 @@ import { stripMarkdownLinks } from "@/lib/blog/inline";
 import { SITE } from "@/lib/config";
 import { getPhoto, photoAlt } from "@/lib/destinationPhotos";
 import { alternatesFor } from "@/lib/i18nPages";
+import { robotsFor } from "@/lib/seo";
 import { fullDate } from "@/lib/format";
 
 export const revalidate = 86400;
@@ -13,7 +14,7 @@ export const revalidate = 86400;
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: "blog" });
-  return { title: t("metaTitle"), description: t("metaDesc"), alternates: alternatesFor(locale, "/blog") };
+  return { title: t("metaTitle"), description: t("metaDesc"), alternates: alternatesFor(locale, "/blog"), robots: robotsFor(locale, "/blog") };
 }
 
 export default async function BlogPage({ params }: { params: Promise<{ locale: string }> }) {
