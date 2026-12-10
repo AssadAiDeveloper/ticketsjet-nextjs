@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Link } from "@/i18n/navigation";
 import { notFound } from "next/navigation";
-import { getPostMeta, getPostContent, localesForPost } from "@/lib/blog";
+import { getPostMeta, getPostContent, localesForPost, allPosts } from "@/lib/blog";
 import { SITE, AUTHOR } from "@/lib/config";
 import AdSlot from "@/components/AdSlot";
 import Faq from "@/components/Faq";
@@ -19,8 +19,7 @@ export const revalidate = 86400;
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
 export function generateStaticParams() {
-  const slugs = ["how-to-find-cheap-flights", "hotel-booking-mistakes", "car-rental-guide"];
-  return slugs.map((slug) => ({ slug }));
+  return allPosts().map((p) => ({ slug: p.slug }));
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {

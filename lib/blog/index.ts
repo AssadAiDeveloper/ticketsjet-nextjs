@@ -165,6 +165,13 @@ import { content as c25_nl } from "../../content/posts/travel-documents-checklis
 import { content as c26_en } from "../../content/posts/airport-security-tips-faster/en";
 import { content as c26_ar } from "../../content/posts/airport-security-tips-faster/ar";
 import { content as c26_nl } from "../../content/posts/airport-security-tips-faster/nl";
+import { content as c6_he } from "../../content/posts/schiphol-airport-guide/he";
+import { content as c7_he } from "../../content/posts/baggage-fees-cabin-bag-guide/he";
+import { content as c15_he } from "../../content/posts/eindhoven-airport-guide/he";
+import { content as c16_he } from "../../content/posts/rotterdam-the-hague-airport-guide/he";
+import { content as c17_he } from "../../content/posts/brussels-airport-from-the-netherlands/he";
+import { content as c18_he } from "../../content/posts/cabin-baggage-rules-avoid-fees/he";
+
 import { content as c19_he } from "../../content/posts/missed-connection-flight-rights/he";
 import { content as c20_he } from "../../content/posts/power-banks-batteries-on-planes/he";
 import { content as c21_he } from "../../content/posts/liquids-in-hand-luggage-eu/he";
@@ -181,8 +188,8 @@ const CONTENT: Record<string, Record<string, PostContent>> = {
   "car-rental-guide": { en: c3_en, ar: c3_ar, nl: c3_nl },
   "flight-delay-compensation-eu261": { en: c4_en, ar: c4_ar, nl: c4_nl },
   "esim-vs-local-sim-vs-roaming": { en: c5_en, ar: c5_ar, nl: c5_nl },
-  "schiphol-airport-guide": { en: c6_en, ar: c6_ar, nl: c6_nl },
-  "baggage-fees-cabin-bag-guide": { en: c7_en, ar: c7_ar, nl: c7_nl },
+  "schiphol-airport-guide": { en: c6_en, ar: c6_ar, nl: c6_nl, he: c6_he },
+  "baggage-fees-cabin-bag-guide": { en: c7_en, ar: c7_ar, nl: c7_nl, he: c7_he },
   "train-vs-flight-europe": { en: c8_en, ar: c8_ar, nl: c8_nl },
   "multi-city-open-jaw-flights": { en: c9_en, ar: c9_ar, nl: c9_nl },
   "first-hour-after-landing": { en: c10_en, ar: c10_ar, nl: c10_nl },
@@ -190,10 +197,10 @@ const CONTENT: Record<string, Record<string, PostContent>> = {
   "cancelled-flight-rights-europe": { en: c12_en, ar: c12_ar, nl: c12_nl },
   "denied-boarding-overbooking-rights": { en: c13_en, ar: c13_ar, nl: c13_nl },
   "lost-delayed-damaged-luggage-what-to-do": { en: c14_en, ar: c14_ar, nl: c14_nl },
-  "eindhoven-airport-guide": { en: c15_en, ar: c15_ar, nl: c15_nl },
-  "rotterdam-the-hague-airport-guide": { en: c16_en, ar: c16_ar, nl: c16_nl },
-  "brussels-airport-from-the-netherlands": { en: c17_en, ar: c17_ar, nl: c17_nl },
-  "cabin-baggage-rules-avoid-fees": { en: c18_en, ar: c18_ar, nl: c18_nl },
+  "eindhoven-airport-guide": { en: c15_en, ar: c15_ar, nl: c15_nl, he: c15_he },
+  "rotterdam-the-hague-airport-guide": { en: c16_en, ar: c16_ar, nl: c16_nl, he: c16_he },
+  "brussels-airport-from-the-netherlands": { en: c17_en, ar: c17_ar, nl: c17_nl, he: c17_he },
+  "cabin-baggage-rules-avoid-fees": { en: c18_en, ar: c18_ar, nl: c18_nl, he: c18_he },
   "missed-connection-flight-rights": { en: c19_en, ar: c19_ar, nl: c19_nl, he: c19_he },
   "power-banks-batteries-on-planes": { en: c20_en, ar: c20_ar, nl: c20_nl, he: c20_he },
   "liquids-in-hand-luggage-eu": { en: c21_en, ar: c21_ar, nl: c21_nl, he: c21_he },
