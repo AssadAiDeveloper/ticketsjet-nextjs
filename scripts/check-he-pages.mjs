@@ -113,12 +113,70 @@ for (const file of files) {
   }
 }
 
+function loadHeNoindexPaths() {
+  const p = path.join(ROOT, "lib", "seo.ts");
+  const src = fs.readFileSync(p, "utf8");
+  const m = src.match(/HE_NOINDEX_PATHS\s*=\s*new Set\(\[([\s\S]*?)\]\)/);
+  if (!m) throw new Error("Could not read HE_NOINDEX_PATHS from lib/seo.ts");
+  const items = [...m[1].matchAll(/"([^"]+)"/g)].map(x => x[1]);
+  return new Set(items);
+}
+const heNoindexPaths = loadHeNoindexPaths();
+
+function routePathFromRel(rel) {
+  // rel like "he/blog/foo.html" or "he.html"
+  let p = rel.replace(/\\/g, "/");
+  if (p === "he.html") return "/";
+  if (!p.startsWith("he/")) return "/" + p;
+  p = p.slice("he/".length);
+  if (p.endsWith("/index.html")) p = p.slice(0, -"/index.html".length);
+  else if (p.endsWith(".html")) p = p.slice(0, -".html".length);
+  return "/" + p;
+}
+
+function isNoindexHtml(html) {
+  return /<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html)
+    || /<meta[^>]+content=["'][^"']*noindex[^"']*["'][^>]+name=["']robots["']/i.test(html);
+}
+
 console.log(`check-he-pages: ${files.length} Hebrew pages checked, ${passed} passed, ${failures.length} failed`);
 for (const f of failures) {
   console.log(`FAIL ${f.rel} (${f.pct}% latin-only offending, ${f.offendingCount}/${f.total} words) samples: ${f.samples.join(", ")}`);
 }
 
-// Report failures for the quality gate. Do not fail the build; failing pages must be kept noindex and out of sitemap.
-if (failures.length > 0) {
-  console.log("check-he-pages: WARNING - failing pages must remain noindex and excluded from sitemap");
+// Enforce: failures are allowed only for pages listed in HE_NOINDEX_PATHS (expected noindex).
+// Also fail if any HE_NOINDEX_PATHS page is accidentally indexable.
+const unexpectedFailures = [];
+const expectedFailures = [];
+for (const f of failures) {
+  const route = routePathFromRel(f.rel);
+  if (heNoindexPaths.has(route)) expectedFailures.push({ ...f, route });
+  else unexpectedFailures.push({ ...f, route });
 }
+
+const accidentalIndexable = [];
+for (const file of files) {
+  const rel = path.relative(path.join(ROOT, ".next", "server", "app"), file).replace(/\\/g, "/");
+  const route = routePathFromRel(rel);
+  if (!heNoindexPaths.has(route)) continue;
+  const html = fs.readFileSync(file, "utf8");
+  if (!isNoindexHtml(html)) accidentalIndexable.push({ rel, route });
+}
+
+if (expectedFailures.length > 0) {
+  console.log(`check-he-pages: ${expectedFailures.length} expected failing page(s) are listed in HE_NOINDEX_PATHS (must remain noindex):`);
+  for (const f of expectedFailures) console.log(`  EXPECTED-FAIL ${f.route} (${f.rel})`);
+}
+if (accidentalIndexable.length > 0) {
+  console.log("check-he-pages: ERROR - pages in HE_NOINDEX_PATHS are accidentally indexable:");
+  for (const f of accidentalIndexable) console.log(`  INDEXABLE ${f.route} (${f.rel})`);
+}
+if (unexpectedFailures.length > 0) {
+  console.log("check-he-pages: ERROR - indexable Hebrew pages failed the quality gate:");
+  for (const f of unexpectedFailures) console.log(`  UNEXPECTED-FAIL ${f.route} (${f.rel})`);
+}
+
+if (unexpectedFailures.length > 0 || accidentalIndexable.length > 0) {
+  process.exit(1);
+}
+console.log("check-he-pages: OK (no unexpected failures; noindex list enforced)");
