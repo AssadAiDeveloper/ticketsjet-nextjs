@@ -1,7 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
-import { allPosts, getPostContent } from "@/lib/blog";
+import { allPosts, getPostContent, localesForPost } from "@/lib/blog";
 import { stripMarkdownLinks } from "@/lib/blog/inline";
 import { SITE } from "@/lib/config";
 import { getPhoto, photoAlt } from "@/lib/destinationPhotos";
@@ -22,7 +22,7 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
   setRequestLocale(locale);
   const t = await getTranslations("blog");
   const th = await getTranslations("home");
-  const posts = allPosts();
+  const posts = allPosts().filter((p) => localesForPost(p.slug).includes(locale));
   const items = posts.map((p) => ({ meta: p, content: getPostContent(p.slug, locale).content }));
   const prefix = locale === "en" ? "" : `/${locale}`;
   const breadcrumbLd = {

@@ -199,7 +199,12 @@
     "url": "https://images.unsplash.com/photo-1548092304-e0205cb0031b",
     "blur_hash": "LnJRjp.8D*Rj_4tSM{WBbHRiRjog",
     "color": "#f3f3f3",
-    "alt": "white concrete buildings",
+    "alt": {
+      "en": "White modern buildings in Brussels",
+      "nl": "Witte moderne gebouwen in Brussel",
+      "ar": "مبانٍ حديثة بيضاء في بروكسل",
+      "he": "מבנים מודרניים לבנים בבריסל"
+    },
     "width": 5714,
     "height": 3809,
     "author": "Stephanie LeBlanc",
@@ -979,7 +984,12 @@
     "url": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad",
     "blur_hash": "LqG+E*oJaeof~WoLfkj?-:bIWBax",
     "color": "#d9d9d9",
-    "alt": "aerial photography of London skyline during daytime",
+    "alt": {
+      "en": "Aerial view of the London skyline with the Thames during daytime",
+      "nl": "Luchtfoto van de skyline van Londen met de Theems overdag",
+      "ar": "منظر جوي لأفق لندن مع نهر التايمز أثناء النهار",
+      "he": "מבט אווירי על קו הרקיע של לונדון עם נהר התמזה ביום"
+    },
     "width": 4896,
     "height": 3264,
     "author": "Benjamin Davies",
@@ -992,7 +1002,12 @@
     "url": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34",
     "blur_hash": "LjHUneR,I;IoNfIot6xZ0ft7s.j[",
     "color": "#d9c0c0",
-    "alt": "Eiffel Tower, Paris France",
+    "alt": {
+      "en": "The Eiffel Tower in Paris, France",
+      "nl": "De Eiffeltoren in Parijs, Frankrijk",
+      "ar": "برج إيفل في باريس، فرنسا",
+      "he": "מגדל אייפל בפריז, צרפת"
+    },
     "width": 5309,
     "height": 3530,
     "author": "Chris Karidis",
@@ -1005,7 +1020,12 @@
     "url": "https://images.unsplash.com/photo-1583422409516-2895a77efded",
     "blur_hash": "LIEoA8E*t7WV_NkCofa{yExafkWV",
     "color": "#735959",
-    "alt": "aerial view of city buildings during daytime",
+    "alt": {
+      "en": "Aerial view of Barcelona city buildings and streets during daytime",
+      "nl": "Luchtfoto van stadsgebouwen en straten in Barcelona overdag",
+      "ar": "منظر جوي لمبانٍ وشوارع مدينة برشلونة أثناء النهار",
+      "he": "מבט אווירי על בניינים ורחובות בעיר ברצלונה ביום"
+    },
     "width": 7551,
     "height": 5034,
     "author": "Logan Armstrong",
@@ -1018,7 +1038,12 @@
     "url": "https://images.unsplash.com/photo-1555992828-35627f3b373f",
     "blur_hash": "LXG[vFI:fkNG?wayayt6t-oej]of",
     "color": "#404026",
-    "alt": "An aerial view of the Colosseum and surrounding city streets in Rome, Italy",
+    "alt": {
+      "en": "Aerial view of the Colosseum and surrounding city streets in Rome, Italy",
+      "nl": "Luchtfoto van het Colosseum en de omliggende straten in Rome, Italië",
+      "ar": "منظر جوي للكولوسيوم والشوارع المحيطة به في روما، إيطاليا",
+      "he": "מבט אווירי על הקולוסיאום והרחובות סביבו ברומא, איטליה"
+    },
     "width": 5306,
     "height": 3535,
     "author": "Spencer Davis",
@@ -1031,7 +1056,12 @@
     "url": "https://images.unsplash.com/photo-1688825617793-c5510edb4e98",
     "blur_hash": "L-Jkv2WBRjRj~qayaxf6M|WBayof",
     "color": "#d9d9d9",
-    "alt": "a view of a city with a large building in the background",
+    "alt": {
+      "en": "View of a city with a large mosque in the background in Istanbul",
+      "nl": "Uitzicht op een stad met een grote moskee op de achtergrond in Istanbul",
+      "ar": "منظر لمدينة مع مسجد كبير في الخلفية في إسطنبول",
+      "he": "נוף עירוני עם מסגד גדול ברקע באיסטנבול"
+    },
     "width": 6000,
     "height": 4000,
     "author": "Badar ul islam Majid",
@@ -1044,7 +1074,12 @@
     "url": "https://images.unsplash.com/photo-1651467606797-e1c660cf3fda",
     "blur_hash": "LVD0WDoff6s:?^s:Rjs:-oR+R*W;",
     "color": "#a6a6a6",
-    "alt": "The Burj Khalifa rising above the skyline of Downtown Dubai under dark storm clouds",
+    "alt": {
+      "en": "The Burj Khalifa rising above the skyline of Downtown Dubai under dark storm clouds",
+      "nl": "De Burj Khalifa die boven de skyline van Downtown Dubai uittorent onder donkere onweerswolken",
+      "ar": "برج خليفة يرتفع فوق أفق وسط مدينة دبي تحت غيوم عاصفة داكنة",
+      "he": "בורג' חליפה מתנשא מעל קו הרקיע של מרכז דובאי תחת ענני סערה כהים"
+    },
     "width": 6000,
     "height": 3900,
     "author": "Ahmed Aldaie",
@@ -1096,7 +1131,12 @@
     "url": "https://images.unsplash.com/photo-1508009603885-50cf7c579365",
     "blur_hash": "LMEU4C}8x[ACR6V]IqJ.J7SNWVkC",
     "color": "#262626",
-    "alt": "two auto rickshaw on the street",
+    "alt": {
+      "en": "Two auto rickshaws on a street in Bangkok",
+      "nl": "Twee tuktuks op een straat in Bangkok",
+      "ar": "عربتا توك توك في شارع في بانكوك",
+      "he": "שני ריקשות ממונעות ברחוב בבנגקוק"
+    },
     "width": 4466,
     "height": 3456,
     "author": "Florian Wehde",
@@ -1109,7 +1149,12 @@
     "url": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017",
     "blur_hash": "LdJRs.9F8_S4~qRikCRj%hWUn$NG",
     "color": "#d9d9f3",
-    "alt": "Boats moored along a canal lined with trees and historic buildings in Amsterdam",
+    "alt": {
+      "en": "Boats moored along a canal lined with trees and historic buildings in Amsterdam",
+      "nl": "Boten aangemeerd langs een gracht met bomen en historische gebouwen in Amsterdam",
+      "ar": "قوارب راسية على طول قناة تصطف على جانبيها الأشجار والمباني التاريخية في أمستردام",
+      "he": "סירות עוגנות לאורך תעלה עם עצים ומבנים היסטוריים באמסטרדם"
+    },
     "width": 6000,
     "height": 4000,
     "author": "Adrien Olichon",
@@ -1135,7 +1180,12 @@
     "url": "https://images.unsplash.com/photo-1626447637943-4c9d412fa8cf",
     "blur_hash": "LpDctNoLj]j@?wWVWBjsbdWCR*ay",
     "color": "#262626",
-    "alt": "city skyline under white clouds during daytime",
+    "alt": {
+      "en": "Frankfurt city skyline under white clouds during daytime",
+      "nl": "Skyline van Frankfurt onder witte wolken overdag",
+      "ar": "أفق مدينة فرانكفورت تحت غيوم بيضاء أثناء النهار",
+      "he": "קו הרקיע של פרנקפורט מתחת לעננים לבנים ביום"
+    },
     "width": 4608,
     "height": 3456,
     "author": "Matthias Münning",
@@ -1213,7 +1263,12 @@
     "url": "https://images.unsplash.com/photo-1790877740999-3c627dde566d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTEzMjE0fDB8MXxzZWFyY2h8M3x8TGlzYm9uJTIwbGFuZG1hcmt8ZW58MHwwfHx8MTc5MzAzOTg5MXww&ixlib=rb-4.1.0&q=80&w=1080",
     "blur_hash": "LxGJBSs,j]ae.AWWaej?NMWBaykC",
     "color": "#a6c0d9",
-    "alt": "The Belém Tower on the Tagus River in Lisbon, Portugal",
+    "alt": {
+      "en": "The Belem Tower on the Tagus River in Lisbon, Portugal",
+      "nl": "De Toren van Belem aan de Taag in Lissabon, Portugal",
+      "ar": "برج بيليم على نهر تاجة في لشبونة، البرتغال",
+      "he": "מגדל בלם על נהר הטז'ו בליסבון, פורטוגל"
+    },
     "width": 5760,
     "height": 3840,
     "author": "Abigail Ybarra",
@@ -1628,7 +1683,12 @@
     "url": "https://images.unsplash.com/photo-1572202378710-71d8b1cce96c",
     "blur_hash": "LuJ[I*^*aejs?wofWCj[NzRjWBoL",
     "color": "#f3f3f3",
-    "alt": "white ship near bridge",
+    "alt": {
+      "en": "White ship on the water near a bridge in Rotterdam",
+      "nl": "Wit schip op het water bij een brug in Rotterdam",
+      "ar": "سفينة بيضاء على الماء قرب جسر في روتردام",
+      "he": "ספינה לבנה על המים ליד גשר ברוטרדם"
+    },
     "width": 6016,
     "height": 4016,
     "author": "Daniel Agudelo",
@@ -1641,7 +1701,12 @@
     "url": "https://images.unsplash.com/photo-1598619191784-b776b9e3bf86",
     "blur_hash": "L6GudmMe_NDj1lE8InI.Fi~V4:^+",
     "color": "#8c8c8c",
-    "alt": "aerial view of city buildings during daytime",
+    "alt": {
+      "en": "Aerial view of city buildings in Eindhoven during daytime",
+      "nl": "Luchtfoto van stadsgebouwen in Eindhoven overdag",
+      "ar": "منظر جوي لمبانٍ في مدينة أيندهوفن أثناء النهار",
+      "he": "מבט אווירי על בניינים בעיר איינדהובן ביום"
+    },
     "width": 4000,
     "height": 2250,
     "author": "Vishal",
@@ -1968,7 +2033,8 @@
     "alt": {
       "en": "Empty airport waiting area with rows of brown leather seats",
       "nl": "Lege wachtruimte op een luchthaven met rijen bruine leren stoelen",
-      "ar": "منطقة انتظار فارغة في مطار بها صفوف من المقاعد الجلدية البنية"
+      "ar": "منطقة انتظار فارغة في مطار بها صفوف من المقاعد الجلدية البنية",
+      "he": "אזור המתנה ריק בשדה תעופה עם שורות של מושבי עור חומים"
     },
     "width": 6048,
     "height": 7706,
@@ -1985,7 +2051,8 @@
     "alt": {
       "en": "Gray hard-shell suitcase standing upright on a dark floor",
       "nl": "Grijze harde koffer die rechtop op een donkere vloer staat",
-      "ar": "حقيبة سفر رمادية صلبة تقف منتصبة على أرضية داكنة"
+      "ar": "حقيبة سفر رمادية صلبة تقف منتصبة على أرضية داكنة",
+      "he": "מזוודת קשיחה אפורה עומדת זקופה על רצפה כהה"
     },
     "width": 2784,
     "height": 1856,
@@ -2002,7 +2069,8 @@
     "alt": {
       "en": "Airplane flying above clouds seen from the window of another aircraft",
       "nl": "Vliegtuig dat boven de wolken vliegt, gezien vanuit het raam van een ander toestel",
-      "ar": "طائرة تحلق فوق السحب كما تُرى من نافذة طائرة أخرى"
+      "ar": "طائرة تحلق فوق السحب كما تُرى من نافذة طائرة أخرى",
+      "he": "מטוס טס מעל העננים כפי שנראה מחלון של מטוס אחר"
     },
     "width": 3648,
     "height": 5472,
@@ -2019,7 +2087,8 @@
     "alt": {
       "en": "Glass jar filled with coins beside a small plant on a table",
       "nl": "Glazen pot gevuld met munten naast een kleine plant op een tafel",
-      "ar": "جرة زجاجية مملوءة بعملات معدنية بجانب نبتة صغيرة على طاولة"
+      "ar": "جرة زجاجية مملوءة بعملات معدنية بجانب نبتة صغيرة على طاولة",
+      "he": "צנצנת זכוכית מלאה במטבעות ליד צמח קטן על שולחן"
     },
     "width": 4592,
     "height": 3064,
@@ -2036,7 +2105,8 @@
     "alt": {
       "en": "Airplane wing seen through a window during golden hour",
       "nl": "Vliegtuigvleugel gezien door een raam tijdens het gouden uur",
-      "ar": "جناح طائرة يُرى من خلال نافذة أثناء الساعة الذهبية"
+      "ar": "جناح طائرة يُرى من خلال نافذة أثناء الساعة الذهبية",
+      "he": "כנף מטוס נראית דרך חלון בשעת הזהב"
     },
     "width": 4000,
     "height": 5000,
@@ -2053,7 +2123,8 @@
     "alt": {
       "en": "View of an airplane wing and clouds through a plane window",
       "nl": "Uitzicht op een vliegtuigvleugel en wolken door een vliegtuigraam",
-      "ar": "منظر لجناح طائرة وسحب من خلال نافذة الطائرة"
+      "ar": "منظر لجناح طائرة وسحب من خلال نافذة الطائرة",
+      "he": "מבט על כנף מטוס ועננים דרך חלון המטוס"
     },
     "width": 3010,
     "height": 4032,
@@ -2070,7 +2141,8 @@
     "alt": {
       "en": "Person wearing a watch holding a blank white sheet of paper",
       "nl": "Persoon met een horloge die een leeg wit vel papier vasthoudt",
-      "ar": "شخص يرتدي ساعة ويمسك بورقة بيضاء فارغة"
+      "ar": "شخص يرتدي ساعة ويمسك بورقة بيضاء فارغة",
+      "he": "אדם עם שעון מחזיק דף נייר לבן ריק"
     },
     "width": 4000,
     "height": 6000,
@@ -2087,7 +2159,8 @@
     "alt": {
       "en": "Small toiletry bottles and cosmetics in an open travel bag",
       "nl": "Kleine toiletflesjes en cosmetica in een open reistasje",
-      "ar": "زجاجات مستحضرات صغيرة ومستحضرات تجميل في حقيبة سفر مفتوحة"
+      "ar": "زجاجات مستحضرات صغيرة ومستحضرات تجميل في حقيبة سفر مفتوحة",
+      "he": "בקבוקוני טיפוח קטנים ומוצרי קוסמטיקה בתיק נסיעות פתוח"
     },
     "width": 4928,
     "height": 3280,
@@ -2104,7 +2177,8 @@
     "alt": {
       "en": "Suitcases on a baggage claim conveyor belt at an airport",
       "nl": "Koffers op een bagageband op een luchthaven",
-      "ar": "حقائب سفر على سير استلام الأمتعة في مطار"
+      "ar": "حقائب سفر على سير استلام الأمتعة في مطار",
+      "he": "מזוודות על מסוע איסוף הכבודה בשדה תעופה"
     },
     "width": 6699,
     "height": 4459,
@@ -2121,7 +2195,8 @@
     "alt": {
       "en": "Rows of empty seats in an airport terminal waiting area",
       "nl": "Rijen lege stoelen in een wachtruimte van een luchthaventerminal",
-      "ar": "صفوف من المقاعد الفارغة في منطقة انتظار بصالة مطار"
+      "ar": "صفوف من المقاعد الفارغة في منطقة انتظار بصالة مطار",
+      "he": "שורות של מושבים ריקים באזור המתנה בטרמינל שדה תעופה"
     },
     "width": 5152,
     "height": 7728,
@@ -2138,7 +2213,8 @@
     "alt": {
       "en": "Smartphone lying face down on a wooden table",
       "nl": "Smartphone die met het scherm naar beneden op een houten tafel ligt",
-      "ar": "هاتف ذكي موضوع بوجهه للأسفل على طاولة خشبية"
+      "ar": "هاتف ذكي موضوع بوجهه للأسفل على طاولة خشبية",
+      "he": "טלפון חכם מונח הפוך על שולחן עץ"
     },
     "width": 3840,
     "height": 5760,
@@ -2155,7 +2231,8 @@
     "alt": {
       "en": "Smartphone next to a portable power bank on a dark surface",
       "nl": "Smartphone naast een draagbare powerbank op een donker oppervlak",
-      "ar": "هاتف ذكي بجانب شاحن محمول على سطح داكن"
+      "ar": "هاتف ذكي بجانب شاحن محمول على سطح داكن",
+      "he": "טלפון חכם ליד מטען נייד על משטח כהה"
     },
     "width": 4480,
     "height": 6720,
@@ -2172,7 +2249,8 @@
     "alt": {
       "en": "Brown leather travel wallet on a dark surface",
       "nl": "Bruine leren reisportemonnee op een donker oppervlak",
-      "ar": "محفظة سفر جلدية بنية على سطح داكن"
+      "ar": "محفظة سفر جلدية بنية على سطح داكن",
+      "he": "ארנק נסיעות מעור חום על משטח כהה"
     },
     "width": 4752,
     "height": 3168,

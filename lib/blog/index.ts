@@ -165,6 +165,15 @@ import { content as c25_nl } from "../../content/posts/travel-documents-checklis
 import { content as c26_en } from "../../content/posts/airport-security-tips-faster/en";
 import { content as c26_ar } from "../../content/posts/airport-security-tips-faster/ar";
 import { content as c26_nl } from "../../content/posts/airport-security-tips-faster/nl";
+import { content as c19_he } from "../../content/posts/missed-connection-flight-rights/he";
+import { content as c20_he } from "../../content/posts/power-banks-batteries-on-planes/he";
+import { content as c21_he } from "../../content/posts/liquids-in-hand-luggage-eu/he";
+import { content as c22_he } from "../../content/posts/compare-flight-prices-total-cost/he";
+import { content as c23_he } from "../../content/posts/flight-booking-name-mistake/he";
+import { content as c24_he } from "../../content/posts/online-check-in-vs-airport-check-in/he";
+import { content as c25_he } from "../../content/posts/travel-documents-checklist-europe/he";
+import { content as c26_he } from "../../content/posts/airport-security-tips-faster/he";
+
 
 const CONTENT: Record<string, Record<string, PostContent>> = {
   "how-to-find-cheap-flights": { en: c1_en, ar: c1_ar, nl: c1_nl },
@@ -185,14 +194,14 @@ const CONTENT: Record<string, Record<string, PostContent>> = {
   "rotterdam-the-hague-airport-guide": { en: c16_en, ar: c16_ar, nl: c16_nl },
   "brussels-airport-from-the-netherlands": { en: c17_en, ar: c17_ar, nl: c17_nl },
   "cabin-baggage-rules-avoid-fees": { en: c18_en, ar: c18_ar, nl: c18_nl },
-  "missed-connection-flight-rights": { en: c19_en, ar: c19_ar, nl: c19_nl },
-  "power-banks-batteries-on-planes": { en: c20_en, ar: c20_ar, nl: c20_nl },
-  "liquids-in-hand-luggage-eu": { en: c21_en, ar: c21_ar, nl: c21_nl },
-  "compare-flight-prices-total-cost": { en: c22_en, ar: c22_ar, nl: c22_nl },
-  "flight-booking-name-mistake": { en: c23_en, ar: c23_ar, nl: c23_nl },
-  "online-check-in-vs-airport-check-in": { en: c24_en, ar: c24_ar, nl: c24_nl },
-  "travel-documents-checklist-europe": { en: c25_en, ar: c25_ar, nl: c25_nl },
-  "airport-security-tips-faster": { en: c26_en, ar: c26_ar, nl: c26_nl },
+  "missed-connection-flight-rights": { en: c19_en, ar: c19_ar, nl: c19_nl, he: c19_he },
+  "power-banks-batteries-on-planes": { en: c20_en, ar: c20_ar, nl: c20_nl, he: c20_he },
+  "liquids-in-hand-luggage-eu": { en: c21_en, ar: c21_ar, nl: c21_nl, he: c21_he },
+  "compare-flight-prices-total-cost": { en: c22_en, ar: c22_ar, nl: c22_nl, he: c22_he },
+  "flight-booking-name-mistake": { en: c23_en, ar: c23_ar, nl: c23_nl, he: c23_he },
+  "online-check-in-vs-airport-check-in": { en: c24_en, ar: c24_ar, nl: c24_nl, he: c24_he },
+  "travel-documents-checklist-europe": { en: c25_en, ar: c25_ar, nl: c25_nl, he: c25_he },
+  "airport-security-tips-faster": { en: c26_en, ar: c26_ar, nl: c26_nl, he: c26_he },
 };
 
 export function allPosts() {

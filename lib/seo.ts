@@ -5,7 +5,8 @@ export const INDEXED_LOCALES = ["en", "ar", "nl"] as const;
 export type IndexedLocale = (typeof INDEXED_LOCALES)[number];
 
 // Hebrew is indexable for non-blog pages that pass the quality gate (scripts/check-he-pages.mjs).
-// Blog routes stay noindex for Hebrew because there is no Hebrew blog content.
+// Blog post pages are indexable in Hebrew only when a Hebrew content file exists (localesForPost / page-level fallback guard).
+// /he/blog index stays noindex until all Hebrew blog articles are ready and the page passes the quality gate.
 export const HE_LOCALE = "he" as const;
 
 export const isBlogPath = (path: string): boolean =>
@@ -14,6 +15,7 @@ export const isBlogPath = (path: string): boolean =>
 // Hebrew pages that failed the quality gate (visible English fallback content).
 // Keep these noindex,follow and out of sitemap until their Hebrew content passes scripts/check-he-pages.mjs.
 export const HE_NOINDEX_PATHS = new Set([
+  "/blog",
   "/stays",
   "/destinations/amsterdam",
   "/destinations/athens",
@@ -32,7 +34,6 @@ export const HE_NOINDEX_PATHS = new Set([
 export const isIndexed = (locale: string, path?: string): boolean => {
   if ((INDEXED_LOCALES as readonly string[]).includes(locale)) return true;
   if (locale === HE_LOCALE) {
-    if (path && isBlogPath(path)) return false;
     if (path && HE_NOINDEX_PATHS.has(path)) return false;
     return true;
   }
@@ -50,7 +51,6 @@ export const indexedLocales = (): string[] => [...INDEXED_LOCALES];
 
 /** Locales that should appear in hreflang/sitemap for a given path. */
 export function indexedLocalesForPath(path: string): string[] {
-  if (isBlogPath(path)) return [...INDEXED_LOCALES];
   if (HE_NOINDEX_PATHS.has(path)) return [...INDEXED_LOCALES];
   return [...INDEXED_LOCALES, HE_LOCALE];
 }
