@@ -165,6 +165,9 @@ import { content as c25_nl } from "../../content/posts/travel-documents-checklis
 import { content as c26_en } from "../../content/posts/airport-security-tips-faster/en";
 import { content as c26_ar } from "../../content/posts/airport-security-tips-faster/ar";
 import { content as c26_nl } from "../../content/posts/airport-security-tips-faster/nl";
+import { content as c3_he } from "../../content/posts/car-rental-guide/he";
+import { content as c2_he } from "../../content/posts/hotel-booking-mistakes/he";
+
 import { content as c10_he } from "../../content/posts/first-hour-after-landing/he";
 import { content as c1_he } from "../../content/posts/how-to-find-cheap-flights/he";
 import { content as c9_he } from "../../content/posts/multi-city-open-jaw-flights/he";
@@ -196,8 +199,8 @@ import { content as c26_he } from "../../content/posts/airport-security-tips-fas
 
 const CONTENT: Record<string, Record<string, PostContent>> = {
   "how-to-find-cheap-flights": { en: c1_en, ar: c1_ar, nl: c1_nl, he: c1_he },
-  "hotel-booking-mistakes": { en: c2_en, ar: c2_ar, nl: c2_nl },
-  "car-rental-guide": { en: c3_en, ar: c3_ar, nl: c3_nl },
+  "hotel-booking-mistakes": { en: c2_en, ar: c2_ar, nl: c2_nl, he: c2_he },
+  "car-rental-guide": { en: c3_en, ar: c3_ar, nl: c3_nl, he: c3_he },
   "flight-delay-compensation-eu261": { en: c4_en, ar: c4_ar, nl: c4_nl, he: c4_he },
   "esim-vs-local-sim-vs-roaming": { en: c5_en, ar: c5_ar, nl: c5_nl, he: c5_he },
   "schiphol-airport-guide": { en: c6_en, ar: c6_ar, nl: c6_nl, he: c6_he },

@@ -15,7 +15,6 @@ export const isBlogPath = (path: string): boolean =>
 // Hebrew pages that failed the quality gate (visible English fallback content).
 // Keep these noindex,follow and out of sitemap until their Hebrew content passes scripts/check-he-pages.mjs.
 export const HE_NOINDEX_PATHS = new Set([
-  "/blog",
   "/stays",
   "/destinations/amsterdam",
   "/destinations/athens",
