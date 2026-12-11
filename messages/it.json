@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Related articles",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Sfoglia per categoria",
+      "airports": {
+        "name": "Aeroporti e come arrivare",
+        "desc": "Guide su aeroporti, trasferimenti e la prima ora dopo l'atterraggio."
+      },
+      "rules": {
+        "name": "Regole di viaggio e informazioni",
+        "desc": "Bagagli, sicurezza, documenti e check-in spiegati."
+      },
+      "rights": {
+        "name": "I tuoi diritti come passeggero",
+        "desc": "Cosa ti spetta in caso di ritardo, cancellazione o overbooking."
+      },
+      "tips": {
+        "name": "Consigli di viaggio e risparmio",
+        "desc": "Modi pratici per trovare tariffe migliori ed evitare costosi errori di prenotazione."
+      }
+    },
+    "articlesCount": "{n} articoli"
   },
   "help": {
     "metaTitle": "Aiuto e FAQ",

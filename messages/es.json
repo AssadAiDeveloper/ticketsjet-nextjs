@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Related articles",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Explorar por categoría",
+      "airports": {
+        "name": "Aeropuertos y cómo llegar",
+        "desc": "Guías sobre aeropuertos, traslados y tu primera hora tras aterrizar."
+      },
+      "rules": {
+        "name": "Normas de viaje e información",
+        "desc": "Equipaje, seguridad, documentos y check-in explicados."
+      },
+      "rights": {
+        "name": "Tus derechos como pasajero",
+        "desc": "Qué te corresponde si tu vuelo se retrasa, se cancela o hay overbooking."
+      },
+      "tips": {
+        "name": "Consejos de viaje y ahorro",
+        "desc": "Formas prácticas de encontrar mejores tarifas y evitar errores de reserva costosos."
+      }
+    },
+    "articlesCount": "{n} artículos"
   },
   "help": {
     "metaTitle": "Ayuda y preguntas frecuentes",

@@ -2,6 +2,7 @@
 
 export const meta: PostMeta = {
   slug: "compare-flight-prices-total-cost",
+  category: "tips",
   published: "2026-12-08",
   minutes: 8,
   heroPhoto: "PRCCMP",

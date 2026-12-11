@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Related articles",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Kategoriye göre göz at",
+      "airports": {
+        "name": "Havalimanları ve ulaşım",
+        "desc": "Havalimanları, transferler ve inişten sonraki ilk saatiniz için rehberler."
+      },
+      "rules": {
+        "name": "Seyahat kuralları ve bilgiler",
+        "desc": "Bagaj, güvenlik, belgeler ve check-in kuralları açıkça anlatılır."
+      },
+      "rights": {
+        "name": "Yolcu olarak haklarınız",
+        "desc": "Gecikme, iptal veya fazla rezervasyon durumunda haklarınız."
+      },
+      "tips": {
+        "name": "Seyahat ipuçları ve tasarruf",
+        "desc": "Daha iyi fiyatlar bulmanın ve pahalı rezervasyon hatalarından kaçınmanın pratik yolları."
+      }
+    },
+    "articlesCount": "{n} makale"
   },
   "help": {
     "metaTitle": "Yardım ve SSS",

@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Related articles",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Nach Kategorie durchsuchen",
+      "airports": {
+        "name": "Flughäfen und Anreise",
+        "desc": "Ratgeber zu Flughäfen, Transfers und Ihrer ersten Stunde nach der Landung."
+      },
+      "rules": {
+        "name": "Reiseregeln und Informationen",
+        "desc": "Gepäck, Sicherheit, Dokumente und Check-in einfach erklärt."
+      },
+      "rights": {
+        "name": "Ihre Rechte als Passagier",
+        "desc": "Was Ihnen bei Verspätung, Annullierung oder Überbuchung zusteht."
+      },
+      "tips": {
+        "name": "Reisetipps und Spartipps",
+        "desc": "Praktische Wege zu besseren Preisen und weniger Buchungsfehlern."
+      }
+    },
+    "articlesCount": "{n} Artikel"
   },
   "help": {
     "metaTitle": "Hilfe & FAQ",

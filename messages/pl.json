@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Related articles",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Przeglądaj według kategorii",
+      "airports": {
+        "name": "Lotniska i dojazd",
+        "desc": "Poradniki o lotniskach, transferach i pierwszej godzinie po przylocie."
+      },
+      "rules": {
+        "name": "Zasady podróży i informacje",
+        "desc": "Bagaż, kontrola bezpieczeństwa, dokumenty i odprawa wyjaśnione prosto."
+      },
+      "rights": {
+        "name": "Twoje prawa jako pasażera",
+        "desc": "Co Ci się należy w razie opóźnienia, odwołania lotu lub overbookingu."
+      },
+      "tips": {
+        "name": "Porady podróżne i oszczędzanie",
+        "desc": "Praktyczne sposoby na lepsze ceny i unikanie kosztownych błędów przy rezerwacji."
+      }
+    },
+    "articlesCount": "{n} artykułów"
   },
   "help": {
     "metaTitle": "Pomoc i FAQ",

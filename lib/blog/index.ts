@@ -1,4 +1,6 @@
-import type { PostMeta, PostContent } from "./types";
+import type { PostMeta, PostContent, PostCategory } from "./types";
+export type { PostCategory } from "./types";
+export { POST_CATEGORIES } from "./types";
 
 // Registry of post metadata (one per slug).
 import { meta as m1 } from "../../content/posts/how-to-find-cheap-flights/meta";
@@ -228,6 +230,10 @@ const CONTENT: Record<string, Record<string, PostContent>> = {
 
 export function allPosts() {
   return Object.values(METAS).sort((a, b) => (a.published < b.published ? 1 : -1));
+}
+
+export function postsByCategory(category: PostCategory) {
+  return allPosts().filter((p) => p.category === category);
 }
 
 export function getPostMeta(slug: string): PostMeta | undefined {

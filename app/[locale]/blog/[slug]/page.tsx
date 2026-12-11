@@ -88,7 +88,18 @@ export default async function PostPage({ params }: Props) {
       }
     : null;
 
-  const relatedSlugs = meta.related && meta.related.length ? meta.related : (await import("@/lib/blog")).allPosts().filter((p) => p.slug !== slug).slice(0, 2).map((p) => p.slug);
+  const explicitRelated = (meta.related ?? []).filter((s) => localesForPost(s).includes(locale));
+  const sameCat = allPosts()
+    .filter((p) => p.slug !== slug && p.category === meta.category && localesForPost(p.slug).includes(locale))
+    .map((p) => p.slug);
+  const seen = new Set<string>();
+  const relatedSlugs: string[] = [];
+  for (const s of [...explicitRelated.filter((x) => getPostMeta(x)?.category === meta.category), ...explicitRelated.filter((x) => getPostMeta(x)?.category !== meta.category), ...sameCat]) {
+    if (seen.has(s) || s === slug) continue;
+    seen.add(s);
+    relatedSlugs.push(s);
+    if (relatedSlugs.length >= 3) break;
+  }
 
   return (
     <>
@@ -113,6 +124,11 @@ export default async function PostPage({ params }: Props) {
           {" · "}
           {t("minutes", { n: meta.minutes })}
         </p>
+        <div className="mt-3">
+          <Link href={`/blog#${meta.category}`} className="inline-flex items-center rounded-full border border-amber/30 bg-amber/5 px-3 py-1 font-mono text-[11px] uppercase tracking-widest text-amber-deep transition hover:border-amber hover:bg-amber/10">
+            {t(`categories.${meta.category}.name`)}
+          </Link>
+        </div>
         <h1 className="font-display mt-3 text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-4xl">
           {title}
         </h1>

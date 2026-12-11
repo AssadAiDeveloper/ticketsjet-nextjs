@@ -2,6 +2,7 @@
 
 export const meta: PostMeta = {
   slug: "missed-connection-flight-rights",
+  category: "rights",
   published: "2026-12-08",
   minutes: 9,
   heroPhoto: "MISCON",

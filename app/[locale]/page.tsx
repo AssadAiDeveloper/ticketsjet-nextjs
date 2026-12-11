@@ -173,7 +173,7 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
                   <img src={`${photo.url}?w=600&h=375&fit=crop&q=75&auto=format`} alt={photoAlt(photo, locale) || c.title} width={600} height={375} className="h-full w-full object-cover" style={{ objectPosition: photoFocus(photo) }} loading="lazy" decoding="async" />
                 </div>
               )}
-              <p className="font-mono text-[11px] uppercase tracking-widest text-slate">{tb("minutes", { n: meta.minutes })}</p>
+              <p className="font-mono text-[11px] uppercase tracking-widest text-slate">{tb(`categories.${meta.category}.name`)} · {tb("minutes", { n: meta.minutes })}</p>
               <h3 className="font-display mt-2 text-lg font-bold leading-snug text-ink group-hover:text-amber-deep">{c.title}</h3>
               <p className="mt-3 flex-1 text-sm leading-relaxed text-slate">{c.description}</p>
               <p className="mt-4 text-sm font-semibold text-amber-deep">{t("readGuide")} {arrow}</p>

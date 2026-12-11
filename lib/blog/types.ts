@@ -6,8 +6,13 @@ export type Block =
   | { t: "callout"; title?: string; text: string }
   | { t: "image"; src: string; alt: string; caption?: string; credit?: string };
 
+export type PostCategory = "airports" | "rules" | "rights" | "tips";
+
+export const POST_CATEGORIES: PostCategory[] = ["tips", "rules", "rights", "airports"];
+
 export type PostMeta = {
   slug: string;
+  category: PostCategory;
   published: string;
   updated?: string;
   minutes: number;

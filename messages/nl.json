@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Gerelateerde artikelen",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Blader per categorie",
+      "airports": {
+        "name": "Luchthavens en vervoer",
+        "desc": "Gidsen over luchthavens, transfers en je eerste uur na aankomst."
+      },
+      "rules": {
+        "name": "Reisregels en informatie",
+        "desc": "Bagage, beveiliging, documenten en incheckregels uitgelegd."
+      },
+      "rights": {
+        "name": "Je rechten als passagier",
+        "desc": "Waar je recht op hebt bij vertraging, annulering of overboeking."
+      },
+      "tips": {
+        "name": "Reistips en bespaartips",
+        "desc": "Praktische manieren om betere tarieven te vinden en dure boekingsfouten te voorkomen."
+      }
+    },
+    "articlesCount": "{n} artikelen"
   },
   "help": {
     "metaTitle": "Hulp & veelgestelde vragen",

@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Related articles",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Browse by category",
+      "airports": {
+        "name": "Airports and getting there",
+        "desc": "Guides to airports, transfers and your first hour after landing."
+      },
+      "rules": {
+        "name": "Travel rules and information",
+        "desc": "Baggage, security, documents and check-in rules explained."
+      },
+      "rights": {
+        "name": "Your rights as a passenger",
+        "desc": "What you are owed when flights are delayed, cancelled or overbooked."
+      },
+      "tips": {
+        "name": "Travel tips and hacks",
+        "desc": "Practical ways to find better fares and avoid costly booking mistakes."
+      }
+    },
+    "articlesCount": "{n} articles"
   },
   "help": {
     "metaTitle": "Help & FAQ",

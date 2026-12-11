@@ -915,7 +915,27 @@
     "affiliateLink": "Affiliate disclosure",
     "relatedTitle": "Related articles",
     "contactLine": "Questions or corrections?",
-    "contactLink": "Contact us"
+    "contactLink": "Contact us",
+    "categories": {
+      "title": "Parcourir par catégorie",
+      "airports": {
+        "name": "Aéroports et accès",
+        "desc": "Guides sur les aéroports, les transferts et votre première heure après l'atterrissage."
+      },
+      "rules": {
+        "name": "Règles de voyage et informations",
+        "desc": "Bagages, sécurité, documents et enregistrement expliqués."
+      },
+      "rights": {
+        "name": "Vos droits de passager",
+        "desc": "Ce qui vous est dû en cas de retard, d'annulation ou de surréservation."
+      },
+      "tips": {
+        "name": "Conseils voyage et astuces",
+        "desc": "Des moyens pratiques de trouver de meilleurs tarifs et d'éviter les erreurs de réservation coûteuses."
+      }
+    },
+    "articlesCount": "{n} articles"
   },
   "help": {
     "metaTitle": "Aide et FAQ",
