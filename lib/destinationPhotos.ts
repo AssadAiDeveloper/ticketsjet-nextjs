@@ -1,4 +1,4 @@
-import photos from "../data/destination-photos.json";
+﻿import photos from "../data/destination-photos.json";
 
 export type LocalizedAlt = { en: string; nl: string; ar: string; he?: string };
 
@@ -14,6 +14,8 @@ export type DestinationPhoto = {
   authorUrl?: string;
   photoUrl?: string;
   downloadLocation?: string;
+  /** CSS object-position focal point, e.g. "50% 35%". */
+  focus?: string;
 };
 
 const data = photos as Record<string, DestinationPhoto>;
@@ -27,6 +29,10 @@ export function photoAlt(photo: DestinationPhoto | null | undefined, locale?: st
   if (typeof photo.alt === "string") return photo.alt;
   const l = (locale || "en") as keyof LocalizedAlt;
   return photo.alt[l] || photo.alt.en || "";
+}
+
+export function photoFocus(photo: DestinationPhoto | null | undefined): string {
+  return photo?.focus || "50% 50%";
 }
 
 /** Build a sized Unsplash URL (keeps existing query params, sets w/h/fit/q/auto). */

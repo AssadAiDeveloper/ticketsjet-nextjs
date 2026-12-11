@@ -12,7 +12,7 @@ import { renderInline, stripMarkdownLinks } from "@/lib/blog/inline";
 import { alternatesFor } from "@/lib/i18nPages";
 import { fullDate } from "@/lib/format";
 import { isIndexed } from "@/lib/seo";
-import { getPhoto, photoAlt, unsplashSized } from "@/lib/destinationPhotos";
+import { getPhoto, photoAlt, photoFocus, unsplashSized } from "@/lib/destinationPhotos";
 
 export const revalidate = 86400;
 
@@ -119,19 +119,20 @@ export default async function PostPage({ params }: Props) {
         <p className="mt-4 text-lg text-slate">{description}</p>
         {photo && photo.url && (
           <figure className="my-6">
-            <Image
-              src={`${photo.url}?w=1600&q=80&auto=format&fit=crop`}
-              alt={photoAlt(photo, locale) || title}
-              width={photo.width || 1600}
-              height={photo.height || 900}
-              sizes="(min-width: 768px) 768px, 50vw"
-              priority
-              fetchPriority="high"
-              decoding="sync"
-              quality={70}
-              className="w-full rounded-2xl"
-              style={{ backgroundColor: photo.color || undefined }}
-            />
+            <div className="relative aspect-[16/10] overflow-hidden rounded-2xl md:aspect-[2/1] md:max-h-[420px]" style={{ backgroundColor: photo.color || undefined }}>
+              <Image
+                src={unsplashSized(photo.url, 1600)}
+                alt={photoAlt(photo, locale) || title}
+                fill
+                sizes="(min-width: 768px) 720px, 100vw"
+                priority
+                fetchPriority="high"
+                decoding="async"
+                quality={70}
+                className="object-cover"
+                style={{ objectPosition: photoFocus(photo) }}
+              />
+            </div>
           </figure>
         )}
         {isEu261Article && (

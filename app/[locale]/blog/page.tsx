@@ -4,7 +4,7 @@ import { Link } from "@/i18n/navigation";
 import { allPosts, getPostContent, localesForPost } from "@/lib/blog";
 import { stripMarkdownLinks } from "@/lib/blog/inline";
 import { SITE } from "@/lib/config";
-import { getPhoto, photoAlt } from "@/lib/destinationPhotos";
+import { getPhoto, photoAlt, photoFocus } from "@/lib/destinationPhotos";
 import { alternatesFor } from "@/lib/i18nPages";
 import { robotsFor } from "@/lib/seo";
 import { fullDate } from "@/lib/format";
@@ -59,8 +59,8 @@ export default async function BlogPage({ params }: { params: Promise<{ locale: s
             return (
             <Link key={meta.slug} href={`/blog/${meta.slug}`} className="group flex flex-col rounded-2xl border border-mist bg-white p-6 transition hover:border-amber hover:shadow-lg">
               {photo && photo.url && (
-                <div className="mb-4 aspect-[16/9] w-full overflow-hidden rounded-xl bg-cloud">
-                  <img src={`${photo.url}?w=400&q=60&auto=format&fit=crop`} alt={photoAlt(photo, locale) || content.title} className="h-full w-full object-cover" loading="lazy" />
+                <div className="mb-4 aspect-[16/10] w-full overflow-hidden rounded-xl bg-cloud">
+                  <img src={`${photo.url}?w=600&h=375&fit=crop&q=75&auto=format`} alt={photoAlt(photo, locale) || content.title} className="h-full w-full object-cover" style={{ objectPosition: photoFocus(photo) }} loading="lazy" />
                 </div>
               )}
               <p className="font-mono text-[11px] uppercase tracking-widest text-slate">
