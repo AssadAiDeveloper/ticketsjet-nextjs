@@ -47,7 +47,7 @@ const orgJsonLd = {
   alternateName: "TicketsJet Flights",
   url: SITE.url,
   email: SITE.email,
-  logo: `${SITE.url}/icon.svg`,
+  logo: `${SITE.url}/icon-512.png`,
   description: SITE.description,
   slogan: "Compare cheap flights and car rentals",
   knowsAbout: ["cheap flights", "flight comparison", "car rental", "flight delay compensation"],
