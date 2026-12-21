@@ -9,6 +9,7 @@ import { isCurrency } from "@/lib/currency";
 declare global {
   interface Window {
     tpwlCurrencyChange?: (code: string) => void;
+    TPWL_CONFIGURATION?: { flightParams?: { origin?: string; destination?: string } };
   }
 }
 
