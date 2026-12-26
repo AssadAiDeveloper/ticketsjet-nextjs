@@ -155,7 +155,7 @@ export const content: PostContent = {
     },
     {
       "t": "p",
-      "text": "للحالات المشابهة، اقرأ دليل [تعويض تأخير الرحلات وفق EU261](/blog/eu261-flight-delay-compensation) و[حقوق إلغاء الرحلات في أوروبا](/blog/cancelled-flight-rights-europe)."
+      "text": "للحالات المشابهة، اقرأ دليل [تعويض تأخير الرحلات وفق EU261](/blog/flight-delay-compensation-eu261) و[حقوق إلغاء الرحلات في أوروبا](/blog/cancelled-flight-rights-europe)."
     },
     {
       "t": "callout",

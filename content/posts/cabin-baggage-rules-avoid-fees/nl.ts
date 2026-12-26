@@ -1,8 +1,8 @@
 import type { PostContent } from "@/lib/blog/types";
 
 export const content: PostContent = {
-  title: "Handbagage regels: zo voorkom je extra kosten",
-  description: "Handbagageregels verschillen per maatschappij en tarief. Lees de voorwaarden, meet en weeg thuis en ga rustig om met een betaling bij de gate.",
+  title: "Handbagage bij de gate: meten, wegen en de betaling voorkomen",
+  description: "Hoe je je handbagage vóór vertrek controleert, wat je doet als je bij de gate moet betalen, en inpaktips waarmee je binnen de regels blijft.",
   blocks: [
     { t: "p", text: "Weinig dingen zijn zo vervelend als een tas die op de heenreis prima was en op de terugreis ineens geld kost. Regels voor handbagage zijn niet universeel. Ze hangen af van de maatschappij, het tarief en soms de route. In deze gids zie je hoe je vooraf controleert en wat je doet als je bij de gate moet betalen." },
     { t: "p", text: "We noemen bewust geen afmetingen van specifieke maatschappijen. Die veranderen, en een getal uit een oud artikel kan je meer kosten dan het controleren van de huidige voorwaarden." },
@@ -66,7 +66,7 @@ export const content: PostContent = {
       "Bewaar de tariefvoorwaarden op je telefoon zodat je ze snel kunt raadplegen.",
     ] },
 
-    { t: "p", text: "De meeste bagagekosten zijn te voorkomen met een paar minuten voorbereiding. Controleer de regels die bij jouw ticket horen, niet die van een ander tarief, en bewaar het antwoord bij je reisdocumenten." },
+    { t: "p", text: "De meeste bagagekosten zijn te voorkomen met een paar minuten voorbereiding. Controleer de regels die bij jouw ticket horen, niet die van een ander tarief, en bewaar het antwoord bij je reisdocumenten. Voor het volledige beeld van bagagekosten en tariefbundels zie onze bredere [gids over bagagekosten](/blog/baggage-fees-cabin-bag-guide)." },
 
     { t: "h2", text: "Controleer de officiële bron", id: "official-source" },
     { t: "p", text: "Voor exacte afmetingen, gewichten en kosten gebruik je de tariefvoorwaarden en vervoersvoorwaarden van de maatschappij voor jouw specifieke boeking. We hebben deze gids bewust algemeen gehouden omdat die details veranderen." },

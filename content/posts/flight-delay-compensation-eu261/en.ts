@@ -74,6 +74,7 @@ export const content: PostContent = {
     { t: "ol", items: [
       "Was my flight covered (departure from the EU, or arrival on an EU airline)?",
       "Did I arrive three hours or more late, or was the flight cancelled or overbooked?",
+      "Did I keep a record of the scheduled and actual arrival times and the airline's written reason for the delay?",
       "Did the airline give a reason, and was it an extraordinary circumstance?",
       "Do I have my booking, boarding pass and receipts?",
       "Have I sent a written claim to the airline, and kept a copy?"

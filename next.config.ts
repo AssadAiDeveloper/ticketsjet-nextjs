@@ -22,6 +22,8 @@ const legacyRedirects = [
   { source: "/store/", destination: "/" },
   { source: "/category/uncategorized", destination: "/blog" },
   { source: "/category/uncategorized/", destination: "/blog" },
+  { source: "/blog/eu261-flight-delay-compensation", destination: "/blog/flight-delay-compensation-eu261" },
+  { source: "/:locale(ar|nl|he|de|es|fr|it|pl|pt|ru|tr|fa|cs)/blog/eu261-flight-delay-compensation", destination: "/:locale/blog/flight-delay-compensation-eu261" },
 ];
 
 const nextConfig: NextConfig = {

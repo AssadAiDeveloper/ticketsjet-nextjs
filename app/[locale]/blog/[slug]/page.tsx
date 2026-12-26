@@ -61,7 +61,7 @@ export default async function PostPage({ params }: Props) {
   const description = content.description;
   const prefix = locale === "en" ? "" : `/${locale}`;
   const canonicalPrefix = actualLocale === "en" ? "" : `/${actualLocale}`;
-  const isEu261Article = ["flight-delay-compensation-eu261", "eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights"].includes(slug);
+  const isEu261Article = ["flight-delay-compensation-eu261", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights"].includes(slug);
   const calcLinks = locale === "nl"
     ? { top: "Bereken of je recht hebt op vergoeding met onze EU261-rekenmachine", bottom: "Check direct je mogelijke vergoeding met onze EU261-rekenmachine" }
     : locale === "ar"

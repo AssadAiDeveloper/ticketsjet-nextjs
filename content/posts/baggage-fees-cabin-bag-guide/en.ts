@@ -35,7 +35,7 @@ export const content: PostContent = {
     ] },
 
     { t: "h2", text: "4. Cabin bag rules: size and weight", id: "cabin-bag" },
-    { t: "p", text: "Cabin bags have both a size limit and, on many airlines, a weight limit. The weight limit is often what catches people out, because the bag may fit in the overhead locker but still be too heavy." },
+    { t: "p", text: "Cabin bags have both a size limit and, on many airlines, a weight limit. The weight limit is often what catches people out, because the bag may fit in the overhead locker but still be too heavy. For how to measure, weigh and handle a gate charge, see our practical [cabin bag at the gate guide](/blog/cabin-baggage-rules-avoid-fees)." },
     { t: "ul", items: [
       "Check both numbers on your airline's baggage page: dimensions in centimetres and maximum weight in kilograms.",
       "If you are connecting between two airlines on separate tickets, the stricter limit applies to that leg.",

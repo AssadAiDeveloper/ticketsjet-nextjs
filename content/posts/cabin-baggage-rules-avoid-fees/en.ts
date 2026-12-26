@@ -1,8 +1,8 @@
 import type { PostContent } from "@/lib/blog/types";
 
 export const content: PostContent = {
-  title: "Cabin Baggage Size Rules: How To Avoid Fees",
-  description: "Cabin baggage rules differ by airline and fare. Learn how to read the conditions, measure and weigh at home, and handle a gate charge calmly.",
+  title: "Cabin Bag at the Gate: How to Measure, Weigh and Avoid the Charge",
+  description: "How to check your cabin bag before you leave home, what to do if you are asked to pay at the gate, and packing tips that keep you within the rules.",
   blocks: [
     { t: "p", text: "Few travel surprises are as annoying as a bag that was fine on the outbound flight and suddenly costs money on the way back. Cabin baggage rules are not universal. They depend on the airline, the fare and sometimes the route. This guide shows how to check before you pack and what to do if you are asked to pay at the gate." },
     { t: "p", text: "We deliberately do not list dimensions for particular airlines. They change, and a number copied from an old article can cost you more than checking the current conditions." },
@@ -66,7 +66,7 @@ export const content: PostContent = {
       "Keep the airline's fare conditions saved on your phone for easy reference.",
     ] },
 
-    { t: "p", text: "Most baggage charges are avoidable with a few minutes of preparation. Check the rules that belong to your ticket, not to a different fare, and keep the answer with your travel documents." },
+    { t: "p", text: "Most baggage charges are avoidable with a few minutes of preparation. Check the rules that belong to your ticket, not to a different fare, and keep the answer with your travel documents. For the full picture of how baggage fees and fare bundles work, see our broader [baggage fees guide](/blog/baggage-fees-cabin-bag-guide)." },
 
     { t: "h2", text: "Check the official source", id: "official-source" },
     { t: "p", text: "For exact dimensions, weights and fees, use the airline's fare conditions and conditions of carriage for your specific booking. We have kept this guide general on purpose, because those details change." },

@@ -35,7 +35,7 @@ export const content: PostContent = {
     ] },
 
     { t: "h2", text: "4. Regels voor handbagage: afmeting en gewicht", id: "cabin-bag" },
-    { t: "p", text: "Handbagage heeft een maatlimiet en bij veel maatschappijen ook een gewichtslimiet. Die gewichtslimiet speelt reizigers vaak parten, omdat de tas misschien wel in het bagagevak past maar toch te zwaar is." },
+    { t: "p", text: "Handbagage heeft een maatlimiet en bij veel maatschappijen ook een gewichtslimiet. Die gewichtslimiet speelt reizigers vaak parten, omdat de tas misschien wel in het bagagevak past maar toch te zwaar is. Voor hoe je je tas meet, weegt en een betaling bij de gate aanpakt, zie onze praktische [gids over handbagage bij de gate](/blog/cabin-baggage-rules-avoid-fees)." },
     { t: "ul", items: [
       "Controleer beide getallen op de bagagepagina van je maatschappij: afmetingen in centimeters en maximaal gewicht in kilogram.",
       "Als je overstapt tussen twee maatschappijen op losse tickets, geldt voor dat traject de strengste limiet.",

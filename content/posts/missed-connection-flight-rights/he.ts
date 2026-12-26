@@ -147,7 +147,7 @@ export const content: PostContent = {
     },
     {
       "t": "p",
-      "text": "למצבים דומים, קראו את המדריכים שלנו על [פיצוי לפי EU261 על עיכוב טיסה](/blog/eu261-flight-delay-compensation) ועל [זכויות במקרה של ביטול טיסה באירופה](/blog/cancelled-flight-rights-europe)."
+      "text": "למצבים דומים, קראו את המדריכים שלנו על [פיצוי לפי EU261 על עיכוב טיסה](/blog/flight-delay-compensation-eu261) ועל [זכויות במקרה של ביטול טיסה באירופה](/blog/cancelled-flight-rights-europe)."
     },
     {
       "t": "callout",

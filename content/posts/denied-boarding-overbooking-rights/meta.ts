@@ -6,5 +6,5 @@ export const meta: PostMeta = {
   published: "2026-11-20",
   minutes: 8,
   heroPhoto: "DENYGATE",
-  related: ["eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "flight-delay-compensation-eu261"],
+  related: ["flight-delay-compensation-eu261", "cancelled-flight-rights-europe"],
 };

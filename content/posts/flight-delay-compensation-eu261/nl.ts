@@ -74,6 +74,7 @@ export const content: PostContent = {
     { t: "ol", items: [
       "Was mijn vlucht gedekt (vertrek uit de EU, of aankomst met een EU-maatschappij)?",
       "Kwam ik drie uur of langer te laat aan, of werd de vlucht geannuleerd of overboekt?",
+      "Heb ik de geplande en werkelijke aankomsttijd en de schriftelijke reden van de maatschappij voor de vertraging bewaard?",
       "Gaf de maatschappij een reden, en was dat een buitengewone omstandigheid?",
       "Heb ik mijn boeking, instapkaart en bonnetjes?",
       "Heb ik een schriftelijke claim naar de maatschappij gestuurd en een kopie bewaard?"
