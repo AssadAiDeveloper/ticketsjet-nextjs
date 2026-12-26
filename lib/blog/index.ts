@@ -29,8 +29,9 @@ import { meta as m23 } from "../../content/posts/flight-booking-name-mistake/met
 import { meta as m24 } from "../../content/posts/online-check-in-vs-airport-check-in/meta";
 import { meta as m25 } from "../../content/posts/travel-documents-checklist-europe/meta";
 import { meta as m26 } from "../../content/posts/airport-security-tips-faster/meta";
+import { meta as m27 } from "../../content/posts/self-transfer-flights-separate-tickets/meta";
 
-export const POST_SLUGS = ["how-to-find-cheap-flights", "hotel-booking-mistakes", "car-rental-guide", "flight-delay-compensation-eu261", "esim-vs-local-sim-vs-roaming", "schiphol-airport-guide", "baggage-fees-cabin-bag-guide", "train-vs-flight-europe", "multi-city-open-jaw-flights", "first-hour-after-landing", "eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights", "lost-delayed-damaged-luggage-what-to-do", "eindhoven-airport-guide", "rotterdam-the-hague-airport-guide", "brussels-airport-from-the-netherlands", "cabin-baggage-rules-avoid-fees", "missed-connection-flight-rights", "power-banks-batteries-on-planes", "liquids-in-hand-luggage-eu", "compare-flight-prices-total-cost", "flight-booking-name-mistake", "online-check-in-vs-airport-check-in", "travel-documents-checklist-europe", "airport-security-tips-faster"] as const;
+export const POST_SLUGS = ["how-to-find-cheap-flights", "hotel-booking-mistakes", "car-rental-guide", "flight-delay-compensation-eu261", "esim-vs-local-sim-vs-roaming", "schiphol-airport-guide", "baggage-fees-cabin-bag-guide", "train-vs-flight-europe", "multi-city-open-jaw-flights", "first-hour-after-landing", "eu261-flight-delay-compensation", "cancelled-flight-rights-europe", "denied-boarding-overbooking-rights", "lost-delayed-damaged-luggage-what-to-do", "eindhoven-airport-guide", "rotterdam-the-hague-airport-guide", "brussels-airport-from-the-netherlands", "cabin-baggage-rules-avoid-fees", "missed-connection-flight-rights", "power-banks-batteries-on-planes", "liquids-in-hand-luggage-eu", "compare-flight-prices-total-cost", "flight-booking-name-mistake", "online-check-in-vs-airport-check-in", "travel-documents-checklist-europe", "airport-security-tips-faster", "self-transfer-flights-separate-tickets"] as const;
 
 export const HOME_SLUGS = ["how-to-find-cheap-flights", "baggage-fees-cabin-bag-guide", "flight-delay-compensation-eu261"] as const;
 
@@ -61,6 +62,7 @@ const METAS: Record<string, PostMeta> = {
   "online-check-in-vs-airport-check-in": m24,
   "travel-documents-checklist-europe": m25,
   "airport-security-tips-faster": m26,
+  "self-transfer-flights-separate-tickets": m27,
 };
 
 // Content registry: slug -> locale -> PostContent
@@ -167,6 +169,10 @@ import { content as c25_nl } from "../../content/posts/travel-documents-checklis
 import { content as c26_en } from "../../content/posts/airport-security-tips-faster/en";
 import { content as c26_ar } from "../../content/posts/airport-security-tips-faster/ar";
 import { content as c26_nl } from "../../content/posts/airport-security-tips-faster/nl";
+
+import { content as c27_en } from "../../content/posts/self-transfer-flights-separate-tickets/en";
+import { content as c27_ar } from "../../content/posts/self-transfer-flights-separate-tickets/ar";
+import { content as c27_nl } from "../../content/posts/self-transfer-flights-separate-tickets/nl";
 import { content as c3_he } from "../../content/posts/car-rental-guide/he";
 import { content as c2_he } from "../../content/posts/hotel-booking-mistakes/he";
 
@@ -197,6 +203,7 @@ import { content as c23_he } from "../../content/posts/flight-booking-name-mista
 import { content as c24_he } from "../../content/posts/online-check-in-vs-airport-check-in/he";
 import { content as c25_he } from "../../content/posts/travel-documents-checklist-europe/he";
 import { content as c26_he } from "../../content/posts/airport-security-tips-faster/he";
+import { content as c27_he } from "../../content/posts/self-transfer-flights-separate-tickets/he";
 
 
 const CONTENT: Record<string, Record<string, PostContent>> = {
@@ -226,6 +233,7 @@ const CONTENT: Record<string, Record<string, PostContent>> = {
   "online-check-in-vs-airport-check-in": { en: c24_en, ar: c24_ar, nl: c24_nl, he: c24_he },
   "travel-documents-checklist-europe": { en: c25_en, ar: c25_ar, nl: c25_nl, he: c25_he },
   "airport-security-tips-faster": { en: c26_en, ar: c26_ar, nl: c26_nl, he: c26_he },
+  "self-transfer-flights-separate-tickets": { en: c27_en, ar: c27_ar, nl: c27_nl, he: c27_he },
 };
 
 export function allPosts() {
