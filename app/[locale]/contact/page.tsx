@@ -38,6 +38,19 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
           {t("noBooking")}{" "}
           <Link href="/help" className="font-semibold text-amber-deep underline">{t("helpLink")}</Link>
         </p>
+        <div className="prose-tj mt-12">
+          <h2>{t("respondTitle")}</h2>
+          <p>{t("respondP")}</p>
+          <h2>{t("helpTitle")}</h2>
+          <p>{t("helpP1")}</p>
+          <p>{t("helpP2")}</p>
+          <h2>{t("privacyTitle")}</h2>
+          <p>{t("privacyP")}</p>
+          <h2>{t("includeTitle")}</h2>
+          <p>{t("includeP")}</p>
+          <h2>{t("partnerTitle")}</h2>
+          <p>{t("partnerP")}</p>
+        </div>
       </section>
     </>
   );

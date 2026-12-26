@@ -39,6 +39,18 @@ export default async function AboutPage({ params }: { params: Promise<{ locale: 
         </ul>
         <h2>{t("photoCredits")}</h2>
         <p>{t("photoCreditsBody")}</p>
+        <h2>{t("whoTitle")}</h2>
+        <p>{t("whoP")}</p>
+        <h2>{t("howTitle")}</h2>
+        <p>{t("howP")}</p>
+        <h2>{t("guidesTitle")}</h2>
+        <p>{t("guidesP")}</p>
+        <h2>{t("langTitle")}</h2>
+        <p>{t("langP")}</p>
+        <h2>{t("scopeTitle")}</h2>
+        <p>{t("scopeP")}</p>
+        <h2>{t("accuracyTitle")}</h2>
+        <p>{t("accuracyP")}</p>
       </section>
     </>
   );

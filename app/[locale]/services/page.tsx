@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
+import Faq from "@/components/Faq";
 import { alternatesFor } from "@/lib/i18nPages";
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }): Promise<Metadata> {
@@ -33,6 +34,27 @@ export default async function Page({ params }: { params: Promise<{ locale: strin
           </li>
         ))}
       </ul>
+      <div className="prose-tj mt-12 max-w-3xl">
+        <h2>{t("introTitle")}</h2>
+        <p>{t("introP1")}</p>
+        <p>{t("introP2")}</p>
+        <h2>{t("whenTitle")}</h2>
+        <ul>
+          <li>{t("when1")}</li>
+          <li>{t("when2")}</li>
+          <li>{t("when3")}</li>
+        </ul>
+      </div>
+      <section className="mt-10 max-w-3xl">
+        <h2 className="font-display text-2xl font-bold text-ink">{t("faqTitle")}</h2>
+        <div className="mt-4">
+          <Faq items={[
+            { q: t("faq1q"), a: t("faq1a") },
+            { q: t("faq2q"), a: t("faq2a") },
+            { q: t("faq3q"), a: t("faq3a") },
+          ]} />
+        </div>
+      </section>
     </div>
   );
 }

@@ -27,6 +27,14 @@ export default async function AffiliateDisclosurePage({ params }: { params: Prom
         <p>{t("p3")}</p>
         <h2>{t("h4")}</h2>
         <p>{t("p4")}</p>
+        <h2>{t("whichTitle")}</h2>
+        <p>{t("whichP")}</p>
+        <h2>{t("userTitle")}</h2>
+        <p>{t("userP")}</p>
+        <h2>{t("linksTitle")}</h2>
+        <p>{t("linksP")}</p>
+        <h2>{t("changeTitle")}</h2>
+        <p>{t("changeP")}</p>
       </section>
     </>
   );

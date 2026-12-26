@@ -3,6 +3,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
 import PageHero from "@/components/PageHero";
+import Faq from "@/components/Faq";
 import { alternatesFor } from "@/lib/i18nPages";
 import { robotsFor } from "@/lib/seo";
 import TripForm, { type TripInitial } from "@/components/TripForm";
@@ -141,6 +142,29 @@ export default async function TripFinderPage({ params, searchParams }: { params:
               <li>{t("s3")}</li>
             </ol>
             <p className="mt-4 text-sm">{t("disclaimer")}</p>
+            <div className="prose-tj mt-10">
+              <h2>{t("whenTitle")}</h2>
+              <p>{t("whenP1")}</p>
+              <p>{t("whenP2")}</p>
+              <h2>{t("readTitle")}</h2>
+              <ul>
+                <li>{t("read1")}</li>
+                <li>{t("read2")}</li>
+                <li>{t("read3")}</li>
+              </ul>
+              <h2>{t("bookTitle")}</h2>
+              <p>{t("bookP")}</p>
+            </div>
+            <div className="mt-10">
+              <h2 className="font-display text-xl font-bold text-ink">{t("faqTitle")}</h2>
+              <div className="mt-3">
+                <Faq items={[
+                  { q: t("faq1q"), a: t("faq1a") },
+                  { q: t("faq2q"), a: t("faq2a") },
+                  { q: t("faq3q"), a: t("faq3a") },
+                ]} />
+              </div>
+            </div>
           </section>
         )}
       </div>

@@ -1,6 +1,7 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import type { Metadata } from "next";
 import { Link } from "@/i18n/navigation";
+import Faq from "@/components/Faq";
 import { ROUTES, slug } from "@/lib/routes";
 import { alternatesFor } from "@/lib/i18nPages";
 
@@ -24,6 +25,29 @@ export default async function RoutesIndex({ params }: { params: Promise<{ locale
     <div className="mx-auto max-w-6xl px-4 py-14">
       <h1 className="font-display text-4xl font-extrabold tracking-tight text-ink">{t("h1")}</h1>
       <p className="mt-3 max-w-xl text-slate">{t("lead")}</p>
+      <div className="prose-tj mt-8 max-w-3xl">
+        <h2>{t("introTitle")}</h2>
+        <p>{t("introP1")}</p>
+        <p>{t("introP2")}</p>
+        <p>{t("introP3")}</p>
+        <h2>{t("howTitle")}</h2>
+        <ul>
+          <li>{t("how1")}</li>
+          <li>{t("how2")}</li>
+          <li>{t("how3")}</li>
+        </ul>
+        <p>{t("budgetP")}</p>
+      </div>
+      <section className="mt-10 max-w-3xl">
+        <h2 className="font-display text-2xl font-bold text-ink">{t("faqTitle")}</h2>
+        <div className="mt-4">
+          <Faq items={[
+            { q: t("faq1q"), a: t("faq1a") },
+            { q: t("faq2q"), a: t("faq2a") },
+            { q: t("faq3q"), a: t("faq3a") },
+          ]} />
+        </div>
+      </section>
       {[...groups].map(([o, ds]) => (
         <section key={o} className="mt-10">
           <h2 className="font-display text-xl font-bold text-ink">{t("from", { from: tp(`${o}.name`) })}</h2>
