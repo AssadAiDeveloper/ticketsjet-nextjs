@@ -42,6 +42,20 @@ export const ROUTES: Array<[string, string]> = [
 
 export const slug = (o: string, d: string) => `${o}-to-${d}`;
 
+// Only these route pages are indexable (thin templated routes stay live but noindex,follow).
+export const INDEXABLE_ROUTES = new Set([
+  "ams-to-lon",
+  "ams-to-bkk",
+  "lon-to-dxb",
+  "ams-to-bcn",
+  "ams-to-dub",
+  "ams-to-lis",
+  "ams-to-ist",
+  "ams-to-dxb",
+  "ams-to-cai",
+  "dxb-to-bkk",
+]);
+
 export function parseRoute(s: string): { o: string; d: string } | null {
   const m = /^([a-z]{3})-to-([a-z]{3})$/.exec(s);
   if (!m) return null;

@@ -9,7 +9,7 @@ import { searchCode } from "@/lib/fares";
 import PriceCalendar from "@/components/PriceCalendar";
 import { getMonthFares, getRouteFares } from "@/lib/routeFares";
 import { ACTIVITY_CITIES } from "@/lib/activities";
-import { DESTS, ROUTES, parseRoute, slug } from "@/lib/routes";
+import { DESTS, INDEXABLE_ROUTES, ROUTES, parseRoute, slug } from "@/lib/routes";
 import { alternatesFor } from "@/lib/i18nPages";
 import { robotsFor } from "@/lib/seo";
 import { fullDate, countryName } from "@/lib/format";
@@ -47,12 +47,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const to = t(`${r.d}.name`);
   const fares = await getRouteFares(r.o, r.d);
   const low = fares ? Math.min(...fares.map((f) => f.price)) : null;
+  const routeSlug = slug(r.o, r.d);
   return {
     title: low ? tr("metaTitleFrom", { from, to, price: usdText(low, locale) }) : tr("metaTitle", { from, to }),
     description: tr("metaDesc", { from, to }),
-    alternates: alternatesFor(locale, `/cheap-flights/${slug(r.o, r.d)}`),
-    // Without real price data the page is thin, so keep it out of the index.
-    robots: fares ? robotsFor(locale, `/cheap-flights/${slug(r.o, r.d)}`) : { index: false, follow: true },
+    alternates: alternatesFor(locale, `/cheap-flights/${routeSlug}`),
+    // Only allowlisted routes are indexable; other routes stay live but noindex,follow.
+    robots: INDEXABLE_ROUTES.has(routeSlug) ? robotsFor(locale, `/cheap-flights/${routeSlug}`) : { index: false, follow: true },
   };
 }
 
