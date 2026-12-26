@@ -17,6 +17,7 @@ import { DEST_CC, fillTokens, usdText } from "@/lib/richPrice";
 import DestPhoto from "@/components/DestPhoto";
 import { allPhotos } from "@/lib/destinationPhotos";
 import { getRouteGuide, type RouteTipKey } from "@/lib/routeGuides";
+import { ROUTE_EDITORIAL, type EditorialLocale } from "@/lib/routeEditorial";
 
 const TIP_MESSAGES: Record<RouteTipKey, string> = {
   airports: "tips.airports",
@@ -99,6 +100,7 @@ export default async function RoutePage({ params }: Props) {
   const P = (n: number) => <Price usd={n} />;
   const trg = await getTranslations("routeGuide");
   const guide = getRouteGuide(r.o, r.d);
+  const editorial = ROUTE_EDITORIAL[slug(r.o, r.d)]?.[locale as EditorialLocale];
   const nf = new Intl.NumberFormat(locale);
   const hours = guide ? Math.floor(guide.durationMinutes / 60) : 0;
   const minutes = guide ? guide.durationMinutes % 60 : 0;
@@ -234,6 +236,22 @@ export default async function RoutePage({ params }: Props) {
             <ul className="mt-5 list-disc space-y-2 ps-5 text-slate">
               {guide.tips.map((tip) => (
                 <li key={tip}>{trg(TIP_MESSAGES[tip], tipValues)}</li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {editorial && (
+          <section className="mt-12 max-w-3xl">
+            <h2 className="font-display text-2xl font-bold text-ink">{editorial.title}</h2>
+            <div className="mt-5 space-y-3 leading-relaxed text-slate">
+              {editorial.paragraphs.map((p) => (
+                <p key={p}>{p}</p>
+              ))}
+            </div>
+            <ul className="mt-5 list-disc space-y-2 ps-5 text-slate">
+              {editorial.points.map((point) => (
+                <li key={point}>{point}</li>
               ))}
             </ul>
           </section>
