@@ -310,4 +310,208 @@ export const ROUTE_EDITORIAL: Record<string, Partial<Record<EditorialLocale, Edi
       ],
     },
   },
+  "lon-to-dxb": {
+    en: {
+      title: "Good to know: London to Dubai",
+      paragraphs: [
+        "London has five airports used for flights: Heathrow (LHR), Gatwick (LGW), Stansted (STN), Luton (LTN) and London City (LCY). The departure airport is shown in each offer and is worth checking, since the train or bus to the airport adds both cost and time. Heathrow Express to Paddington takes about 15 minutes, while Stansted Express takes about 45–50 minutes.",
+        "The flight takes roughly 7 to 7.5 hours. Dubai is 4 hours ahead of London in winter and 3 hours ahead in summer, during UK summer time; the UAE does not change its clocks.",
+        "Dubai International (DXB) has Terminals 1, 2 and 3; only Terminals 1 and 3 have Dubai Metro Red Line stations, so check the terminal on your ticket. Al Maktoum International (DWC) is a separate airport far outside the city and should not be confused with DXB.",
+        "Summer is extremely hot and is the low season, often with cheaper fares; the cooler months, roughly November to March, are the busy season with higher fares. Dubai charges a Tourism Dirham fee on hotel stays, paid at the hotel.",
+      ],
+      points: [
+        "Entry rules depend on the passport you hold; check the official UAE government website for current requirements.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: لندن إلى دبي",
+      paragraphs: [
+        "تخدم رحلات لندن خمسة مطارات: هيثرو (LHR)، وجاتويك (LGW)، وستانستد (STN)، ولوتون (LTN)، ولندن سيتي (LCY). يظهر مطار المغادرة في كل عرض، ومن المفيد التحقق منه لأن القطار أو الحافلة إلى المطار تضيف تكلفة ووقتاً. يستغرق قطار Heathrow Express إلى بادينغتون نحو 15 دقيقة، بينما يستغرق Stansted Express نحو 45 إلى 50 دقيقة.",
+        "تستغرق الرحلة نحو 7 إلى 7.5 ساعة. تتقدم دبي بأربع ساعات عن لندن في الشتاء وبثلاث ساعات في الصيف (التوقيت الصيفي البريطاني)، ولا تغيّر الإمارات ساعاتها.",
+        "يضم مطار دبي الدولي (DXB) المباني 1 و2 و3، ولا يتوقف الخط الأحمر لمترو دبي إلا عند المبنيين 1 و3، لذا تحقق من المبنى المكتوب على تذكرتك. أما مطار آل مكتوم الدولي (DWC) فهو مطار منفصل بعيد عن المدينة، فلا يختلط الأمر بينه وبين DXB.",
+        "الصيف شديد الحرارة وهو موسم الركود، إذ تكون الأسعار فيه أقل غالباً؛ أما الأشهر الأكثر برودة من نحو نوفمبر إلى مارس فهي موسم الذروة بارتفاع الأسعار. تفرض دبي رسوماً باسم Tourism Dirham على الإقامة الفندقية تُدفع في الفندق.",
+      ],
+      points: [
+        "تعتمد قواعد الدخول على نوع جواز السفر الذي تحمله؛ راجع الموقع الرسمي لحكومة الإمارات للمتطلبات الحالية.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Londen naar Dubai",
+      paragraphs: [
+        "Londen heeft vijf luchthavens voor vluchten: Heathrow (LHR), Gatwick (LGW), Stansted (STN), Luton (LTN) en London City (LCY). De vertrekluchthaven staat bij elk aanbod en is het controleren waard, want de trein of bus erheen kost extra tijd en geld. De Heathrow Express naar Paddington duurt ongeveer 15 minuten en de Stansted Express ongeveer 45 tot 50 minuten.",
+        "De vlucht duurt ongeveer 7 tot 7,5 uur. Dubai loopt in de winter 4 uur voor op Londen en in de zomer 3 uur (tijdens de Britse zomertijd); de VAE verzet de klokken niet.",
+        "Dubai International (DXB) heeft de Terminals 1, 2 en 3; de Rode Lijn van de Dubai Metro stopt alleen bij Terminal 1 en Terminal 3, dus controleer welke terminal op je ticket staat. Al Maktoum International (DWC) is een afzonderlijke luchthaven ver buiten de stad en mag niet met DXB worden verward.",
+        "De zomer is extreem heet en is het laagseizoen, wanneer prijzen vaak lager zijn; de koelere maanden, ruwweg november tot maart, zijn het drukke seizoen met hogere prijzen. Dubai rekent een Tourism Dirham-heffing op hotelverblijven, betaald in het hotel.",
+      ],
+      points: [
+        "Inreisregels hangen af van het paspoort dat je draagt; controleer de actuele eisen op de officiële website van de UAE-overheid.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: לונדון לדובאי",
+      paragraphs: [
+        "מלונדון יוצאות טיסות מחמישה שדות תעופה: הית'רו (LHR), גטוויק (LGW), סטנסטד (STN), לוטון (LTN) ולונדון סיטי (LCY). שדה המוצא מופיע בכל הצעה, וכדאי לבדוק אותו מראש משום שהנסיעה ברכבת או באוטובוס אליו מוסיפים עלות וזמן. Heathrow Express לפדינגטון אורך כ־15 דקות, ו־Stansted Express כ־45 עד 50 דקות.",
+        "הטיסה נמשכת כ־7 עד 7.5 שעות. דובאי מקדימה את לונדון ב־4 שעות בחורף וב־3 שעות בקיץ (בשעון הקיץ הבריטי); איחוד האמירויות אינו משנה את השעון.",
+        "נמל התעופה הבינלאומי של דובאי (DXB) כולל את הטרמינלים 1, 2 ו־3; הקו האדום של המטרו של דובאי עוצר בטרמינלים 1 ו־3 בלבד, לכן בדקו איזה טרמינל מופיע בכרטיס. נמל התעופה הבינלאומי אל מקטום (DWC) נמצא רחוק מחוץ לעיר ואין לבלבל בינו לבין DXB.",
+        "הקיץ חם ביותר והוא עונת השפל, אז המחירים לרוב נמוכים יותר; החודשים הקרירים, כ־נובמבר עד מרץ, הם עונת השיא עם מחירים גבוהים יותר. דובאי גובה אגרת Tourism Dirham על שהייה בבתי מלון, המשולמת בבית המלון.",
+      ],
+      points: [
+        "כללי הכניסה תלויים בדרכון שברשותכם; בדקו את הדרישות העדכניות באתר הרשמי של ממשלת איחוד האמירויות.",
+      ],
+    },
+  },
+  "ams-to-dxb": {
+    en: {
+      title: "Good to know: Amsterdam to Dubai",
+      paragraphs: [
+        "Dubai International (DXB) is one of the world's major connecting hubs, with onward flights to Asia, Africa and Australia, so many travellers use it as a stopover. Nonstop flights between Amsterdam and Dubai also exist, taking roughly 6.5 hours.",
+        "A long connection can be used for a stopover, though whether you may leave the airport depends on your passport; check the official UAE government website before planning to go into the city.",
+        "Dubai is 3 hours ahead of the Netherlands in winter and 2 hours ahead in summer, and the UAE does not change its clocks. Of DXB's three terminals, the Dubai Metro Red Line reaches Terminals 1 and 3, while Terminal 2 has no metro connection.",
+        "Summer is extremely hot and is usually the cheaper season, while the cooler months, roughly November to March, are busier. Ramadan dates move each year, and opening hours and public etiquette change during the month, so check the dates before you book.",
+      ],
+      points: [
+        "Hotel stays carry a Tourism Dirham fee, collected by the hotel.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: أمستردام إلى دبي",
+      paragraphs: [
+        "يُعد مطار دبي الدولي (DXB) من أهم مراكز الربط في العالم، إذ تنطلق منه رحلات متصلة إلى آسيا وأفريقيا وأستراليا، ولذلك يستخدمه كثير من المسافرين كمحطة توقف في طريقهم إلى وجهة أخرى. وتتوفر أيضاً رحلات مباشرة بين أمستردام ودبي، تستغرق نحو 6.5 ساعة.",
+        "يمكن استغلال التوقف الطويل بين رحلتين للخروج من المطار، لكن جواز سفرك هو الذي يحدد ما إذا كان ذلك مسموحاً؛ لذا راجع الموقع الرسمي لحكومة الإمارات للتحقق من قواعد الدخول قبل التخطيط لدخول المدينة.",
+        "تتقدم دبي بثلاث ساعات عن هولندا في الشتاء وبساعتين في الصيف، ولا تغيّر الإمارات ساعاتها على مدار العام. ويضم مطار DXB المباني 1 و2 و3، ويصل الخط الأحمر لمترو دبي إلى المبنيين 1 و3 فقط، بينما لا يوجد خط مترو إلى المبنى 2.",
+        "الصيف شديد الحرارة وعادةً ما يكون الموسم الأقل تكلفة، بينما الأشهر الأكثر برودة من نحو نوفمبر إلى مارس أكثر ازدحاماً. وتتحرك مواعيد رمضان كل عام، وتتغير ساعات العمل والآداب العامة خلال هذا الشهر، لذا تحقق من المواعيد قبل الحجز.",
+      ],
+      points: [
+        "تُفرض رسوم Tourism Dirham على الإقامة الفندقية في دبي، وتُحصّل من قِبل الفندق نفسه.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Amsterdam naar Dubai",
+      paragraphs: [
+        "Dubai International (DXB) is een van de belangrijkste overstaphubs ter wereld, met verbindingen naar Azië, Afrika en Australië; veel reizigers gebruiken de luchthaven dan ook als stopover onderweg naar elders. Er zijn ook nonstopvluchten tussen Amsterdam en Dubai, met een reistijd van ongeveer 6,5 uur.",
+        "Een lange overstap kan als stopover dienen, maar of je de luchthaven mag verlaten hangt af van je paspoort. Controleer de inreisregels op de officiële website van de UAE-overheid voordat je de stad in wilt gaan.",
+        "Dubai loopt in de winter 3 uur voor op Nederland en in de zomer 2 uur, en de VAE verzet de klokken niet. Van de drie terminals van DXB bereikt de Rode Lijn van de Dubai Metro alleen Terminal 1 en Terminal 3; Terminal 2 heeft geen aansluiting op de metro.",
+        "De zomer is extreem heet en meestal het goedkopere seizoen, terwijl de koelere maanden, ruwweg november tot maart, drukker zijn. Ramadan valt elk jaar op andere data, en openingstijden en omgangsvormen veranderen in die maand; check de data vóór het boeken.",
+      ],
+      points: [
+        "Voor hotelverblijven in Dubai geldt een Tourism Dirham-heffing, die door het hotel wordt geïnd.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: אמסטרדם לדובאי",
+      paragraphs: [
+        "נמל התעופה הבינלאומי של דובאי (DXB) נחשב לאחד ממרכזי המעבר הגדולים בעולם, עם טיסות המשך לאסיה, לאפריקה ולמדינות באוסטרליה, ולכן רבים משתמשים בו כעצירת ביניים בדרך ליעד אחר מחוץ לדובאי. בנוסף קיימות טיסות ישירות בין אמסטרדם לדובאי, הנמשכות כ־6.5 שעות.",
+        "עצירה ארוכה בין שתי טיסות יכולה לשמש כשהייה קצרה בעיר, אך האם מותר לצאת משדה התעופה אל העיר תלוי בדרכון שברשותכם. בדקו את כללי הכניסה באתר הרשמי של ממשלת איחוד האמירויות לפני שמתכננים לצאת מהנמל ולבקר בעיר במהלך העצירה.",
+        "דובאי מקדימה את הולנד ב־3 שעות בחורף וב־2 בקיץ, ואיחוד האמירויות אינו משנה את השעון כלל במהלך השנה. בנמל DXB שלושה טרמינלים: 1, 2 ו־3; הקו האדום של המטרו מגיע לטרמינלים 1 ו־3 בלבד, ולטרמינל 2 אין חיבור למטרו.",
+        "הקיץ חם ביותר ולרוב זול יותר, בעוד שהחודשים הקרירים, כ־נובמבר עד מרץ, עמוסים יותר. תאריכי הרמדאן נעים מדי שנה, ובמהלך החודש משתנים שעות הפתיחה וכללי ההתנהגות הציבורית; לכן כדאי לבדוק את התאריכים מראש, עוד לפני ההזמנה.",
+      ],
+      points: [
+        "על שהייה בבתי מלון בדובאי חלה אגרת Tourism Dirham, הנגבית בבית המלון עצמו.",
+      ],
+    },
+  },
+  "ams-to-cai": {
+    en: {
+      title: "Good to know: Amsterdam to Cairo",
+      paragraphs: [
+        "Most visitors to Egypt need a visa; options include an e-Visa and a visa on arrival. Check the official Egyptian e-visa portal or the nearest embassy for the option that applies to your passport. Passports are normally required to be valid for at least six months on arrival.",
+        "Cairo International Airport (CAI) lies in the north-east of the city, roughly 15–20 km from the centre. It has several terminals, so check yours on the ticket, and allow an hour or more for heavy traffic into central Cairo. Sphinx International Airport (SPX) near the Giza pyramids is a separate airport with limited services; our search normally uses CAI.",
+        "Nonstop flights operate on this route and take roughly four and a half hours. Egypt is generally one hour ahead of the Netherlands, though both change their clocks on slightly different dates, so the gap can briefly differ in spring and autumn.",
+        "Summer is very hot; the cooler months, roughly October to April, are the usual tourist season. School holidays and the Eid periods tend to be busy for flights.",
+      ],
+      points: [
+        "If you are carrying gifts or extra luggage, check the airline's checked-bag allowance and fees before booking, as they differ by airline.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: أمستردام إلى القاهرة",
+      paragraphs: [
+        "يحتاج معظم زوار مصر إلى تأشيرة، ومن الخيارات المتاحة تأشيرة إلكترونية (e-Visa) وتأشيرة عند الوصول. راجع بوابة التأشيرات الإلكترونية المصرية الرسمية أو أقرب سفارة لمعرفة الخيار الذي ينطبق على جواز سفرك. ويُشترط عادةً أن يكون جواز السفر صالحاً لمدة لا تقل عن ستة أشهر عند الوصول.",
+        "يقع مطار القاهرة الدولي (CAI) في شمال شرق المدينة، على بُعد نحو 15 إلى 20 كم من المركز، وله عدة مبانٍ، فتحقق من المبنى المكتوب على تذكرتك. قد تكون حركة المرور كثيفة، لذا خصّص ساعة أو أكثر للوصول إلى وسط القاهرة. أما مطار سفنكس الدولي (SPX) قرب أهرامات الجيزة فهو مطار منفصل بخدمات محدودة، وعروض بحثنا تستخدم CAI عادةً.",
+        "تُشغّل رحلات مباشرة على هذا المسار، وتستغرق نحو أربع ساعات ونصف. تتقدم مصر عموماً ساعة واحدة عن هولندا، لكن البلدين يغيّران الساعة في موعدين مختلفين قليلاً، فقد تختلف الفترة بينهما لفترة وجيزة في الربيع والخريف.",
+        "الصيف شديد الحرارة، بينما الأشهر الأكثر برودة من نحو أكتوبر إلى أبريل هي موسم السياحة المعتاد. وتميل العطل المدرسية وفترات الأعياد إلى الزحام في الرحلات.",
+      ],
+      points: [
+        "إذا كنت تحمل هدايا أو أمتعة إضافية، فتحقق من حصة الأمتعة المسجلة ورسومها لدى شركة الطيران قبل الحجز، فهي تختلف من شركة إلى أخرى.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Amsterdam naar Caïro",
+      paragraphs: [
+        "De meeste bezoekers aan Egypte hebben een visum nodig, met als opties een e-Visa en een visum bij aankomst. Controleer op het officiële Egyptische e-visaportaal of bij de dichtstbijzijnde ambassade welke optie voor jouw paspoort geldt. Een paspoort dat bij aankomst nog minstens zes maanden geldig is, is normaliter vereist.",
+        "Cairo International Airport (CAI) ligt in het noordoosten van de stad, ongeveer 15 tot 20 km van het centrum. Er zijn meerdere terminals, dus kijk welke op je ticket staat; het verkeer kan zwaar zijn, reken op een uur of meer naar centraal Caïro. Sphinx International Airport (SPX) bij de piramiden van Giza is een aparte luchthaven met beperkte voorzieningen; onze zoekresultaten gebruiken doorgaans CAI.",
+        "Op deze route vinden nonstopvluchten plaats, met een reistijd van ongeveer vier en een half uur. Egypte loopt over het algemeen één uur voor op Nederland, maar beide landen verzetten de klok op iets andere data, waardoor het verschil in het voor- en najaar kort kan afwijken.",
+        "De zomer is erg heet; de koelere maanden, ruwweg oktober tot april, zijn het gebruikelijke toeristenseizoen. Schoolvakanties en Eid-perioden plegen druk te zijn voor vluchten.",
+      ],
+      points: [
+        "Controleer bij de luchtvaartmaatschappij vóór het boeken de ruimbagagetoelage en eventuele kosten als je cadeaus of extra bagage meeneemt; die verschillen per maatschappij.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: אמסטרדם לקהיר",
+      paragraphs: [
+        "רוב המבקרים במצרים זקוקים לוויזה, ואפשרויותיה כוללות e-Visa וויזה עם ההגעה. בדקו בפורטל הוויזות האלקטרוני הרשמי של מצרים או בשגרירות הקרובה איזו אפשרות חלה על הדרכון שלכם. דרכון תקף לפחות שישה חודשים בהגעה נדרש בדרך כלל.",
+        "נמל התעופה הבינלאומי של קהיר (CAI) שוכן בצפון־מזרח העיר, כ־15 עד 20 קילומטר מהמרכז, ויש בו מספר טרמינלים, לכן בדקו את הטרמינל שמופיע בכרטיס. התנועה עשויה להיות כבדה, אז הקצו שעה או יותר להגעה למרכז קהיר. נמל התעופה הבינלאומי ספינקס (SPX) ליד פירמידות גיזה הוא נמל נפרד עם שירותים מוגבלים, וההצעות בחיפוש שלנו משתמשות בדרך כלל ב־CAI.",
+        "במסלול הזה פועלות טיסות ישירות, הנמשכות כ־4.5 שעות. מצרים מקדימה בדרך כלל את הולנד בשעה אחת, אך שתי המדינות מחליפות את השעון בתאריכים שונים במקצת, לכן הפער עשוי להיות שונה לזמן קצר באביב ובסתיו.",
+        "הקיץ חם מאוד, והחודשים הקרירים, כ־אוקטובר עד אפריל, הם עונת התיירות הרגילה. חופשות בתי הספר ותקופות העיד נוטות להיות עמוסות בטיסות.",
+      ],
+      points: [
+        "אם אתם נושאים מתנות או מטען נוסף, בדקו אצל חברת התעופה לפני ההזמנה את מכסת המטען הנבדק ואת התשלומים הנוספים, שכן הם שונים בין חברות.",
+      ],
+    },
+  },
+  "dxb-to-bkk": {
+    en: {
+      title: "Good to know: Dubai to Bangkok",
+      paragraphs: [
+        "Visa and entry rules for Thailand depend on the nationality of your passport, not on where you live. Many passengers flying from Dubai are residents holding passports from other countries, so check the rules for the passport you actually travel with.",
+        "Passports must normally be valid for at least six months on arrival. The online arrival card (TDAC) and the length of visa-free stay have changed in recent years; check the official Thai websites before you book.",
+        "The flight takes roughly 6 hours, and Bangkok is 3 hours ahead of Dubai all year; neither place changes its clocks. Baggage rules differ widely between full-service and low-cost carriers, so compare the total with a bag rather than the base fare.",
+        "Flights normally land at Suvarnabhumi (BKK); Bangkok's second airport, Don Mueang (DMK), is used mostly by low-cost and regional airlines, so check the airport named in the offer.",
+      ],
+      points: [
+        "Fares are generally higher in the cooler, drier months from about November to February, while the rainy season, roughly May to October, is often cheaper.",
+        "Dubai International (DXB) spans Terminals 1, 2 and 3; a Dubai Metro Red Line stop serves Terminals 1 and 3, but not Terminal 2.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: دبي إلى بانكوك",
+      paragraphs: [
+        "تعتمد قواعد التأشيرة والدخول إلى تايلاند على جنسية جواز السفر، لا على مكان الإقامة. وكثير ممن يسافرون من دبي هم مقيمون يحملون جوازات سفر من دول أخرى، لذا تحقق من القواعد الخاصة بجواز السفر الذي تسافر به فعلياً.",
+        "يُشترط عادةً أن تكون جوازات السفر صالحة لمدة لا تقل عن ستة أشهر عند الوصول إلى تايلاند. وقد تغيّرت بطاقة الوصول الإلكترونية (TDAC) ومدة الإقامة بدون تأشيرة في السنوات الأخيرة، لذا راجع المواقع الرسمية التايلاندية قبل الحجز.",
+        "تستغرق الرحلة نحو 6 ساعات، وتتقدم بانكوك بثلاث ساعات عن دبي على مدار العام، ولا تغيّر أي منهما ساعاتها. وتختلف قواعد الأمتعة اختلافاً كبيراً بين شركات الطيران الكاملة الخدمة ومنخفضة التكلفة، لذا قارن التكلفة الإجمالية مع حقيبة بدلاً من الأجرة الأساسية وحدها.",
+        "تهبط رحلات هذا المسار عادةً في سوفارنابومي (BKK)، أما دون موانغ (DMK) فهو المطار الثاني في بانكوك وتستخدمه أساساً شركات الطيران منخفضة التكلفة والإقليمية؛ تحقق من المطار المذكور في العرض.",
+      ],
+      points: [
+        "تكون الأسعار أعلى عموماً في الأشهر الأكثر برودة وجفافاً من نحو نوفمبر إلى فبراير، بينما موسم الأمطار من نحو مايو إلى أكتوبر غالباً ما يكون أقل تكلفة.",
+        "يضم مطار دبي الدولي (DXB) المباني 1 و2 و3، ويصل الخط الأحمر لمترو دبي إلى المبنيين 1 و3 دون المبنى 2.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Dubai naar Bangkok",
+      paragraphs: [
+        "Visum- en inreisregels voor Thailand hangen af van de nationaliteit van je paspoort, niet van je woonplaats. Veel reizigers vanuit Dubai zijn inwoners met een paspoort uit een ander land, dus controleer de regels voor het paspoort waarmee je daadwerkelijk reist.",
+        "Paspoorten moeten bij aankomst in Thailand normaliter nog minstens zes maanden geldig zijn. De online aankomstkaart (TDAC) en de duur van het verblijf zonder visum zijn de afgelopen jaren gewijzigd; raadpleeg de officiële Thaise websites vóór het boeken.",
+        "De vlucht duurt ongeveer 6 uur en Bangkok loopt het hele jaar 3 uur voor op Dubai; geen van beide verzet de klokken. De bagageregels verschillen sterk tussen full-service- en low-costmaatschappijen, dus vergelijk het totaal met een tas in plaats van alleen de basisprijs.",
+        "Vluchten op deze route landen doorgaans op Suvarnabhumi (BKK); Bangkok's tweede luchthaven, Don Mueang (DMK), wordt vooral gebruikt door low-cost- en regionale maatschappijen. Controleer welke luchthaven in het aanbod staat.",
+      ],
+      points: [
+        "In de koelere, drogere maanden van ongeveer november tot februari zijn de prijzen over het algemeen hoger; het regenseizoen, ruwweg mei tot oktober, is vaak goedkoper.",
+        "Dubai International (DXB) heeft Terminals 1, 2 en 3; de Rode Lijn van de Dubai Metro houdt halt bij Terminal 1 en 3, maar niet bij Terminal 2.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: דובאי לבנגקוק",
+      paragraphs: [
+        "כללי הוויזה והכניסה לתאילנד תלויים באזרחות שעל הדרכון, לא במקום המגורים. רבים מהנוסעים מדובאי הם תושבים המחזיקים בדרכונות של מדינות אחרות, לכן בדקו את הכללים לגבי הדרכון שתטיילו איתו בפועל.",
+        "בהגעה לתאילנד דרכונים נדרשים בדרך כלל להיות תקפים לפחות שישה חודשים. כרטיס ההגעה המקוון (TDAC) ומשך השהייה ללא ויזה השתנו בשנים האחרונות; בדקו את האתרים הרשמיים התאילנדיים לפני ההזמנה.",
+        "הטיסה אורכת כ־6 שעות, ובנגקוק מקדימה את דובאי ב־3 שעות כל השנה; שתיהן אינן משנות את השעון. כללי המטען שונים מאוד בין חברות תעופה מלאות שירות לחברות זולות, לכן השוו את הסכום הכולל עם מטען ולא רק את המחיר הבסיסי.",
+        "טיסות במסלול הזה נוחתות בדרך כלל בסוברנבומי (BKK); שדה התעופה השני של בנגקוק, דון מואנג (DMK), משמש בעיקר חברות זולות ואזוריות, אז בדקו איזה שדה מופיע בהצעה.",
+      ],
+      points: [
+        "המחירים גבוהים בדרך כלל בחודשים הקרירים והיבשים, מנובמבר בערך עד פברואר, ואילו עונת הגשמים, כ־מאי עד אוקטובר, זולה לרוב יותר.",
+        "נמל התעופה הבינלאומי של דובאי (DXB) כולל את הטרמינלים 1, 2 ו־3; הקו האדום של המטרו עוצר בטרמינלים 1 ו־3, ולא בטרמינל 2.",
+      ],
+    },
+  },
 };
