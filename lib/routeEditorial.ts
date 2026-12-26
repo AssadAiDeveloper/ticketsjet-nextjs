@@ -106,4 +106,208 @@ export const ROUTE_EDITORIAL: Record<string, Partial<Record<EditorialLocale, Edi
       ],
     },
   },
+  "ams-to-bcn": {
+    en: {
+      title: "Good to know: Amsterdam to Barcelona",
+      paragraphs: [
+        "Getting from Josep Tarradellas Barcelona-El Prat (BCN) into the city is straightforward: the airport is about 12–15 km south-west of the centre. It has two terminals, T1 and T2, so check the terminal on your ticket. Metro line L9 Sud serves both terminals, the airport rail line R2 Nord serves Terminal 2 only, and the Aerobús airport bus runs to the city centre in about 30–35 minutes.",
+        "Girona and Reus are separate airports roughly 100 km away or more, used by some low-cost carriers. They are not practical alternatives for a Barcelona city trip unless the transfer is included in the price. Spain and the Netherlands are both in the Schengen Area and use the euro, and the time is the same in both countries.",
+        "Fares are usually higher in summer, around Easter and during large events. Spring and autumn are milder and often cheaper.",
+      ],
+      points: [
+        "Barcelona charges a tourist tax on accommodation, paid at the hotel or apartment and separate from the booking price.",
+        "Many low-cost fares include only a small under-seat bag; compare the total with cabin or checked bags.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: أمستردام إلى برشلونة",
+      paragraphs: [
+        "الوصول من مطار خوسيه تاراديلاس برشلونة-إل برات (BCN) إلى وسط المدينة سهل؛ يقع المطار على بُعد نحو 12 إلى 15 كم جنوب غرب المركز، وله مبنيان T1 وT2، لذا تحقق من المبنى المكتوب على تذكرتك. يخدم خط المترو L9 Sud المبنيين معاً، بينما يخدم خط القطار R2 Nord المبنى T2 فقط، وتصل حافلة Aerobús إلى وسط المدينة في نحو 30 إلى 35 دقيقة.",
+        "جيرونا وريوس مطاران منفصلان يبعدان نحو 100 كم أو أكثر، وتستخدمهما بعض شركات الطيران منخفضة التكلفة؛ ولا يُعدّان بديلاً عملياً لرحلة مدينة إلى برشلونة ما لم تكن تكلفة الانتقال مشمولة في السعر. إسبانيا وهولندا كلتاهما في منطقة Schengen وتستخدمان اليورو، والوقت متطابق في البلدين.",
+        "تكون الأسعار عادةً أعلى في الصيف وحول عيد الفصح وخلال الفعاليات الكبرى، بينما يكون الربيع والخريف أعتدل وأقل تكلفة غالباً.",
+      ],
+      points: [
+        "تفرض برشلونة ضريبة سياحية على الإقامة تُدفع في الفندق أو الشقة، وهي منفصلة عن سعر الحجز.",
+        "كثير من أجور شركات الطيران منخفضة التكلفة تشمل حقيبة صغيرة تحت المقعد فقط؛ قارن التكلفة الإجمالية مع حقائب المقصورة أو الحقائب المسجلة.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Amsterdam naar Barcelona",
+      paragraphs: [
+        "Van Josep Tarradellas Barcelona-El Prat (BCN) ben je zo in de stad: de luchthaven ligt ongeveer 12 tot 15 km ten zuidwesten van het centrum. Er zijn twee terminals, T1 en T2, dus controleer welke terminal op je ticket staat. Metrolijn L9 Sud doet beide terminals aan, de luchthavenspoorlijn R2 Nord alleen Terminal 2, en de Aerobús rijdt in ongeveer 30 tot 35 minuten naar het centrum.",
+        "Girona en Reus zijn afzonderlijke luchthavens op ongeveer 100 km of meer, gebruikt door sommige low-costmaatschappijen. Ze zijn geen alternatief voor een stedentrip naar Barcelona tenzij het vervoer in de prijs is inbegrepen. Spanje en Nederland liggen beide in de Schengen-zone en gebruiken de euro; de tijd is in beide landen gelijk.",
+        "Prijzen zijn meestal hoger in de zomer, rond Pasen en bij grote evenementen. Lente en herfst zijn zachter en vaak goedkoper.",
+      ],
+      points: [
+        "Barcelona rekent toeristenbelasting op accommodatie, betaald in het hotel of appartement en los van de boekingsprijs.",
+        "Veel low-costprijzen bevatten alleen een kleine tas onder de stoel; vergelijk het totaal met handbagage of ruimbagage.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: אמסטרדם לברצלונה",
+      paragraphs: [
+        "הדרך ממרכז העיר אל נמל התעופה חוסה טרדיאס ברצלונה-אל פראט (BCN) קצרה יחסית: הוא שוכן כ־12 עד 15 קילומטר דרום־מערבה מהמרכז, ויש בו שני טרמינלים, T1 ו־T2, לכן חשוב לבדוק מראש איזה טרמינל מופיע בכרטיס שלכם. קו המטרו L9 Sud משרת את שני הטרמינלים, קו הרכבת R2 Nord משרת את טרמינל 2 בלבד, ואוטובוס Aerobús מגיע למרכז העיר בכ־30 עד 35 דקות.",
+        "ז'ירונה וריוס הם שדות תעופה נפרדים במרחק של כ־100 קילומטר או יותר מברצלונה, שחלק מחברות התעופה הזולות משתמשות בהן; לכן הם אינם חלופה מעשית לטיול עירוני בברצלונה אלא אם ההעברה אל העיר וממנה כלולה במחיר. ספרד והולנד שתיהן חברות באזור Schengen ומשתמשות באירו, והשעה זהה בשתי המדינות.",
+        "המחירים נוטים להיות גבוהים יותר בקיץ, סביב חג הפסחא ובתקופות של אירועים גדולים; לעומת זאת האביב והסתיו נוחים יותר מבחינת מזג האוויר ולרוב גם זולים יותר.",
+      ],
+      points: [
+        "ברצלונה גובה מס תיירות על לינה, המשולם בבית המלון או בדירה ונפרד ממחיר ההזמנה.",
+        "מחירים רבים של חברות תעופה זולות כוללים רק תיק קטן מתחת למושב; השוו את הסכום הכולל עם תיק תא או תיק נבדק.",
+      ],
+    },
+  },
+  "ams-to-dub": {
+    en: {
+      title: "Good to know: Amsterdam to Dublin",
+      paragraphs: [
+        "Ireland belongs to the EU but is not part of the Schengen Area, so there is a passport or ID check on arrival for flights from Amsterdam. EU citizens need a valid passport or national ID card. Non-EU nationals living in the Netherlands should check Irish visa rules separately: a Dutch residence permit does not automatically allow entry to Ireland, even when travelling within the EU.",
+        "Dublin Airport (DUB) lies about 10 km north of the city centre and has two terminals, T1 and T2. Airport buses run to the city centre; allow roughly 30 to 45 minutes depending on traffic. Ireland is one hour behind the Netherlands all year and uses the euro.",
+        "Weather is changeable in every season, so pack a rain layer. Fares tend to rise in summer and on weekends with big sports or music events; midweek flights are often cheaper by comparison.",
+      ],
+      points: [
+        "Many low-cost fares include only a small under-seat bag; compare the total with cabin or checked bags.",
+        "Check Irish visa rules separately if you are a non-EU national living in the Netherlands.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: أمستردام إلى دبلن",
+      paragraphs: [
+        "إيرلندا عضو في الاتحاد الأوروبي لكنها ليست ضمن منطقة Schengen، لذلك يوجد فحص جوازات أو بطاقات هوية عند الوصول من أمستردام. يحتاج مواطنو الاتحاد الأوروبي إلى جواز سفر صالح أو بطاقة هوية وطنية سارية. أما المقيمون في هولندا من غير مواطني الاتحاد الأوروبي فعليهم التحقق من قواعد التأشيرة الإيرلندية بشكل منفصل؛ فتصريح الإقامة الهولندي لا يسمح تلقائياً بالدخول إلى إيرلندا، حتى عند السفر داخل الاتحاد الأوروبي.",
+        "يقع مطار دبلن (DUB) على بُعد نحو 10 كم شمال وسط المدينة، وله مبنيان T1 وT2. تصل حافلات المطار إلى وسط المدينة؛ خصّص نحو 30 إلى 45 دقيقة بحسب الزحام. تتأخر إيرلندا ساعة واحدة عن هولندا على مدار العام، وتستخدم اليورو.",
+        "الطقس متقلب في كل فصل، لذا اصطحب طبقة واقية من المطر. تميل الأسعار إلى الارتفاع في الصيف وفي عطلات نهاية الأسبوع التي تشهد فعاليات رياضية أو موسيقية كبرى، بينما تكون رحلات منتصف الأسبوع أقل تكلفة غالباً عند المقارنة.",
+      ],
+      points: [
+        "كثير من أجور شركات الطيران منخفضة التكلفة تشمل حقيبة صغيرة تحت المقعد فقط؛ قارن التكلفة الإجمالية مع حقائب المقصورة أو الحقائب المسجلة.",
+        "تحقق من قواعد التأشيرة الإيرلندية بشكل منفصل إذا كنت من غير مواطني الاتحاد الأوروبي وتقيم في هولندا.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Amsterdam naar Dublin",
+      paragraphs: [
+        "Ierland is lid van de EU maar maakt geen deel uit van de Schengen-zone, dus bij aankomst vanuit Amsterdam volgt een paspoort- of identiteitscontrole. EU-burgers hebben een geldig paspoort of identiteitskaart nodig. Woon je in Nederland maar ben je geen EU-burger, controleer dan apart de Ierse visumregels: een Nederlandse verblijfsvergunning geeft niet automatisch toegang tot Ierland, ook niet binnen de EU.",
+        "Dublin Airport (DUB) ligt ongeveer 10 km ten noorden van het centrum en heeft twee terminals, T1 en T2. Bussen van de luchthaven rijden naar het centrum; reken op ongeveer 30 tot 45 minuten afhankelijk van het verkeer. Ierland loopt het hele jaar één uur achter op Nederland en gebruikt de euro.",
+        "Het weer is in elk jaargetijde veranderlijk, dus neem een regenlaag mee. Prijzen stijgen doorgaans in de zomer en in weekeinden met grote sport- of muziekevenementen; vluchten midden in de week zijn in vergelijking vaak goedkoper.",
+      ],
+      points: [
+        "Veel low-costprijzen bevatten alleen een kleine tas onder de stoel; vergelijk het totaal met handbagage of ruimbagage.",
+        "Controleer apart de Ierse visumregels als je geen EU-burger bent en in Nederland woont.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: אמסטרדם לדבלין",
+      paragraphs: [
+        "אירלנד חברה באיחוד האירופי אך אינה חלק מאזור Schengen, לכן עם הנחיתה מאמסטרדם מתבצעת בדיקת דרכון או תעודת זהות גם לנוסעים מהולנד. אזרחי האיחוד האירופי זקוקים לדרכון תקף או לתעודת זהות לאומית תקפה. תושבי הולנד שאינם אזרחי האיחוד צריכים לבדוק בנפרד את כללי הוויזה האירלנדית; היתר ישיבה הולנדי אינו מאפשר כניסה לאירלנד באופן אוטומטי, גם לא כשמטיילים בתוך האיחוד.",
+        "נמל התעופה של דבלין (DUB) נמצא כ־10 קילומטר מצפון למרכז העיר, ויש בו שני טרמינלים, T1 ו־T2. אוטובוסי שדה התעופה נוסעים למרכז העיר; כדאי להקצות כ־30 עד 45 דקות בהתאם לתנועה בכבישים. אירלנד מאחרת את הולנד בשעה אחת כל השנה ומשתמשת באירו.",
+        "המזג האוויר משתנה בכל עונה, לכן הביאו שכבה עמידה לגשם בין אם אתם נוסעים בקיץ ובין אם בחורף. המחירים נוטים לעלות בקיץ ובסופי שבוע עם אירועי ספורט או מוזיקה גדולים; בהשוואה אליהם, טיסות באמצע השבוע זולות לרוב יותר.",
+      ],
+      points: [
+        "מחירים רבים של חברות תעופה זולות כוללים רק תיק קטן מתחת למושב; השוו את הסכום הכולל עם תיק תא או תיק נבדק.",
+        "בדקו את כללי הוויזה האירלנדית בנפרד אם אינכם אזרחי האיחוד האירופי ומתגוררים בהולנד.",
+      ],
+    },
+  },
+  "ams-to-lis": {
+    en: {
+      title: "Good to know: Amsterdam to Lisbon",
+      paragraphs: [
+        "Lisbon is built on steep hills, so comfortable shoes matter more than usual when walking between neighbourhoods. Summers are hot and the city is at its busiest in summer and around Easter; winters are mild in comparison. Spring and autumn are comfortable for exploring on foot and are often cheaper than the busiest periods.",
+        "Lisbon Humberto Delgado Airport (LIS) sits about 7 km north of the centre. The Red line of the Lisbon metro connects the airport with the city; allow roughly 20 to 30 minutes for the journey between the airport and your accommodation in town.",
+        "Mainland Portugal is one hour behind the Netherlands all year, is in the Schengen Area and uses the euro. If you are continuing beyond Lisbon, Porto is roughly three hours away by train.",
+        "The Algarve is usually reached through Faro airport; from Lisbon, the journey to the Algarve takes roughly 2.5 to 3 hours by road or train.",
+      ],
+      points: [
+        "Lisbon charges a municipal tourist tax on accommodation, paid at the accommodation itself.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: أمستردام إلى لشبونة",
+      paragraphs: [
+        "تُبنى لشبونة على تلال شديدة الانحدار، لذا يهمّ ارتداء حذاء مريح أكثر من المعتاد عند التجول بين أحياء المدينة سيراً على الأقدام. الصيف حار وتكون المدينة الأكثر ازدحاماً في الصيف وحول عيد الفصح، بينما الشتاء معتدل بالمقارنة؛ أما الربيع والخريف فأجواؤهما مريحة للاستكشاف وغالباً ما تكون الأسعار فيهما أقل من ذروة الموسم.",
+        "يقع مطار لشبونة هومبرتو ديلغادو (LIS) على بُعد نحو 7 كم شمال المركز، ويربط الخط الأحمر لمترو لشبونة المطار بالمدينة؛ خصّص نحو 20 إلى 30 دقيقة للوصول من المطار إلى مكان إقامتك في وسط المدينة.",
+        "تتأخر البرتغال القارية ساعة واحدة عن هولندا على مدار العام، وهي ضمن منطقة Schengen وتستخدم اليورو. وإذا كنت تتابع رحلتك إلى مدينة أخرى، فإن بورتو تبعد نحو ثلاث ساعات عن لشبونة بالقطار.",
+        "أما Algarve فيُصل إليها عادةً عبر مطار فارو، ومن لشبونة يستغرق الوصول إليها نحو 2.5 إلى 3 ساعات براً أو بالقطار.",
+      ],
+      points: [
+        "تفرض لشبونة ضريبة سياحية بلدية على الإقامة تُدفع في مكان الإقامة نفسه.",
+        "يربط الخط الأحمر للمترو مطار LIS بالمدينة في نحو 20 إلى 30 دقيقة.",
+        "ارتداء حذاء مريح مهم في لشبونة بسبب تلالها الشديدة الانحدار.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Amsterdam naar Lissabon",
+      paragraphs: [
+        "Lissabon is gebouwd op steile heuvels, dus comfortabele schoenen zijn belangrijker dan gewoonlijk als je tussen de wijken van de stad loopt. De zomers zijn heet en de stad is het drukst in de zomer en rond Pasen; de winters zijn daarentegen zacht. Lente en herfst zijn comfortabel en vaak goedkoper.",
+        "Lisbon Humberto Delgado Airport (LIS) ligt ongeveer 7 km ten noorden van het centrum. De rode lijn van de Lissabonner metro verbindt de luchthaven met de stad; reken op ongeveer 20 tot 30 minuten voor de rit tussen de luchthaven en de stad.",
+        "Portugal (vasteland) loopt het hele jaar één uur achter op Nederland, ligt in de Schengen-zone en gebruikt de euro.",
+        "Voor een uitstap buiten de stad: Porto is ongeveer drie uur per trein van Lissabon verwijderd. De Algarve wordt meestal bereikt via de luchthaven van Faro; vanuit Lissabon duurt de reis ernaartoe ongeveer 2,5 tot 3 uur over de weg of per trein.",
+      ],
+      points: [
+        "Lissabon rekent een gemeentelijke toeristenbelasting op accommodatie, betaald in de accommodatie zelf.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: אמסטרדם לליסבון",
+      paragraphs: [
+        "ליסבון בנויה על גבעות תלולות, לכן נעליים נוחות חשובות יותר מהרגיל כשמטיילים בין שכונות העיר ברגל, במיוחד כשיש הרבה עליות וירידות. הקיץ חם והעיר עמוסה ביותר בקיץ ובסביבות חג הפסחא, בעוד שהחורף מתון בהשוואה אליו; האביב והסתיו נוחים לטיול ברגל ולרוב גם זולים יותר מתקופות השיא.",
+        "נמל התעופה ליסבון אומברטו דלגאדו (LIS) נמצא כ־7 קילומטר מצפון למרכז, וקו האדום של המטרו של ליסבון מחבר אותו עם העיר; כדאי להקצות כ־20 עד 30 דקות לנסיעה משדה התעופה עד מקום הלינה שלכם בעיר.",
+        "פורטוגל היבשתית מאחרת את הולנד בשעה אחת כל השנה, נמצאת באזור Schengen ומשתמשת באירו. ואם אתם ממשיכים מעבר לליסבון, פורטו מרוחקת ממנה כשלוש שעות ברכבת.",
+        "אם בכוונתכם לבקר באלגרבה, לרוב תגיעו אליה דרך נמל התעופה של פארו, ומליסבון הנסיעה אליה אורכת כ־2.5 עד 3 שעות בכביש או ברכבת, בהתאם לדרך שתבחרו.",
+      ],
+      points: [
+        "ליסבון גובה מס תיירות עירוני על לינה, המשולם במקום הלינה עצמו.",
+        "קו האדום של המטרו מחבר את נמל התעופה LIS עם העיר בכ־20 עד 30 דקות.",
+        "נעליים נוחות חשובות במיוחד לטיול רגלי בליסבון בשל הגבעות התלולות.",
+      ],
+    },
+  },
+  "ams-to-ist": {
+    en: {
+      title: "Good to know: Amsterdam to Istanbul",
+      paragraphs: [
+        "Istanbul has two main airports, so check which one the offer uses before booking. Istanbul Airport (IST) is on the European side, far north-west of the centre, while Sabiha Gökçen (SAW) is on the Asian side and is used heavily by low-cost carriers. As the two airports sit on opposite sides of the city, the arrival airport matters for your onward journey.",
+        "From Istanbul Airport, Havaist buses and metro line M11 connect to the city. Allow at least an hour to reach most central areas, and more in rush hour. Turkey is on UTC+3 all year: 2 hours ahead of the Netherlands in winter and 1 hour ahead in summer, as the Dutch clock changes between the two seasons.",
+        "Summer is hot, while spring and autumn are milder. Religious holiday periods (Ramazan Bayramı and Kurban Bayramı) can raise demand and fares, and they move each year.",
+      ],
+      points: [
+        "Entry rules depend on nationality and change from time to time; some nationalities need an e-Visa. Check the official website of the Turkish Ministry of Foreign Affairs.",
+        "Istanbul Airport is large; if you have a connection, allow extra time.",
+      ],
+    },
+    ar: {
+      title: "ما يحسن معرفته: أمستردام إلى إسطنبول",
+      paragraphs: [
+        "لإسطنبول مطاران رئيسيان، لذا تحقق من المطار المذكور في العرض قبل الحجز: مطار إسطنبول (IST) في الجانب الأوروبي، بعيداً إلى الشمال الغربي من المركز، ومطار صبيحة كوكجن (SAW) في الجانب الآسيوي وتستخدمه شركات الطيران منخفضة التكلفة بكثافة. وبما أن المطارين يقعان على جانبي المدينة، يؤثر مطار الوصول في مسار انتقالك التالي.",
+        "من مطار إسطنبول تصل حافلات Havaist وخط المترو M11 إلى المدينة، ويُستحسن تخصيص ساعة على الأقل للوصول من المطار إلى معظم المناطق المركزية، وأكثر في وقت الذروة. تركيا على التوقيت UTC+3 طوال العام: تتقدم بساعتين عن هولندا في الشتاء وبساعة واحدة في الصيف، إذ تتغير الساعة في هولندا بين الفصلين.",
+        "الصيف حار، بينما الربيع والخريف أعتدل. قد ترفع فترات الأعياد الدينية (Ramazan Bayramı وKurban Bayramı) الطلب والأسعار، وتتغير مواعيدها من عام إلى آخر، لذا يُستحسن مراجعة تواريخها عند مقارنة الرحلات.",
+      ],
+      points: [
+        "تعتمد قواعد الدخول على الجنسية وتتغير من حين لآخر، وقد يحتاج بعض الجنسيات إلى تأشيرة إلكترونية (e-Visa)؛ راجع الموقع الرسمي لوزارة الخارجية التركية.",
+        "مطار إسطنبول كبير، لذا خصّص وقتاً إضافياً إذا كانت لديك رحلة رابط.",
+      ],
+    },
+    nl: {
+      title: "Goed om te weten: Amsterdam naar Istanboel",
+      paragraphs: [
+        "Istanboel heeft twee hoofdluchthavens, dus controleer vóór het boeken welke het aanbod gebruikt. Istanbul Airport (IST) ligt op de Europese kant, ver naar het noordwesten van het centrum, terwijl Sabiha Gökçen (SAW) op de Aziatische kant ligt en druk wordt gebruikt door low-costmaatschappijen. Omdat de luchthavens aan weerszijden van de stad liggen, is de aankomstluchthaven van belang voor je verdere reis.",
+        "Vanaf Istanbul Airport verbinden Havaist-bussen en metrolijn M11 je met de stad. Reken op minstens een uur om de meeste centrale gebieden te bereiken, en langer in de spits. Turkije staat het hele jaar op UTC+3: 2 uur voor op Nederland in de winter en 1 uur in de zomer, omdat de klok in Nederland tussen beide seizoenen verandert.",
+        "De zomer is heet, lente en herfst zijn zachter. Religieuze feestdagen (Ramazan Bayramı en Kurban Bayramı) kunnen de vraag en de prijzen opdrijven; hun data verschuiven elk jaar.",
+      ],
+      points: [
+        "Inreisregels hangen af van je nationaliteit en veranderen van tijd tot tijd; sommige nationaliteiten hebben een e-Visa nodig. Controleer de officiële website van het Turkse ministerie van Buitenlandse Zaken.",
+        "Istanbul Airport is groot; neem extra tijd als je een aansluiting hebt.",
+      ],
+    },
+    he: {
+      title: "כדאי לדעת לפני ההזמנה: אמסטרדם לאיסטנבול",
+      paragraphs: [
+        "לאיסטנבול שני שדות תעופה עיקריים, לכן בדקו כבר בשלב ההשוואה איזה מהם מופיע בהצעה לפני ההזמנה: נמל התעופה איסטנבול (IST) נמצא בצד האירופי, רחוק בכיוון צפון־מערב מהמרכז, ואילו סביחה גקצ'ן (SAW) נמצא בצד האסייתי ומשמש רבות חברות תעופה זולות. מאחר שהשדות נמצאים משני צדי העיר, שדה הנחיתה משפיע על המשך הדרך שלכם.",
+        "מנמל התעופה איסטנבול אוטובוסי Havaist וקו המטרו M11 מחברים את הנמל עם העיר. הקצו לפחות שעה כדי להגיע מהנמל לרוב האזורים המרכזיים, ויותר בשעות העומס. טורקיה נמצאת ב־UTC+3 כל השנה: שעתיים לפני הולנד בחורף ושעה אחת בקיץ, מפני שהשעון בהולנד משתנה בין העונות.",
+        "הקיץ חם, והאביב והסתיו מתונים יותר. תקופות חגים דתיים (Ramazan Bayramı ו־Kurban Bayramı) עשויות להעלות את הביקוש ואת המחירים, ומועדיהן משתנים מדי שנה, לכן כדאי לבדוק את התאריכים בעת השוואת טיסות.",
+      ],
+      points: [
+        "כללי הכניסה תלויים באזרחות ומשתנים מדי פעם; חלק מהאזרחויות זקוקות ל־e-Visa. בדקו את האתר הרשמי של משרד החוץ הטורקי לפני ההזמנה כדי לוודא את הדרישות העדכניות.",
+        "נמל התעופה איסטנבול גדול; אם יש לכם טיסת המשך, השאירו זמן נוסף לתנועה בתוך הנמל.",
+      ],
+    },
+  },
 };
